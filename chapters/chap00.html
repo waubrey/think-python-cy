@@ -62,7 +62,7 @@
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script defer="defer" src="https://unpkg.com/@popperjs/core@2"></script>
     <script defer="defer" src="https://unpkg.com/tippy.js@6"></script>
-    <script defer="defer" src="../_static/tippy/chapters/chap00.416ca868-2913-472d-b769-6a3182b811d6.js"></script>
+    <script defer="defer" src="../_static/tippy/chapters/chap00.079bfd5b-fd20-4763-9322-66cd83043ce9.js"></script>
     <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'chapters/chap00';</script>
@@ -157,6 +157,10 @@
   
 
   
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
 </div>
 
     </header>
@@ -221,7 +225,7 @@
 <li class="toctree-l1"><a class="reference internal" href="chap02.html">2. Newidynnau a Gosodiadau</a></li>
 <li class="toctree-l1"><a class="reference internal" href="chap03.html">3. Swyddogaethau</a></li>
 <li class="toctree-l1"><a class="reference internal" href="chap04.html">4. Swyddogaethau a Rhyngwynebau</a></li>
-<li class="toctree-l1"><a class="reference internal" href="chap05.html">5. Amodau ac Ailadroddiad (Recursion)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="chap05.html">5. Amodau a Dychweliad</a></li>
 <li class="toctree-l1"><a class="reference internal" href="chap06.html">6. Gwerthoedd Dychwelyd</a></li>
 <li class="toctree-l1"><a class="reference internal" href="chap07.html">7. Iteriad a Chwilio</a></li>
 <li class="toctree-l1"><a class="reference internal" href="chap08.html">8. Llinynnau a Mynegiadau Rheolaidd</a></li>
@@ -377,7 +381,9 @@
 <button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
 </button>
-
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
 </div></div>
       
     </div>
@@ -393,6 +399,20 @@
     <div id="print-main-content">
         <div id="jb-print-toc">
             
+            <div>
+                <h2> Contents </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ar-gyfer-pwy-mae-r-llyfr-hwn">Ar Gyfer Pwy Mae’r Llyfr Hwn?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#nodau-r-llyfr">Nodau’r Llyfr</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#llywio-drwy-r-llyfr">Llywio Drwy’r Llyfr</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#beth-sy-n-newydd-yn-y-trydydd-argraffiad">Beth Sy’n Newydd yn y Trydydd Argraffiad?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#dechrau-arni">Dechrau Arni</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#adnoddau-i-athrawon">Adnoddau i Athrawon</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#diolchiadau">Diolchiadau</a></li>
+</ul>
+            </nav>
         </div>
     </div>
 </div>
@@ -404,11 +424,189 @@
                   
   <section class="tex2jax_ignore mathjax_ignore" id="rhagair">
 <h1>Rhagair<a class="headerlink" href="#rhagair" title="Link to this heading">#</a></h1>
-<div class="warning admonition">
-<p class="admonition-title">Statws cyfieithu</p>
-<p>Pennod heb ei chyfieithu eto. Ffynhonnell Saesneg: <strong>Preface</strong>
-(gweler y bennod wreiddiol yn <a class="reference external" href="https://allendowney.github.io/ThinkPython/">https://allendowney.github.io/ThinkPython/</a> ar gyfer y testun gwreiddiol).</p>
-</div>
+<section id="ar-gyfer-pwy-mae-r-llyfr-hwn">
+<h2>Ar Gyfer Pwy Mae’r Llyfr Hwn?<a class="headerlink" href="#ar-gyfer-pwy-mae-r-llyfr-hwn" title="Link to this heading">#</a></h2>
+<p>Os ydych am ddysgu rhaglennu, rydych wedi dod i’r lle iawn. Python yw un o’r ieithoedd
+rhaglennu gorau i ddechreuwyr — ac mae hefyd yn un o’r sgiliau y mae’r galw mwyaf
+amdanynt.</p>
+<p>Rydych hefyd wedi dod ar yr adeg iawn, oherwydd mae’n debyg ei bod yn haws dysgu
+rhaglennu nawr nag erioed o’r blaen. Gyda chynorthwywyr rhithwir fel ChatGPT, nid oes
+rhaid i chi ddysgu ar eich pen eich hun. Drwy gydol y llyfr hwn, byddaf yn awgrymu
+ffyrdd y gallwch ddefnyddio’r teclynnau hyn i gyflymu eich dysgu.</p>
+<p>Mae’r llyfr hwn yn bennaf ar gyfer pobl nad ydynt erioed wedi rhaglennu o’r blaen, a
+phobl sydd â rhywfaint o brofiad mewn iaith raglennu arall. Os oes gennych brofiad
+sylweddol o Python, efallai y bydd yr ychydig benodau cyntaf yn rhy araf i chi.</p>
+<p>Un o heriau dysgu rhaglennu yw bod yn rhaid i chi ddysgu <em>dwy</em> iaith: un yw’r iaith
+raglennu ei hun; y llall yw’r eirfa a ddefnyddiwn i siarad am raglenni. Os dysgwch yr
+iaith raglennu yn unig, rydych yn debygol o gael problemau pan fydd angen i chi
+ddehongli neges gwall, darllen dogfennaeth, siarad â pherson arall, neu ddefnyddio
+cynorthwywyr rhithwir. Os ydych wedi gwneud rhywfaint o raglennu, ond heb ddysgu’r ail
+iaith hon hefyd, gobeithio y bydd y llyfr hwn yn ddefnyddiol i chi.</p>
+</section>
+<section id="nodau-r-llyfr">
+<h2>Nodau’r Llyfr<a class="headerlink" href="#nodau-r-llyfr" title="Link to this heading">#</a></h2>
+<p>Wrth ysgrifennu’r llyfr hwn, ceisiais fod yn ofalus gyda’r eirfa. Rwy’n diffinio pob
+term pan fydd yn ymddangos gyntaf. Ac mae rhestr termau ar ddiwedd pob pennod sy’n
+adolygu’r termau a gyflwynwyd.</p>
+<p>Ceisiais hefyd fod yn gryno. Po leiaf o ymdrech feddyliol sydd ei hangen i ddarllen y
+llyfr, y mwyaf o allu fydd gennych ar gyfer rhaglennu.</p>
+<p>Ond ni allwch ddysgu rhaglennu drwy ddarllen llyfr yn unig — mae’n rhaid i chi
+ymarfer. Am y rheswm hwnnw, mae’r llyfr hwn yn cynnwys ymarferion ar ddiwedd pob
+pennod lle gallwch ymarfer yr hyn rydych wedi’i ddysgu.</p>
+<p>Os darllenwch yn ofalus a gweithio ar yr ymarferion yn gyson, byddwch yn gwneud
+cynnydd. Ond fe’ch rhybuddiaf nawr — nid yw dysgu rhaglennu’n hawdd, a gall fod yn
+rhwystredig hyd yn oed i raglenwyr profiadol. Wrth i ni fynd ymlaen, byddaf yn awgrymu
+strategaethau i’ch helpu i ysgrifennu rhaglenni cywir a thrwsio rhai anghywir.</p>
+</section>
+<section id="llywio-drwy-r-llyfr">
+<h2>Llywio Drwy’r Llyfr<a class="headerlink" href="#llywio-drwy-r-llyfr" title="Link to this heading">#</a></h2>
+<p>Mae pob pennod yn y llyfr hwn yn adeiladu ar y rhai blaenorol, felly dylech eu darllen
+mewn trefn a chymryd amser i weithio ar yr ymarferion cyn symud ymlaen.</p>
+<p>Mae’r chwe phennod gyntaf yn cyflwyno elfennau sylfaenol fel rhifyddeg, gosodiadau
+amodol, a <a class="reference internal" href="../glossary.html#term-dolen"><span class="xref std std-term">dolen</span></a>ni. Maent hefyd yn cyflwyno’r cysyniad pwysicaf ym maes
+rhaglennu, sef <a class="reference internal" href="../glossary.html#term-swyddogaeth"><span class="xref std std-term">swyddogaeth</span></a>au, a ffordd bwerus o’u defnyddio, sef
+<a class="reference internal" href="../glossary.html#term-dychweliad"><span class="xref std std-term">dychweliad</span></a>.</p>
+<p>Mae Penodau 7 ac 8 yn cyflwyno <a class="reference internal" href="../glossary.html#term-llinyn"><span class="xref std std-term">llinyn</span></a>nau — a all gynrychioli llythrennau,
+geiriau, a brawddegau — ac <a class="reference internal" href="../glossary.html#term-algorithm"><span class="xref std std-term">algorithm</span></a>au ar gyfer gweithio gyda nhw.</p>
+<p>Mae Penodau 9 i 12 yn cyflwyno strwythurau data craidd Python — <a class="reference internal" href="../glossary.html#term-rhestr"><span class="xref std std-term">rhestr</span></a>i,
+<a class="reference internal" href="../glossary.html#term-geiriadur"><span class="xref std std-term">geiriadur</span></a>on, a <a class="reference internal" href="../glossary.html#term-twpl"><span class="xref std std-term">tŵpl</span></a>s — sy’n declynnau pwerus ar gyfer ysgrifennu
+rhaglenni effeithlon. Mae Pennod 12 yn cyflwyno algorithmau ar gyfer dadansoddi testun
+a chynhyrchu testun newydd ar hap. Mae algorithmau fel y rhain wrth wraidd modelau
+iaith fawr (LLMs), felly bydd y bennod hon yn rhoi syniad i chi o sut mae teclynnau
+fel ChatGPT yn gweithio.</p>
+<p>Mae Pennod 13 yn ymwneud â ffyrdd o storio data mewn storfa hirdymor — ffeiliau a
+chronfeydd data. Fel ymarfer, gallwch ysgrifennu rhaglen sy’n chwilio system ffeiliau
+ac yn dod o hyd i ffeiliau dyblyg.</p>
+<p>Mae Penodau 14 i 17 yn cyflwyno rhaglennu gwrthrych-gyfeiriadol (OOP), sy’n ffordd o
+drefnu rhaglenni a’r data y maent yn gweithio gydag ef. Mae llawer o lyfrgelloedd
+Python wedi’u hysgrifennu mewn arddull wrthrych-gyfeiriadol, felly bydd y penodau hyn
+yn eich helpu i ddeall eu dyluniad — a diffinio eich <a class="reference internal" href="../glossary.html#term-gwrthrych"><span class="xref std std-term">gwrthrych</span></a>au eich hun.</p>
+<p>Nid nod y llyfr hwn yw trafod yr iaith Python gyfan. Yn hytrach, rwy’n canolbwyntio ar
+is-set o’r iaith sy’n darparu’r gallu mwyaf gyda’r nifer lleiaf o gysyniadau. Serch
+hynny, mae gan Python lawer o nodweddion y gallwch eu defnyddio i ddatrys problemau
+cyffredin yn effeithlon. Mae Pennod 18 yn cyflwyno rhai o’r nodweddion hyn.</p>
+<p>Yn olaf, mae Pennod 19 yn cyflwyno fy meddyliau terfynol ac awgrymiadau ar gyfer
+parhau â’ch taith raglennu.</p>
+</section>
+<section id="beth-sy-n-newydd-yn-y-trydydd-argraffiad">
+<h2>Beth Sy’n Newydd yn y Trydydd Argraffiad?<a class="headerlink" href="#beth-sy-n-newydd-yn-y-trydydd-argraffiad" title="Link to this heading">#</a></h2>
+<p>Dwy dechnoleg newydd a ysgogodd y newidiadau mwyaf yn yr argraffiad hwn — llyfrau
+nodiadau Jupyter a chynorthwywyr rhithwir.</p>
+<p>Mae pob pennod o’r llyfr hwn yn llyfr nodiadau Jupyter, sef dogfen sy’n cynnwys testun
+cyffredin a chod. I mi, mae hynny’n ei gwneud yn haws ysgrifennu’r cod, ei brofi, a’i
+gadw’n gyson â’r testun. I chi, mae’n golygu y gallwch redeg y cod, ei addasu, a
+gweithio ar yr ymarferion, i gyd mewn un lle. Mae cyfarwyddiadau ar gyfer gweithio
+gyda’r llyfrau nodiadau yn y bennod gyntaf.</p>
+<p>Y newid mawr arall yw fy mod wedi ychwanegu cyngor ar weithio gyda chynorthwywyr
+rhithwir fel ChatGPT a’u defnyddio i gyflymu eich dysgu. Pan gyhoeddwyd argraffiad
+blaenorol y llyfr hwn yn 2016, roedd rhagflaenwyr y teclynnau hyn yn llawer llai
+defnyddiol ac nid oedd y rhan fwyaf o bobl yn ymwybodol ohonynt. Nawr maent yn
+declynnau safonol ym maes peirianneg meddalwedd, ac rwy’n credu y byddant yn
+trawsnewid y ffordd rydym yn dysgu rhaglennu — ac yn dysgu llawer o bethau eraill
+hefyd.</p>
+<p>Cafodd y newidiadau eraill yn y llyfr eu hysgogi gan bethau roeddwn yn eu difaru am yr
+ail argraffiad.</p>
+<p>Y cyntaf yw na roddais bwyslais ar brofi meddalwedd. Roedd hynny eisoes yn ddiffyg
+anffodus yn 2016, ond gyda dyfodiad cynorthwywyr rhithwir, mae profi awtomataidd wedi
+dod yn bwysicach fyth. Felly mae’r argraffiad hwn yn cyflwyno teclynnau profi mwyaf
+poblogaidd Python, <code class="docutils literal notranslate"><span class="pre">doctest</span></code> ac <code class="docutils literal notranslate"><span class="pre">unittest</span></code>, ac yn cynnwys sawl ymarfer lle gallwch
+ymarfer gweithio gyda nhw.</p>
+<p>Y peth arall rwy’n ei ddifaru yw bod yr ymarferion yn yr ail argraffiad yn anwastad —
+roedd rhai yn fwy diddorol na’i gilydd ac roedd rhai yn rhy anodd. Gwnaeth symud i
+lyfrau nodiadau Jupyter fy helpu i ddatblygu a phrofi dilyniant mwy diddorol ac
+effeithiol o ymarferion.</p>
+<p>Yn y diwygiad hwn, mae trefn y pynciau bron yr un fath, ond rwyf wedi aildrefnu rhai
+o’r penodau a chywasgu dwy bennod fer yn un. Hefyd, rwyf wedi ehangu’r drafodaeth ar
+linynnau i gynnwys <a class="reference internal" href="../glossary.html#term-mynegiad-rheolaidd"><span class="xref std std-term">mynegiadau rheolaidd</span></a>.</p>
+<p>Mae ambell bennod yn defnyddio graffeg crwban. Mewn argraffiadau blaenorol,
+defnyddiais fodiwl <code class="docutils literal notranslate"><span class="pre">turtle</span></code> Python, ond yn anffodus nid yw’n gweithio mewn llyfrau
+nodiadau Jupyter. Felly rwyf wedi ei ddisodli â modiwl crwban newydd a ddylai fod yn
+haws ei ddefnyddio.</p>
+<p>Yn olaf, ailysgrifennais gyfran sylweddol o’r testun, gan egluro mannau lle’r oedd
+angen hynny a thocio mewn mannau lle nad oeddwn mor gryno ag y gallwn fod.</p>
+<p>Rwy’n falch iawn o’r argraffiad newydd hwn — gobeithio y byddwch yn ei hoffi!</p>
+</section>
+<section id="dechrau-arni">
+<h2>Dechrau Arni<a class="headerlink" href="#dechrau-arni" title="Link to this heading">#</a></h2>
+<p>Ar gyfer y rhan fwyaf o ieithoedd rhaglennu, gan gynnwys Python, mae llawer o
+declynnau y gallwch eu defnyddio i ysgrifennu a rhedeg rhaglenni. Gelwir y teclynnau
+hyn yn amgylcheddau datblygu integredig (IDEau). Yn gyffredinol, mae dau fath o IDE:</p>
+<ul class="simple">
+<li><p>Mae rhai yn gweithio gyda ffeiliau sy’n cynnwys cod, felly maent yn darparu
+teclynnau ar gyfer golygu a rhedeg y ffeiliau hyn.</p></li>
+<li><p>Mae eraill yn gweithio’n bennaf gyda llyfrau nodiadau, sef dogfennau sy’n cynnwys
+testun a chod.</p></li>
+</ul>
+<p>I ddechreuwyr, rwy’n argymell dechrau gydag amgylchedd datblygu llyfrau nodiadau fel
+Jupyter.</p>
+<p>Mae’r llyfrau nodiadau ar gyfer y llyfr hwn ar gael o ystorfa ar-lein yn
+<a class="reference external" href="https://allendowney.github.io/ThinkPython">https://allendowney.github.io/ThinkPython</a>. Sylwch mai yn Saesneg y mae’r
+llyfrau nodiadau hyn.</p>
+<p>Mae dwy ffordd o’u defnyddio:</p>
+<ul class="simple">
+<li><p>Gallwch lawrlwytho’r llyfrau nodiadau a’u rhedeg ar eich cyfrifiadur eich hun. Yn yr
+achos hwnnw, mae’n rhaid i chi osod Python a Jupyter, nad yw’n anodd, ond os ydych
+am ddysgu Python, gall fod yn rhwystredig treulio llawer o amser yn gosod
+meddalwedd.</p></li>
+<li><p>Dewis arall yw rhedeg y llyfrau nodiadau ar Colab, sef amgylchedd Jupyter sy’n rhedeg
+mewn porwr gwe, felly nid oes rhaid i chi osod unrhyw beth. Google sy’n gweithredu
+Colab, ac mae’n rhad ac am ddim i’w ddefnyddio.</p></li>
+</ul>
+<p>Os ydych newydd ddechrau, rwy’n argymell yn gryf eich bod yn dechrau gyda Colab.</p>
+</section>
+<section id="adnoddau-i-athrawon">
+<h2>Adnoddau i Athrawon<a class="headerlink" href="#adnoddau-i-athrawon" title="Link to this heading">#</a></h2>
+<p>Os ydych yn addysgu gyda’r llyfr hwn, dyma rai adnoddau a allai fod yn ddefnyddiol i
+chi.</p>
+<ul class="simple">
+<li><p>Gallwch ddod o hyd i lyfrau nodiadau gydag atebion i’r ymarferion yn
+<a class="reference external" href="https://allendowney.github.io/ThinkPython">https://allendowney.github.io/ThinkPython</a>, ynghyd â dolenni i’r adnoddau
+ychwanegol isod.</p></li>
+<li><p>Mae cwisiau ar gyfer pob pennod, a chwis crynodol ar gyfer y llyfr cyfan, ar gael ar
+gais.</p></li>
+<li><p>Mae <em>Teaching and Learning with Jupyter</em> yn llyfr ar-lein gydag awgrymiadau ar gyfer
+defnyddio Jupyter yn effeithiol yn yr ystafell ddosbarth. Gallwch ddarllen y llyfr
+yn <a class="reference external" href="https://jupyter4edu.github.io/jupyter-edu-book">https://jupyter4edu.github.io/jupyter-edu-book</a>.</p></li>
+<li><p>Un o’r ffyrdd gorau o ddefnyddio llyfrau nodiadau yw codio byw, lle mae hyfforddwr yn
+ysgrifennu cod a myfyrwyr yn dilyn yn eu llyfrau nodiadau eu hunain. I ddysgu am
+godio byw — a chael llawer o gyngor gwych arall am addysgu rhaglennu — rwy’n argymell
+yr hyfforddiant i hyfforddwyr a ddarperir gan The Carpentries, yn
+<a class="reference external" href="https://carpentries.github.io/instructor-training">https://carpentries.github.io/instructor-training</a>.</p></li>
+</ul>
+</section>
+<section id="diolchiadau">
+<h2>Diolchiadau<a class="headerlink" href="#diolchiadau" title="Link to this heading">#</a></h2>
+<p>Diolch yn fawr i Jeff Elkner, a drosodd fy llyfr Java i Python, gan roi cychwyn ar y
+prosiect hwn a’m cyflwyno i’r iaith sydd, fel y digwyddodd, wedi dod yn hoff iaith i
+mi. Diolch hefyd i Chris Meyers, a gyfrannodd sawl adran i <em>How to Think Like a
+Computer Scientist</em>.</p>
+<p>Diolch i’r Free Software Foundation am ddatblygu’r GNU Free Documentation License, a
+helpodd i wneud fy nghydweithrediad â Jeff a Chris yn bosibl, a diolch i Creative
+Commons am y drwydded rwy’n ei defnyddio nawr.</p>
+<p>Diolch i ddatblygwyr a chynhalwyr yr iaith Python a’r llyfrgelloedd a ddefnyddiais,
+gan gynnwys y modiwl graffeg Turtle; y teclynnau a ddefnyddiais i ddatblygu’r llyfr,
+gan gynnwys Jupyter a JupyterBook; a’r gwasanaethau a ddefnyddiais, gan gynnwys
+ChatGPT, Copilot, Colab a GitHub.</p>
+<p>Diolch i’r golygyddion yn Lulu a weithiodd ar <em>How to Think Like a Computer Scientist</em>
+a’r golygyddion yn O’Reilly Media a weithiodd ar <em>Think Python</em>.</p>
+<p>Diolch arbennig i adolygwyr technegol yr ail argraffiad, Melissa Lewis a Luciano
+Ramalho, ac adolygwyr y trydydd argraffiad, Sam Lau a Luciano Ramalho (eto!). Rwyf
+hefyd yn ddiolchgar i Luciano am ddatblygu’r modiwl graffeg crwban rwy’n ei ddefnyddio
+mewn sawl pennod, o’r enw <code class="docutils literal notranslate"><span class="pre">jupyturtle</span></code>.</p>
+<p>Diolch i’r holl fyfyrwyr a weithiodd gyda fersiynau cynharach o’r llyfr hwn ac i’r holl
+gyfranwyr a anfonodd gywiriadau ac awgrymiadau. Mae dros 100 o ddarllenwyr craff a
+meddylgar wedi anfon awgrymiadau a chywiriadau dros yr ychydig flynyddoedd diwethaf.
+Mae eu cyfraniadau, a’u brwdfrydedd dros y prosiect hwn, wedi bod yn help enfawr.</p>
+<p>Os oes gennych awgrym neu gywiriad, anfonwch e-bost at <code class="docutils literal notranslate"><span class="pre">wayneaubrey&#64;gmail.com</span></code>. Os
+byddwch yn cynnwys o leiaf ran o’r frawddeg y mae’r gwall yn ymddangos ynddi, mae
+hynny’n ei gwneud yn hawdd i mi chwilio. Mae rhifau tudalennau ac adrannau yn iawn
+hefyd, ond nid ydynt cweit mor hawdd gweithio gyda nhw. Diolch!</p>
+<hr class="docutils" />
+<p><a class="reference external" href="https://allendowney.github.io/ThinkPython/index.html">Think Python: 3rd Edition</a> gan
+Allen B. Downey. Cyfieithiad Cymraeg gan Wayne Aubrey.</p>
+<p>Hawlfraint 2024 <a class="reference external" href="https://allendowney.com">Allen B. Downey</a>. Trwydded testun: <a class="reference external" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">Creative
+Commons Attribution-NonCommercial-ShareAlike 4.0 International</a>.</p>
+</section>
 <div class="toctree-wrapper compound">
 </div>
 <div class="toctree-wrapper compound">
@@ -460,6 +658,29 @@
             </div>
             
             
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contents
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ar-gyfer-pwy-mae-r-llyfr-hwn">Ar Gyfer Pwy Mae’r Llyfr Hwn?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#nodau-r-llyfr">Nodau’r Llyfr</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#llywio-drwy-r-llyfr">Llywio Drwy’r Llyfr</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#beth-sy-n-newydd-yn-y-trydydd-argraffiad">Beth Sy’n Newydd yn y Trydydd Argraffiad?</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#dechrau-arni">Dechrau Arni</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#adnoddau-i-athrawon">Adnoddau i Athrawon</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#diolchiadau">Diolchiadau</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
               
             
           </div>

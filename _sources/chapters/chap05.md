@@ -1,4 +1,4 @@
-# Amodau ac Ailadroddiad (Recursion)
+# Amodau a Dychweliad
 
 Prif bwnc y bennod hon yw'r gosodiad `if`, sy'n cyflawni gwahanol god yn dibynnu
 ar gyflwr y rhaglen. A chyda'r gosodiad `if` byddwn yn gallu archwilio un o'r
