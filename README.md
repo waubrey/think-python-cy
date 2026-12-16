@@ -1,5 +1,7 @@
 # Meddyliwch yn Python
 
+**📖 [Darllenwch y llyfr ar-lein / Read the book online](https://waubrey.github.io/think-python-cy/)**
+
 Cyfieithiad Cymraeg o [*Think Python*, 3ydd Argraffiad](https://allendowney.github.io/ThinkPython/)
 gan Allen B. Downey, ar gael am ddim i fyfyrwyr addysg uwch yn y DU.
 
