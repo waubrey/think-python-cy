@@ -1011,7 +1011,7 @@ darganfod pob un o'r parau metathesis yn y rhestr eiriau.
 Awgrym: Mae'n rhaid i eiriau mewn pâr metathesis fod yn anagramau o'i
 gilydd.
 
-Diolch: Ysbrydolwyd yr ymarfer hwn gan enghraifft yn <http://puzzlers.org>.
+Cydnabyddiaeth: Ysbrydolwyd yr ymarfer hwn gan enghraifft yn <http://puzzlers.org>.
 
 ```python
 # Ateb yma
