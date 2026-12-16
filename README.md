@@ -73,7 +73,7 @@ automatically on every push to `main`. After creating the real repo on GitHub:
 2. Ewch i Settings → Pages ar GitHub, a gosodwch y ffynhonnell i gangen `gh-pages`.
    Go to Settings → Pages on GitHub and set the source to the `gh-pages` branch.
 
-## Diolchiadau / Acknowledgements
+## Cydnabyddiaethau / Acknowledgements
 
 Gwaith gwreiddiol: *Think Python*, 3ydd Argraffiad, (c) 2023 Allen B. Downey.
 https://allendowney.github.io/ThinkPython/

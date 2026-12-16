@@ -184,7 +184,7 @@ chi.
   yr hyfforddiant i hyfforddwyr a ddarperir gan The Carpentries, yn
   <https://carpentries.github.io/instructor-training>.
 
-## Diolchiadau
+## Cydnabyddiaethau
 
 Diolch yn fawr i Jeff Elkner, a drosodd fy llyfr Java i Python, gan roi cychwyn ar y
 prosiect hwn a'm cyflwyno i'r iaith sydd, fel y digwyddodd, wedi dod yn hoff iaith i
