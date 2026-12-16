@@ -1,5 +1,11 @@
 # Rhagair
 
+```{image} ../clawr/clawr.png
+:alt: "Clawr y llyfr Meddyliwch yn Python: python wedi'i blethu'n gwlwm Celtaidd, yn llyncu ei gynffon ei hun"
+:width: 340px
+:align: center
+```
+
 ## Ar Gyfer Pwy Mae'r Llyfr Hwn?
 
 Os ydych am ddysgu rhaglennu, rydych wedi dod i'r lle iawn. Python yw un o'r ieithoedd

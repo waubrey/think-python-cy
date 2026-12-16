@@ -1,4 +1,4 @@
-# Meddwl yn Python
+# Meddyliwch yn Python
 
 Cyfieithiad Cymraeg o [*Think Python*, 3ydd Argraffiad](https://allendowney.github.io/ThinkPython/)
 gan Allen B. Downey, ar gael am ddim i fyfyrwyr addysg uwch yn y DU.
