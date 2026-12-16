@@ -1,0 +1,40 @@
+# Labeli Cymraeg ar gyfer y wefan / Welsh labels for the website
+msgid ""
+msgstr ""
+"Language: cy\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Search"
+msgstr "Chwilio"
+
+msgid "Download this page"
+msgstr "Lawrlwytho'r dudalen hon"
+
+msgid "Download source file"
+msgstr "Lawrlwytho'r ffeil ffynhonnell"
+
+msgid "Download notebook file"
+msgstr "Lawrlwytho'r llyfr nodiadau"
+
+msgid "Print to PDF"
+msgstr "Argraffu i PDF"
+
+msgid "Fullscreen mode"
+msgstr "Modd sgrin lawn"
+
+msgid "Source repository"
+msgstr "Ystorfa'r cod"
+
+msgid "Source repositories"
+msgstr "Ystorfeydd cod"
+
+msgid "Repository"
+msgstr "Ystorfa"
+
+msgid "Show source"
+msgstr "Dangos y ffynhonnell"
+
+msgid "By"
+msgstr "Gan"

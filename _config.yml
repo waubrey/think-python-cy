@@ -12,9 +12,14 @@ exclude_patterns: [README.md, TERMINOLOGY.md]
 sphinx:
   extra_extensions:
     - sphinx_tippy
+  local_extensions:
+    cymraeg: _ext
   recursive_update: true
   config:
+    language: cy
     html_theme_options:
+      toc_title: Cynnwys
+      search_bar_text: "Chwilio'r llyfr hwn..."
       # Only show our own Welsh footer (the theme's default adds an English "By")
       footer_content_items: [extra-footer.html]
 

@@ -1,0 +1,76 @@
+# Labeli Cymraeg ar gyfer y wefan / Welsh labels for the website
+msgid ""
+msgstr ""
+"Language: cy\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Search"
+msgstr "Chwilio"
+
+msgid "Contents"
+msgstr "Cynnwys"
+
+msgid "previous"
+msgstr "blaenorol"
+
+msgid "next"
+msgstr "nesaf"
+
+msgid "previous page"
+msgstr "y dudalen flaenorol"
+
+msgid "next page"
+msgstr "y dudalen nesaf"
+
+msgid "Skip to main content"
+msgstr "Neidio i'r prif gynnwys"
+
+msgid "Back to top"
+msgstr "Yn ôl i'r brig"
+
+msgid "Click to expand"
+msgstr "Cliciwch i ehangu"
+
+msgid "Click to collapse"
+msgstr "Cliciwch i grebachu"
+
+msgid "light/dark"
+msgstr "golau/tywyll"
+
+msgid "Version warning"
+msgstr "Rhybudd fersiwn"
+
+msgid "Announcement"
+msgstr "Cyhoeddiad"
+
+msgid "Site navigation"
+msgstr "Llywio'r wefan"
+
+msgid "Section Navigation"
+msgstr "Llywio'r adran"
+
+msgid "On this page"
+msgstr "Ar y dudalen hon"
+
+msgid "Please activate JavaScript to enable the search functionality."
+msgstr "Galluogwch JavaScript i ddefnyddio'r nodwedd chwilio."
+
+msgid "Index"
+msgstr "Mynegai"
+
+msgid "Link to this heading"
+msgstr "Dolen i'r pennawd hwn"
+
+msgid "Link to this term"
+msgstr "Dolen i'r term hwn"
+
+msgid "Link to this image"
+msgstr "Dolen i'r ddelwedd hon"
+
+msgid "Link to this table"
+msgstr "Dolen i'r tabl hwn"
+
+msgid "Link to this code"
+msgstr "Dolen i'r cod hwn"
