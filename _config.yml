@@ -1,6 +1,7 @@
 title: Meddyliwch yn Python
 subtitle: Cyfieithiad Cymraeg o "Think Python" (3ydd Argraffiad) gan Allen B. Downey
-author: Cyfieithwyd gan Wayne Aubrey
+author: Allen B. Downey (cyfieithiad Cymraeg gan Wayne Aubrey)
+copyright: "2024"
 logo: ""
 
 execute:
@@ -11,10 +12,21 @@ exclude_patterns: [README.md, TERMINOLOGY.md]
 sphinx:
   extra_extensions:
     - sphinx_tippy
+  recursive_update: true
+  config:
+    html_theme_options:
+      # Only show our own Welsh footer (the theme's default adds an English "By")
+      footer_content_items: [extra-footer.html]
 
 html:
   use_issues_button: false
   use_repository_button: true
+  extra_footer: |
+    <p>
+    Gan Allen B. Downey. Cyfieithiad Cymraeg gan Wayne Aubrey.<br>
+    Hawlfraint © 2024 Allen B. Downey. Trwydded:
+    <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>.
+    </p>
 
 repository:
   url: https://github.com/waubrey/think-python-cy
