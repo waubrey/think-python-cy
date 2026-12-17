@@ -1,0 +1,72 @@
+@page {
+  size: A4;
+  margin: 22mm 20mm 22mm 20mm;
+  @bottom-center {
+    content: counter(page);
+    font: 9pt "Noto Sans", sans-serif;
+    color: #555;
+  }
+}
+@page front { @bottom-center { content: none; } }
+@page cover { margin: 0; @bottom-center { content: none; } }
+
+body {
+  font: 10.5pt/1.5 "Noto Serif", "DejaVu Serif", serif;
+  color: #111;
+  margin: 0;
+}
+h1, h2, h3, h4 {
+  font-family: "Noto Sans", "DejaVu Sans", sans-serif;
+  line-height: 1.25;
+  break-after: avoid;
+}
+h1 { font-size: 24pt; break-before: page; margin: 0 0 10mm; }
+h2 { font-size: 15pt; margin: 9mm 0 3mm; }
+h3 { font-size: 12pt; margin: 7mm 0 2mm; }
+p { margin: 0 0 3mm; orphans: 2; widows: 2; }
+a { color: #1a4f8b; text-decoration: none; }
+a.term { color: inherit; border-bottom: 0.6pt dotted #777; }
+img { max-width: 100%; }
+math { font-family: "Latin Modern Math", math; }
+
+.cover { page: cover; height: 297mm; background: #113a33; }
+.cover img { display: block; width: 210mm; height: 297mm; object-fit: contain; }
+.title-page { page: front; break-before: page; text-align: center; padding-top: 55mm; }
+.title-page h1 { break-before: auto; font-size: 32pt; margin-bottom: 4mm; }
+.subtitle { font-size: 15pt; margin-bottom: 22mm; }
+.author { font-size: 16pt; }
+.credits { margin-top: 60mm; font-size: 9pt; }
+
+#TOC ul { list-style: none; padding: 0; margin: 0; }
+#TOC > ul > li { margin-top: 3mm; font-weight: bold; break-inside: avoid-page; }
+#TOC ul ul { font-weight: normal; padding-left: 7mm; }
+#TOC a { display: flex; align-items: baseline; color: inherit; gap: 4mm; }
+#TOC .page { margin-left: auto; min-width: 9mm; text-align: right; }
+
+code, pre { font-family: "Noto Sans Mono", "DejaVu Sans Mono", monospace; font-size: 8.8pt; }
+pre {
+  background: #f5f6f8;
+  border-left: 2pt solid #c5ccd6;
+  padding: 2.5mm 3.5mm;
+  margin: 0 0 4mm;
+  line-height: 1.4;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  break-inside: avoid;
+}
+pre > code.sourceCode { white-space: pre-wrap; }
+.note { border: 0.6pt solid #9db4cf; padding: 3mm 4mm 0; margin-bottom: 4mm; }
+table { border-collapse: collapse; margin: 0 auto 4mm; }
+th, td { border-bottom: 0.6pt solid #bbb; padding: 1mm 5mm; text-align: left; }
+dt { font-weight: bold; break-after: avoid; }
+dd { margin: 0 0 1.5mm 7mm; }
+#rhestr-termau ~ dl { columns: 2; column-gap: 10mm; }
+
+/* Darker code colours than Pandoc's own; the same as in mobi.css */
+pre code span.co, pre code span.an, pre code span.cv, pre code span.do, pre code span.in, pre code span.wa { color: #4a5563; } /* comments */
+pre code span.dv, pre code span.fl, pre code span.bn, pre code span.cn { color: #8a3b00; } /* numbers */
+pre code span.st, pre code span.ch, pre code span.sc, pre code span.ss, pre code span.vs { color: #1c5c2e; } /* strings */
+pre code span.kw, pre code span.cf, pre code span.im, pre code span.ot { color: #9c1c3c; } /* keywords */
+pre code span.bu, pre code span.fu, pre code span.dt, pre code span.at { color: #0b4a8f; } /* functions */
+pre code span.op, pre code span.va, pre code span.pp, pre code span.ex { color: #1a1a1a; } /* everything else */
+pre code span.al, pre code span.er { color: #a80000; } /* errors */

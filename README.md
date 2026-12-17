@@ -27,6 +27,8 @@ license.
   pharu â marcio `{term}`...`` drwy'r penodau i roi bybls hofran dros dermau technegol.
 - `TERMINOLOGY.md` — nodiadau ymchwil llawn ar gyfer pob term: ffynhonnell, lefel
   hyder, a rhesymeg. Dechreuwch yma cyn ychwanegu term newydd i `glossary.md`.
+- `scripts/llyfr_cyfan.py` — yn creu'r llyfr cyfan fel PDF, EPUB, MOBI a Markdown i'w
+  lawrlwytho o'r wefan. Rhedwch ar ôl `jupyter-book build .`.
 
 - `chapters/` — every chapter (`chap00.md` = Preface, `chap01.md`–`chap19.md`). Each
   not-yet-translated file carries a "translation status" warning box at the top.
@@ -34,6 +36,9 @@ license.
   with `{term}`...`` markup throughout the chapters to give hover tooltips.
 - `TERMINOLOGY.md` — full research notes for every term: source, confidence level,
   reasoning. Start here before adding a new term to `glossary.md`.
+- `scripts/llyfr_cyfan.py` — makes the whole book as PDF, EPUB, MOBI and Markdown for
+  download from the website. Run it after `jupyter-book build .`. Needs pandoc, Calibre
+  and Google Chrome.
 
 ## Sut i gyfieithu pennod / How to translate a chapter
 

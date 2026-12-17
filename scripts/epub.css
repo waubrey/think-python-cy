@@ -1,0 +1,27 @@
+body { line-height: 1.5; }
+h1, h2, h3, h4 { line-height: 1.25; text-align: left; }
+a.term { color: inherit; text-decoration: none; border-bottom: 1px dotted #777; }
+code, pre { font-family: monospace; font-size: 0.9em; }
+/* Code is light on dark, with every colour set here, so that it stays readable
+   when a reading app switches to its own light or dark theme. */
+pre {
+  background: #1f2733;
+  color: #f2f4f7;
+  padding: 0.6em 0.8em;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+pre code { font-size: 1em; white-space: pre-wrap; color: #f2f4f7; }
+pre code span.co, pre code span.an, pre code span.cv, pre code span.do, pre code span.in, pre code span.wa { color: #b4bfce; } /* comments */
+pre code span.dv, pre code span.fl, pre code span.bn, pre code span.cn { color: #f7c983; } /* numbers */
+pre code span.st, pre code span.ch, pre code span.sc, pre code span.ss, pre code span.vs { color: #a9dfa0; } /* strings */
+pre code span.kw, pre code span.cf, pre code span.im, pre code span.ot { color: #ffabb9; } /* keywords */
+pre code span.bu, pre code span.fu, pre code span.dt, pre code span.at { color: #93cfff; } /* functions */
+pre code span.op, pre code span.va, pre code span.pp, pre code span.ex { color: #f2f4f7; } /* everything else */
+pre code span.al, pre code span.er { color: #ffb3a7; } /* errors */
+img { max-width: 100%; }
+.note { border: 1px solid #9db4cf; padding: 0 0.8em; margin: 1em 0; }
+table { border-collapse: collapse; margin: 1em 0; }
+th, td { border-bottom: 1px solid #bbb; padding: 0.2em 1em; text-align: left; }
+dt { font-weight: bold; }
+dd { margin: 0 0 0.5em 1.2em; }

@@ -1,2 +1,4 @@
 jupyter-book<2
 sphinx-tippy
+pypdf
+pillow

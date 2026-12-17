@@ -1,0 +1,11 @@
+/* Added after epub.css for the MOBI. Older Kindles ignore background colours, so
+   the code has to be dark text that also works on plain white. */
+pre { background: #f5f6f8; color: #1a1a1a; }
+pre code { color: #1a1a1a; }
+pre code span.co, pre code span.an, pre code span.cv, pre code span.do, pre code span.in, pre code span.wa { color: #4a5563; } /* comments */
+pre code span.dv, pre code span.fl, pre code span.bn, pre code span.cn { color: #8a3b00; } /* numbers */
+pre code span.st, pre code span.ch, pre code span.sc, pre code span.ss, pre code span.vs { color: #1c5c2e; } /* strings */
+pre code span.kw, pre code span.cf, pre code span.im, pre code span.ot { color: #9c1c3c; } /* keywords */
+pre code span.bu, pre code span.fu, pre code span.dt, pre code span.at { color: #0b4a8f; } /* functions */
+pre code span.op, pre code span.va, pre code span.pp, pre code span.ex { color: #1a1a1a; } /* everything else */
+pre code span.al, pre code span.er { color: #a80000; } /* errors */
