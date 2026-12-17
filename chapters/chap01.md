@@ -1,12 +1,12 @@
 # Rhaglennu fel ffordd o feddwl
 
-Nod cyntaf y llyfr hwn yw eich dysgu sut i raglennu yn Python.
+Nod cyntaf y llyfr hwn yw eich dysgu sut i {term}`raglennu <rhaglennu>` yn Python.
 Ond mae dysgu rhaglennu yn golygu dysgu ffordd newydd o feddwl, felly ail nod y llyfr
 hwn yw eich helpu i feddwl fel gwyddonydd cyfrifiadurol.
 Mae'r ffordd hon o feddwl yn cyfuno rhai o nodweddion gorau mathemateg, peirianneg, a
 gwyddoniaeth naturiol.
 Fel mathemategwyr, mae gwyddonwyr cyfrifiadurol yn defnyddio {term}`iaith ffurfiol`au i
-ddynodi syniadau — cyfrifiannau yn benodol.
+ddynodi syniadau — {term}`cyfrifiannau <cyfrifiant>` yn benodol.
 Fel peirianwyr, maen nhw'n dylunio pethau, yn cydosod cydrannau i systemau ac yn
 gwerthuso cyfaddawdau ymhlith dewisiadau amgen.
 Fel gwyddonwyr, maen nhw'n arsylwi ymddygiad systemau cymhleth, yn llunio
@@ -19,7 +19,7 @@ llythrennau, a geiriau. A byddwch yn dysgu sut i berfformio gweithrediadau rhify
 Byddwch hefyd yn dechrau dysgu geirfa rhaglennu, gan gynnwys termau fel
 {term}`gweithredydd`, {term}`mynegiad`, {term}`gwerth`, a {term}`math`.
 Mae'r eirfa hon yn bwysig — bydd ei hangen arnoch i ddeall gweddill y llyfr, i
-gyfathrebu â rhaglenwyr eraill, ac i ddefnyddio a deall cynorthwywyr rhithwir.
+gyfathrebu â {term}`rhaglenwyr <rhaglennydd>` eraill, ac i ddefnyddio a deall {term}`cynorthwywyr rhithwir <cynorthwyydd rhithwir>`.
 
 ## Gweithredyddion Rhifyddol
 
@@ -52,26 +52,26 @@ Sylwch mai `42.0` yw canlyniad y rhaniad, nid `42`. Mae hynny oherwydd bod dau f
 rifau yn Python:
 
 * **{term}`cyfanrif`**ion, sy'n cynrychioli rhifau heb ran ffracsiynol na degol, a
-* rhifau pwynt arnawf (**{term}`real`**), sy'n cynrychioli cyfanrifau a rhifau â
+* rhifau {term}`pwynt arnawf` (**{term}`real`**), sy'n cynrychioli cyfanrifau a rhifau â
   phwynt degol.
 
 Os ydych chi'n adio, tynnu, neu luosi dau gyfanrif, cyfanrif yw'r canlyniad. Ond os
 ydych chi'n rhannu dau gyfanrif, rhif pwynt arnawf yw'r canlyniad. Mae Python yn
-darparu gweithredydd arall, `//`, sy'n perfformio rhaniad cyfanrif. Mae canlyniad
+darparu gweithredydd arall, `//`, sy'n perfformio {term}`rhaniad cyfanrif`. Mae canlyniad
 rhaniad cyfanrif bob amser yn gyfanrif.
 
 ```python
 84 // 2
 ```
 
-Gelwir rhaniad cyfanrif hefyd yn "rhaniad llawr" am ei fod bob amser yn talgrynnu i
+Gelwir rhaniad cyfanrif hefyd yn "rhaniad llawr" am ei fod bob amser yn {term}`talgrynnu` i
 lawr (tuag at y "llawr").
 
 ```python
 85 // 2
 ```
 
-Yn olaf, mae'r gweithredydd `**` yn perfformio esbonyddiad; hynny yw, mae'n codi rhif
+Yn olaf, mae'r gweithredydd `**` yn perfformio {term}`esbonyddiad`; hynny yw, mae'n codi rhif
 i bŵer:
 
 ```python
@@ -79,7 +79,7 @@ i bŵer:
 ```
 
 Mewn rhai ieithoedd eraill, defnyddir y to bach, `^`, ar gyfer esbonyddiad, ond yn
-Python mae'n weithredydd didol o'r enw XOR. Os nad ydych yn gyfarwydd â gweithredyddion
+Python mae'n {term}`weithredydd didol <gweithredydd didol>` o'r enw XOR. Os nad ydych yn gyfarwydd â gweithredyddion
 didol, gallai'r canlyniad fod yn annisgwyl:
 
 ```python
@@ -99,7 +99,7 @@ cynnwys dau weithredydd.
 6 + 6 ** 2
 ```
 
-Sylwch fod esbonyddiad yn digwydd cyn adio. Mae Python yn dilyn trefn y gweithrediadau
+Sylwch fod esbonyddiad yn digwydd cyn adio. Mae Python yn dilyn {term}`trefn y gweithrediadau`
 y gallech fod wedi'u dysgu mewn gwers fathemateg: mae esbonyddiad yn digwydd cyn
 lluosi a rhannu, sy'n digwydd cyn adio a thynnu.
 
@@ -109,7 +109,7 @@ Yn yr enghraifft ganlynol, mae lluosi'n digwydd cyn adio.
 12 + 5 * 6
 ```
 
-Os ydych chi am i'r adio ddigwydd yn gyntaf, gallwch ddefnyddio cromfachau.
+Os ydych chi am i'r adio ddigwydd yn gyntaf, gallwch ddefnyddio {term}`cromfachau`.
 
 ```python
 (12 + 5) * 6
@@ -132,7 +132,7 @@ round(42.4)
 round(42.6)
 ```
 
-Mae'r swyddogaeth `abs` yn cyfrifo gwerth absoliwt rhif. Ar gyfer rhif positif, y rhif
+Mae'r swyddogaeth `abs` yn cyfrifo {term}`gwerth absoliwt` rhif. Ar gyfer rhif positif, y rhif
 ei hun yw'r gwerth absoliwt.
 
 ```python
@@ -149,7 +149,7 @@ Pan fyddwn yn defnyddio swyddogaeth fel hyn, dywedwn ein bod yn **galw** y
 swyddogaeth. Mynegiad sy'n galw swyddogaeth yw **{term}`galwad swyddogaeth`**.
 
 Wrth alw swyddogaeth, mae'r cromfachau'n ofynnol. Os byddwch yn eu gadael allan,
-byddwch yn cael neges wall.
+byddwch yn cael {term}`neges wall`.
 
 ```{note}
 Mae'r gell ganlynol yn defnyddio `%%expect`, sef "gorchymyn hud" Jupyter sy'n golygu
@@ -183,10 +183,10 @@ rhywfaint o wybodaeth ychwanegol y byddaf yn ei esbonio yn ddiweddarach.
 
 ## Llinynnau
 
-Yn ogystal â rhifau, gall Python hefyd gynrychioli dilyniannau o lythrennau, a elwir
+Yn ogystal â rhifau, gall Python hefyd gynrychioli {term}`dilyniannau <dilyniant>` o lythrennau, a elwir
 yn **{term}`llinyn`**nau am fod y llythrennau wedi'u llinynnu gyda'i gilydd fel
 gleiniau ar gadwyn. I ysgrifennu llinyn, gallwn roi dilyniant o lythrennau y tu mewn i
-ddyfynodau syth.
+{term}`ddyfynodau <dyfynodau>` syth.
 
 ```python
 'Hello'
@@ -369,7 +369,7 @@ gwahaniaethau pwysig:
 
 * **Amwysedd**: Mae ieithoedd naturiol yn llawn amwysedd, y mae pobl yn ymdopi ag ef
   drwy ddefnyddio cliwiau cyd-destunol a gwybodaeth arall. Dyluniwyd ieithoedd
-  ffurfiol i fod bron neu'n gyfan gwbl ddiamwys, sy'n golygu bod gan unrhyw raglen un
+  ffurfiol i fod bron neu'n gyfan gwbl ddiamwys, sy'n golygu bod gan unrhyw {term}`raglen <rhaglen>` un
   ystyr yn union, waeth beth fo'r cyd-destun.
 
 * **Gormodedd**: Er mwyn gwneud iawn am amwysedd a lleihau camddealltwriaeth, mae
@@ -410,62 +410,62 @@ fel hon, gyda awgrymiadau ar gyfer dadnamu. Gobeithio y byddan nhw'n helpu!
 
 ## Rhestr Termau'r Bennod
 
-**gweithredydd rhifyddol:**
+**{term}`gweithredydd rhifyddol`:**
 Symbol, fel `+` a `*`, sy'n dynodi gweithrediad rhifyddol fel adio neu luosi.
 
-**cyfanrif:**
+**{term}`cyfanrif`:**
 Math sy'n cynrychioli rhifau heb ran ffracsiynol na degol.
 
-**pwynt arnawf (real):**
+**{term}`pwynt arnawf (real) <pwynt arnawf>`:**
 Math sy'n cynrychioli cyfanrifau a rhifau â rhannau degol.
 
-**rhaniad cyfanrif:**
+**{term}`rhaniad cyfanrif`:**
 Gweithredydd, `//`, sy'n rhannu dau rif ac yn talgrynnu i lawr i gyfanrif.
 
-**mynegiad:**
+**{term}`mynegiad`:**
 Cyfuniad o newidynnau, gwerthoedd, a gweithredyddion.
 
-**gwerth:**
+**{term}`gwerth`:**
 Cyfanrif, rhif pwynt arnawf, neu linyn — neu un o fathau eraill o werthoedd y byddwn
 yn eu gweld yn ddiweddarach.
 
-**swyddogaeth:**
+**{term}`swyddogaeth`:**
 Dilyniant o osodiadau sydd ag enw ac sy'n perfformio rhyw weithrediad defnyddiol. Gall
 swyddogaethau gymryd dadleuon neu beidio, a gallant gynhyrchu canlyniad neu beidio.
 
-**galwad swyddogaeth:**
+**{term}`galwad swyddogaeth`:**
 Mynegiad — neu ran o fynegiad — sy'n rhedeg swyddogaeth. Mae'n cynnwys enw'r
 swyddogaeth wedi'i ddilyn gan restr o ddadleuon mewn cromfachau.
 
-**gwall cystrawen:**
+**{term}`gwall cystrawen`:**
 Gwall mewn rhaglen sy'n ei gwneud hi'n amhosibl ei dosrannu — ac felly'n amhosibl ei
 rhedeg.
 
-**llinyn:**
+**{term}`llinyn`:**
 Math sy'n cynrychioli dilyniannau o nodau.
 
-**cydgatenu:**
+**{term}`cydgatenu`:**
 Cydio dau linyn ben-wrth-ben.
 
-**math:**
+**{term}`math`:**
 Categori o werthoedd. Y mathau rydym wedi'u gweld hyd yn hyn yw cyfanrifau (math
 `int`), rhifau pwynt arnawf (math `float`), a llinynnau (math `str`).
 
-**gweithredyn:**
+**{term}`gweithredyn`:**
 Un o'r gwerthoedd y mae gweithredydd yn gweithredu arno.
 
-**iaith naturiol:**
+**{term}`iaith naturiol`:**
 Unrhyw un o'r ieithoedd y mae pobl yn eu siarad sydd wedi esblygu'n naturiol.
 
-**iaith ffurfiol:**
+**{term}`iaith ffurfiol`:**
 Unrhyw un o'r ieithoedd y mae pobl wedi'u dylunio at ddibenion penodol, fel
 cynrychioli syniadau mathemategol neu raglenni cyfrifiadurol. Mae pob iaith raglennu
 yn iaith ffurfiol.
 
-**nam:**
+**{term}`nam`:**
 Gwall mewn rhaglen.
 
-**dadnamu:**
+**{term}`dadnamu`:**
 Y broses o ddod o hyd i wallau a'u cywiro.
 
 ## Ymarferion
@@ -491,10 +491,10 @@ Dyma rai pynciau y gallech ofyn amdanynt i gynorthwyydd rhithwir:
 * Soniais hefyd am y drefn gweithredu. Am fwy o fanylion, gofynnwch "Beth yw'r drefn
   gweithredu yn Python?"
 * Gall y swyddogaeth `round`, a ddefnyddiwyd gennym i dalgrynnu rhif pwynt arnawf i'r
-  cyfanrif agosaf, gymryd ail ddadl. Ceisiwch ofyn "Beth yw dadleuon y swyddogaeth
+  cyfanrif agosaf, gymryd ail {term}`ddadl <dadl>`. Ceisiwch ofyn "Beth yw dadleuon y swyddogaeth
   round?" neu "Sut rwy'n talgrynnu pi i dri lle degol?"
 * Mae un gweithredydd rhifyddol arall na soniais amdano; ceisiwch ofyn "Beth yw'r
-  gweithredydd modwlws yn Python?"
+  {term}`gweithredydd modwlws` yn Python?"
 
 Mae'r rhan fwyaf o gynorthwywyr rhithwir yn gwybod am Python, felly maen nhw'n ateb
 cwestiynau fel hyn yn weddol ddibynadwy. Ond cofiwch fod y teclynnau hyn yn gwneud
@@ -565,7 +565,7 @@ rhifyddol.
 
 5. Beth yw eich cyflymder cyfartalog mewn milltiroedd yr awr?
 
-Os ydych eisoes yn gwybod am newidynnau, gallwch eu defnyddio ar gyfer yr ymarfer
+Os ydych eisoes yn gwybod am {term}`newidynnau <newidyn>`, gallwch eu defnyddio ar gyfer yr ymarfer
 hwn. Os nad ydych, gallwch wneud yr ymarfer heb eu defnyddio — ac yna byddwn yn eu
 gweld yn y bennod nesaf.
 

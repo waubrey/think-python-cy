@@ -1,7 +1,7 @@
 # Amodau a Dychweliad
 
-Prif bwnc y bennod hon yw'r gosodiad `if`, sy'n cyflawni gwahanol god yn dibynnu
-ar gyflwr y rhaglen. A chyda'r gosodiad `if` byddwn yn gallu archwilio un o'r
+Prif bwnc y bennod hon yw'r {term}`gosodiad` `if`, sy'n cyflawni gwahanol god yn dibynnu
+ar gyflwr y {term}`rhaglen`. A chyda'r gosodiad `if` byddwn yn gallu archwilio un o'r
 syniadau mwyaf pwerus mewn cyfrifiadureg, **{term}`dychweliad`**.
 
 Ond byddwn yn dechrau gyda thair nodwedd newydd: y gweithredydd modwlws,
@@ -9,10 +9,10 @@ mynegiadau Boole, a gweithredyddion rhesymegol.
 
 ## Rhaniad Cyfanrif a Modwlws
 
-Cofiwch fod y gweithredydd rhaniad cyfanrif, `//`, yn rhannu dau rif ac yn
-talgrynnu i lawr i gyfanrif. Er enghraifft, tybiwch fod amser rhedeg ffilm yn
+Cofiwch fod y {term}`gweithredydd` {term}`rhaniad cyfanrif`, `//`, yn rhannu dau rif ac yn
+{term}`talgrynnu` i lawr i {term}`gyfanrif <cyfanrif>`. Er enghraifft, tybiwch fod amser rhedeg ffilm yn
 105 munud. Efallai yr hoffech wybod hyd hynny mewn oriau. Mae rhaniad
-confensiynol yn dychwelyd rhif pwynt arnawf:
+confensiynol yn {term}`dychwelyd` rhif {term}`pwynt arnawf`:
 
 ```python
 minutes = 105
@@ -44,7 +44,7 @@ remainder
 ```
 
 Mae'r gweithredydd modwlws yn fwy defnyddiol nag y gallai ymddangos. Er
-enghraifft, gall wirio a yw un rhif yn rhanadwy ag un arall — os yw `x % y` yn
+enghraifft, gall wirio a yw un rhif yn {term}`rhanadwy` ag un arall — os yw `x % y` yn
 sero, mae `x` yn rhanadwy â `y`.
 
 Hefyd, gall dynnu'r digid neu'r digidau mwyaf i'r dde o rif. Er enghraifft, mae
@@ -75,9 +75,9 @@ Byddai'r digwyddiad yn gorffen am 2 y prynhawn.
 
 ## Mynegiadau Boole
 
-Mae **{term}`mynegiad Boole`** yn fynegiad sy'n wir neu'n anwir. Er enghraifft,
+Mae **{term}`mynegiad Boole`** yn {term}`fynegiad <mynegiad>` sy'n wir neu'n anwir. Er enghraifft,
 mae'r mynegiadau canlynol yn defnyddio'r gweithredydd hafal, `==`, sy'n cymharu
-dau werth ac yn cynhyrchu `True` os ydynt yn hafal a `False` fel arall:
+dau {term}`werth <gwerth>` ac yn cynhyrchu `True` os ydynt yn hafal a `False` fel arall:
 
 ```python
 5 == 5
@@ -88,7 +88,7 @@ dau werth ac yn cynhyrchu `True` os ydynt yn hafal a `False` fel arall:
 ```
 
 Camgymeriad cyffredin yw defnyddio un arwydd hafal (`=`) yn lle dau arwydd hafal
-(`==`). Cofiwch fod `=` yn neilltuo gwerth i newidyn ac mae `==` yn cymharu dau
+(`==`). Cofiwch fod `=` yn {term}`neilltuo` gwerth i {term}`newidyn` ac mae `==` yn cymharu dau
 werth.
 
 ```python
@@ -100,8 +100,8 @@ y = 7
 x == y
 ```
 
-Mae `True` a `False` yn werthoedd arbennig sy'n perthyn i'r math `bool`; nid
-ydynt yn llinynnau:
+Mae `True` a `False` yn werthoedd arbennig sy'n perthyn i'r {term}`math` `bool`; nid
+ydynt yn {term}`llinynnau <llinyn>`:
 
 ```python
 type(True)
@@ -136,7 +136,7 @@ x <= y               # x is less than or equal to y
 
 ## Gweithredyddion Rhesymegol
 
-I gyfuno gwerthoedd Boole yn fynegiadau, gallwn ddefnyddio
+I gyfuno gwerthoedd {term}`Boole` yn fynegiadau, gallwn ddefnyddio
 **{term}`gweithredydd rhesymegol`**ion. Y rhai mwyaf cyffredin yw `and`, `or`, a
 `not`. Mae ystyr y gweithredyddion hyn yn debyg i'w hystyr yn Saesneg. Er
 enghraifft, gwerth y mynegiad canlynol yw `True` dim ond os yw `x` yn fwy na `0`
@@ -160,7 +160,7 @@ mynegiad canlynol yn `True` os yw `x > y` yn `False`.
 not x > y
 ```
 
-A siarad yn fanwl gywir, dylai weithredynnau gweithredydd rhesymegol fod yn
+A siarad yn fanwl gywir, dylai {term}`weithredynnau <gweithredyn>` gweithredydd rhesymegol fod yn
 fynegiadau Boole, ond nid yw Python yn llym iawn. Caiff unrhyw rif nad yw'n sero
 ei ddehongli fel `True`:
 
@@ -183,9 +183,9 @@ if x > 0:
     print('x is positive')
 ```
 
-Mae `if` yn allweddair Python. Mae gan osodiadau `if` yr un strwythur â
-diffiniadau swyddogaeth: pennawd wedi'i ddilyn gan osodiad neu ddilyniant o
-osodiadau wedi'u mewnoli a elwir yn **{term}`bloc`**.
+Mae `if` yn {term}`allweddair` Python. Mae gan osodiadau `if` yr un strwythur â
+{term}`diffiniadau swyddogaeth <diffiniad swyddogaeth>`: {term}`pennawd` wedi'i ddilyn gan osodiad neu ddilyniant o
+osodiadau wedi'u {term}`mewnoli` a elwir yn **{term}`bloc`**.
 
 Gelwir y mynegiad Boole ar ôl `if` yn **{term}`amod`**. Os yw'n wir, mae'r
 gosodiadau yn y bloc mewnoledig yn rhedeg. Os nad yw, nid ydynt.
@@ -201,12 +201,12 @@ if x < 0:
     pass          # TODO: need to handle negative values!
 ```
 
-Mae'r gair `TODO` mewn sylwad yn atgoffâd confensiynol fod rhywbeth sydd angen
+Mae'r gair `TODO` mewn {term}`sylwad` yn atgoffâd confensiynol fod rhywbeth sydd angen
 i chi ei wneud yn ddiweddarach.
 
 ## Y Cymal else
 
-Gall gosodiad `if` gael ail ran, a elwir yn gymal `else`. Mae'r gystrawen yn
+Gall gosodiad `if` gael ail ran, a elwir yn {term}`gymal <cymal>` `else`. Mae'r gystrawen yn
 edrych fel hyn:
 
 ```python
@@ -230,7 +230,7 @@ amgen yn rhedeg. Gelwir y dewisiadau amgen yn **{term}`cangen`**nau.
 ## Amodolion Cadwynol
 
 Weithiau mae mwy na dau bosibilrwydd ac mae angen mwy na dwy gangen arnom.
-Un ffordd o fynegi cyfrifiant fel hynny yw **{term}`amodol cadwynol`**, sy'n
+Un ffordd o fynegi {term}`cyfrifiant` fel hynny yw **{term}`amodol cadwynol`**, sy'n
 cynnwys cymal `elif`.
 
 ```python
@@ -271,7 +271,7 @@ gosodiad syml. Mae'r ail gangen yn cynnwys gosodiad `if` arall, sydd â dwy
 gangen ei hun. Mae'r ddwy gangen hynny'n osodiadau syml, er y gallent fod wedi
 bod yn osodiadau amodol hefyd.
 
-Er bod mewnoliad y gosodiadau'n gwneud y strwythur yn amlwg, gall
+Er bod {term}`mewnoliad` y gosodiadau'n gwneud y strwythur yn amlwg, gall
 **{term}`amodol nythol`**ion fod yn anodd eu darllen. Awgrymaf eich bod yn eu
 hosgoi pan allwch.
 
@@ -301,7 +301,7 @@ if 0 < x < 10:
 
 ## Dychweliad
 
-Mae'n gyfreithlon i swyddogaeth alw ei hun. Efallai nad yw'n amlwg pam mae
+Mae'n gyfreithlon i {term}`swyddogaeth` alw ei hun. Efallai nad yw'n amlwg pam mae
 hynny'n beth da, ond mae'n troi allan i fod yn un o'r pethau mwyaf hudolus y
 gall rhaglen ei wneud. Dyma enghraifft.
 
@@ -315,7 +315,7 @@ def countdown(n):
 ```
 
 Os yw `n` yn 0 neu'n negatif, mae `countdown` yn allbynnu'r gair, "Blastoff!"
-Fel arall, mae'n allbynnu `n` ac yna'n galw ei hun, gan basio `n-1` fel dadl.
+Fel arall, mae'n allbynnu `n` ac yna'n galw ei hun, gan basio `n-1` fel {term}`dadl`.
 
 Dyma beth sy'n digwydd pan alwn y swyddogaeth hon gyda'r ddadl `3`.
 
@@ -323,7 +323,7 @@ Dyma beth sy'n digwydd pan alwn y swyddogaeth hon gyda'r ddadl `3`.
 countdown(3)
 ```
 
-Mae cyflawniad `countdown` yn dechrau gyda `n=3`, ac am fod `n` yn fwy na `0`,
+Mae {term}`cyflawniad` `countdown` yn dechrau gyda `n=3`, ac am fod `n` yn fwy na `0`,
 mae'n dangos `3`, ac yna'n galw ei hun...
 
 > Mae cyflawniad `countdown` yn dechrau gyda `n=2`, ac am fod `n` yn fwy na `0`,
@@ -364,13 +364,13 @@ print_n_times('Spam ', 4)
 ```
 
 Ar gyfer enghreifftiau syml fel hyn, mae'n debyg ei bod hi'n haws defnyddio
-dolen `for`. Ond fe welwn enghreifftiau yn ddiweddarach sy'n anodd eu
+{term}`dolen` `for`. Ond fe welwn enghreifftiau yn ddiweddarach sy'n anodd eu
 hysgrifennu gyda dolen `for` ac yn hawdd eu hysgrifennu gyda dychweliad, felly
 mae'n dda dechrau'n gynnar.
 
 ## Diagramau Pentwr ar gyfer Swyddogaethau Dychweliadol
 
-Dyma ddiagram pentwr sy'n dangos y fframiau a grëwyd pan alwom `countdown` gyda
+Dyma {term}`ddiagram pentwr <diagram pentwr>` sy'n dangos y {term}`fframiau <ffram>` a grëwyd pan alwom `countdown` gyda
 `n = 3`.
 
 ```python
@@ -395,7 +395,7 @@ bbox = stack.draw(ax, x, y)
 # adjust(x, y, bbox)
 ```
 
-Mae gan y pedair ffram `countdown` wahanol werthoedd ar gyfer y paramedr `n`.
+Mae gan y pedair ffram `countdown` wahanol werthoedd ar gyfer y {term}`paramedr` `n`.
 Gelwir gwaelod y pentwr, lle mae `n=0`, yn **{term}`achos sylfaenol`**. Nid yw'n
 gwneud galwad ddychweliadol, felly nid oes rhagor o fframiau.
 
@@ -431,7 +431,7 @@ def recurse():
 
 Bob tro y gelwir `recurse`, mae'n galw ei hun, sy'n creu ffram arall. Yn Python,
 mae cyfyngiad ar nifer y fframiau a all fod ar y pentwr ar yr un pryd. Os bydd
-rhaglen yn mynd y tu hwnt i'r cyfyngiad, mae'n achosi gwall rhedeg.
+rhaglen yn mynd y tu hwnt i'r cyfyngiad, mae'n achosi {term}`gwall rhedeg`.
 
 ```python
 %xmode Context
@@ -443,7 +443,7 @@ rhaglen yn mynd y tu hwnt i'r cyfyngiad, mae'n achosi gwall rhedeg.
 recurse()
 ```
 
-Mae'r hanes galwadau'n dangos bod bron 3000 o fframiau ar y pentwr pan
+Mae'r {term}`hanes galwadau`'n dangos bod bron 3000 o fframiau ar y pentwr pan
 ddigwyddodd y gwall.
 
 Os dowch ar draws dychweliad anfeidrol ar ddamwain, adolygwch eich swyddogaeth
@@ -452,10 +452,10 @@ oes achos sylfaenol, gwiriwch a ydych yn sicr o'i gyrraedd.
 
 ## Mewnbwn Bysellfwrdd
 
-Nid yw'r rhaglenni rydym wedi'u hysgrifennu hyd yn hyn yn derbyn unrhyw fewnbwn
+Nid yw'r rhaglenni rydym wedi'u hysgrifennu hyd yn hyn yn derbyn unrhyw {term}`fewnbwn <mewnbwn>`
 gan y defnyddiwr. Maent yn gwneud yr un peth bob tro.
 
-Mae Python yn darparu swyddogaeth gynhenid o'r enw `input` sy'n stopio'r
+Mae Python yn darparu swyddogaeth {term}`gynhenid <cynhenid>` o'r enw `input` sy'n stopio'r
 rhaglen ac yn aros i'r defnyddiwr deipio rhywbeth. Pan fydd y defnyddiwr yn
 pwyso *Return* neu *Enter*, mae'r rhaglen yn ailddechrau ac mae `input` yn
 dychwelyd yr hyn a deipiodd y defnyddiwr fel llinyn.
@@ -468,7 +468,7 @@ dychwelyd yr hyn a deipiodd y defnyddiwr fel llinyn.
 text = input()
 ```
 
-Cyn cael mewnbwn gan y defnyddiwr, efallai yr hoffech ddangos anogiad yn
+Cyn cael mewnbwn gan y defnyddiwr, efallai yr hoffech ddangos {term}`anogiad` yn
 dweud wrth y defnyddiwr beth i'w deipio. Gall `input` gymryd anogiad fel dadl:
 
 ```python
@@ -481,7 +481,7 @@ name
 ```
 
 Mae'r dilyniant `\n` ar ddiwedd yr anogiad yn cynrychioli **{term}`llinell newydd`**,
-sef nod arbennig sy'n achosi toriad llinell — fel hyn mae mewnbwn y defnyddiwr
+sef {term}`nod` arbennig sy'n achosi toriad llinell — fel hyn mae mewnbwn y defnyddiwr
 yn ymddangos o dan yr anogiad.
 
 Os ydych yn disgwyl i'r defnyddiwr deipio cyfanrif, gallwch ddefnyddio'r
@@ -513,7 +513,7 @@ Fe welwn sut i drin y math hwn o wall yn ddiweddarach.
 
 ## Dadnamu
 
-Pan ddigwydd gwall cystrawen neu wall rhedeg, mae'r neges wall yn cynnwys
+Pan ddigwydd {term}`gwall cystrawen` neu wall rhedeg, mae'r {term}`neges wall` yn cynnwys
 llawer o wybodaeth, ond gall fod yn llethol. Fel arfer y rhannau mwyaf
 defnyddiol yw:
 
@@ -564,61 +564,61 @@ peidiwch â thybio bod popeth a ddywedir yn gywir.
 
 ## Rhestr Termau'r Bennod
 
-**dychweliad:**
+**{term}`dychweliad`:**
 Y broses o alw'r swyddogaeth sy'n cyflawni ar hyn o bryd.
 
-**gweithredydd modwlws:**
+**{term}`gweithredydd modwlws`:**
 Gweithredydd, `%`, sy'n gweithio ar gyfanrifau ac yn dychwelyd y gweddill pan
 rennir un rhif ag un arall.
 
-**mynegiad Boole:**
+**{term}`mynegiad Boole`:**
 Mynegiad y mae ei werth naill ai'n `True` neu'n `False`.
 
-**gweithredydd perthynol:**
+**{term}`gweithredydd perthynol`:**
 Un o'r gweithredyddion sy'n cymharu ei weithredynnau: `==`, `!=`, `>`, `<`,
 `>=`, a `<=`.
 
-**gweithredydd rhesymegol:**
+**{term}`gweithredydd rhesymegol`:**
 Un o'r gweithredyddion sy'n cyfuno mynegiadau Boole, gan gynnwys `and`, `or`,
 a `not`.
 
-**gosodiad amodol:**
+**{term}`gosodiad amodol`:**
 Gosodiad sy'n rheoli llif cyflawniad yn dibynnu ar ryw amod.
 
-**amod:**
+**{term}`amod`:**
 Y mynegiad Boole mewn gosodiad amodol sy'n pennu pa gangen sy'n rhedeg.
 
-**bloc:**
+**{term}`bloc`:**
 Un neu fwy o osodiadau wedi'u mewnoli i ddangos eu bod yn rhan o osodiad arall.
 
-**cangen:**
+**{term}`cangen`:**
 Un o'r dilyniannau amgen o osodiadau mewn gosodiad amodol.
 
-**amodol cadwynol:**
+**{term}`amodol cadwynol`:**
 Gosodiad amodol gyda chyfres o ganghennau amgen.
 
-**amodol nythol:**
+**{term}`amodol nythol`:**
 Gosodiad amodol sy'n ymddangos yn un o ganghennau gosodiad amodol arall.
 
-**dychweliadol:**
+**{term}`dychweliadol`:**
 Mae swyddogaeth sy'n galw ei hun yn ddychweliadol.
 
-**achos sylfaenol:**
+**{term}`achos sylfaenol`:**
 Cangen amodol mewn swyddogaeth ddychweliadol nad yw'n gwneud galwad
 ddychweliadol.
 
-**dychweliad anfeidrol:**
+**{term}`dychweliad anfeidrol`:**
 Dychweliad nad oes ganddo achos sylfaenol, neu nad yw byth yn ei gyrraedd. Yn
 y pen draw, mae dychweliad anfeidrol yn achosi gwall rhedeg.
 
-**llinell newydd:**
+**{term}`llinell newydd`:**
 Nod sy'n creu toriad llinell rhwng dwy ran o linyn.
 
 ## Ymarferion
 
 ### Gofyn i gynorthwyydd rhithwir
 
-* Gofynnwch i gynorthwyydd rhithwir, "Beth yw rhai defnyddiau o'r gweithredydd
+* Gofynnwch i {term}`gynorthwyydd rhithwir <cynorthwyydd rhithwir>`, "Beth yw rhai defnyddiau o'r gweithredydd
   modwlws?"
 
 * Mae Python yn darparu gweithredyddion i gyfrifo'r gweithrediadau rhesymegol
@@ -684,7 +684,7 @@ i'w drwsio. Gludwch y datrysiad y mae'n ei ddarparu yn ôl yma a'i brofi.
 
 ### Ymarfer
 
-Mae'r modiwl `time` yn darparu swyddogaeth, a elwir hefyd yn `time`, sy'n
+Mae'r {term}`modiwl` `time` yn darparu swyddogaeth, a elwir hefyd yn `time`, sy'n
 dychwelyd nifer yr eiliadau ers "epoch Unix", sef Ionawr 1, 1970, 00:00:00 UTC
 (Amser Cydgysylltiedig Cyffredinol).
 
@@ -759,7 +759,7 @@ is_triangle(1, 1, 12)   # should be No
 
 ### Ymarfer
 
-Beth yw allbwn y rhaglen ganlynol? Tynnwch ddiagram pentwr sy'n dangos cyflwr
+Beth yw {term}`allbwn` y rhaglen ganlynol? Tynnwch ddiagram pentwr sy'n dangos cyflwr
 y rhaglen pan fydd yn argraffu'r canlyniad.
 
 ```python
@@ -874,7 +874,7 @@ defnyddio'r modiwl hwn.
 
 Fel enghraifft, gofynnwch i gynorthwyydd rhithwir am raglen sy'n tynnu triongl
 Sierpiński. Dylai'r cod a gewch fod yn fan cychwyn da, ond efallai y bydd yn
-rhaid i chi wneud ychydig o ddadnamu. Os nad yw'r ymgais gyntaf yn gweithio,
+rhaid i chi wneud ychydig o {term}`ddadnamu <dadnamu>`. Os nad yw'r ymgais gyntaf yn gweithio,
 gallwch ddweud wrth y cynorthwyydd rhithwir beth ddigwyddodd a gofyn am help —
 neu gallwch ei ddadnamu eich hun.
 

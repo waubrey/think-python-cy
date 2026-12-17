@@ -8,12 +8,12 @@
 
 ## Ar Gyfer Pwy Mae'r Llyfr Hwn?
 
-Os ydych am ddysgu rhaglennu, rydych wedi dod i'r lle iawn. Python yw un o'r ieithoedd
+Os ydych am ddysgu {term}`rhaglennu`, rydych wedi dod i'r lle iawn. Python yw un o'r ieithoedd
 rhaglennu gorau i ddechreuwyr — ac mae hefyd yn un o'r sgiliau y mae'r galw mwyaf
 amdanynt.
 
 Rydych hefyd wedi dod ar yr adeg iawn, oherwydd mae'n debyg ei bod yn haws dysgu
-rhaglennu nawr nag erioed o'r blaen. Gyda chynorthwywyr rhithwir fel ChatGPT, nid oes
+rhaglennu nawr nag erioed o'r blaen. Gyda {term}`chynorthwywyr rhithwir <cynorthwyydd rhithwir>` fel ChatGPT, nid oes
 rhaid i chi ddysgu ar eich pen eich hun. Drwy gydol y llyfr hwn, byddaf yn awgrymu
 ffyrdd y gallwch ddefnyddio'r teclynnau hyn i gyflymu eich dysgu.
 
@@ -22,9 +22,9 @@ phobl sydd â rhywfaint o brofiad mewn iaith raglennu arall. Os oes gennych brof
 sylweddol o Python, efallai y bydd yr ychydig benodau cyntaf yn rhy araf i chi.
 
 Un o heriau dysgu rhaglennu yw bod yn rhaid i chi ddysgu *dwy* iaith: un yw'r iaith
-raglennu ei hun; y llall yw'r eirfa a ddefnyddiwn i siarad am raglenni. Os dysgwch yr
+raglennu ei hun; y llall yw'r eirfa a ddefnyddiwn i siarad am {term}`raglenni <rhaglen>`. Os dysgwch yr
 iaith raglennu yn unig, rydych yn debygol o gael problemau pan fydd angen i chi
-ddehongli neges gwall, darllen dogfennaeth, siarad â pherson arall, neu ddefnyddio
+ddehongli {term}`neges gwall <neges wall>`, darllen dogfennaeth, siarad â pherson arall, neu ddefnyddio
 cynorthwywyr rhithwir. Os ydych wedi gwneud rhywfaint o raglennu, ond heb ddysgu'r ail
 iaith hon hefyd, gobeithio y bydd y llyfr hwn yn ddefnyddiol i chi.
 
@@ -43,7 +43,7 @@ pennod lle gallwch ymarfer yr hyn rydych wedi'i ddysgu.
 
 Os darllenwch yn ofalus a gweithio ar yr ymarferion yn gyson, byddwch yn gwneud
 cynnydd. Ond fe'ch rhybuddiaf nawr — nid yw dysgu rhaglennu'n hawdd, a gall fod yn
-rhwystredig hyd yn oed i raglenwyr profiadol. Wrth i ni fynd ymlaen, byddaf yn awgrymu
+rhwystredig hyd yn oed i {term}`raglenwyr <rhaglennydd>` profiadol. Wrth i ni fynd ymlaen, byddaf yn awgrymu
 strategaethau i'ch helpu i ysgrifennu rhaglenni cywir a thrwsio rhai anghywir.
 
 ## Llywio Drwy'r Llyfr
@@ -51,32 +51,30 @@ strategaethau i'ch helpu i ysgrifennu rhaglenni cywir a thrwsio rhai anghywir.
 Mae pob pennod yn y llyfr hwn yn adeiladu ar y rhai blaenorol, felly dylech eu darllen
 mewn trefn a chymryd amser i weithio ar yr ymarferion cyn symud ymlaen.
 
-Mae'r chwe phennod gyntaf yn cyflwyno elfennau sylfaenol fel rhifyddeg, gosodiadau
-amodol, a {term}`dolen`ni. Maent hefyd yn cyflwyno'r cysyniad pwysicaf ym maes
+Mae'r chwe phennod gyntaf yn cyflwyno elfennau sylfaenol fel rhifyddeg, {term}`gosodiadau amodol <gosodiad amodol>`, a {term}`dolen`ni. Maent hefyd yn cyflwyno'r cysyniad pwysicaf ym maes
 rhaglennu, sef {term}`swyddogaeth`au, a ffordd bwerus o'u defnyddio, sef
 {term}`dychweliad`.
 
 Mae Penodau 7 ac 8 yn cyflwyno {term}`llinyn`nau — a all gynrychioli llythrennau,
 geiriau, a brawddegau — ac {term}`algorithm`au ar gyfer gweithio gyda nhw.
 
-Mae Penodau 9 i 12 yn cyflwyno strwythurau data craidd Python — {term}`rhestr`i,
+Mae Penodau 9 i 12 yn cyflwyno {term}`strwythurau data <strwythur data>` craidd Python — {term}`rhestr`i,
 {term}`geiriadur`on, a {term}`tŵpl`s — sy'n declynnau pwerus ar gyfer ysgrifennu
 rhaglenni effeithlon. Mae Pennod 12 yn cyflwyno algorithmau ar gyfer dadansoddi testun
-a chynhyrchu testun newydd ar hap. Mae algorithmau fel y rhain wrth wraidd modelau
-iaith fawr (LLMs), felly bydd y bennod hon yn rhoi syniad i chi o sut mae teclynnau
+a chynhyrchu testun newydd ar hap. Mae algorithmau fel y rhain wrth wraidd {term}`modelau iaith fawr <model iaith fawr>` (LLMs), felly bydd y bennod hon yn rhoi syniad i chi o sut mae teclynnau
 fel ChatGPT yn gweithio.
 
 Mae Pennod 13 yn ymwneud â ffyrdd o storio data mewn storfa hirdymor — ffeiliau a
-chronfeydd data. Fel ymarfer, gallwch ysgrifennu rhaglen sy'n chwilio system ffeiliau
+{term}`chronfeydd data <cronfa ddata>`. Fel ymarfer, gallwch ysgrifennu rhaglen sy'n chwilio system ffeiliau
 ac yn dod o hyd i ffeiliau dyblyg.
 
-Mae Penodau 14 i 17 yn cyflwyno rhaglennu gwrthrych-gyfeiriadol (OOP), sy'n ffordd o
-drefnu rhaglenni a'r data y maent yn gweithio gydag ef. Mae llawer o lyfrgelloedd
+Mae Penodau 14 i 17 yn cyflwyno {term}`rhaglennu gwrthrych-gyfeiriadol <Rhaglennu Gwrthrych-gyfeiriadol>` (OOP), sy'n ffordd o
+drefnu rhaglenni a'r data y maent yn gweithio gydag ef. Mae llawer o {term}`lyfrgelloedd <llyfrgell>`
 Python wedi'u hysgrifennu mewn arddull wrthrych-gyfeiriadol, felly bydd y penodau hyn
 yn eich helpu i ddeall eu dyluniad — a diffinio eich {term}`gwrthrych`au eich hun.
 
 Nid nod y llyfr hwn yw trafod yr iaith Python gyfan. Yn hytrach, rwy'n canolbwyntio ar
-is-set o'r iaith sy'n darparu'r gallu mwyaf gyda'r nifer lleiaf o gysyniadau. Serch
+{term}`is-set` o'r iaith sy'n darparu'r gallu mwyaf gyda'r nifer lleiaf o gysyniadau. Serch
 hynny, mae gan Python lawer o nodweddion y gallwch eu defnyddio i ddatrys problemau
 cyffredin yn effeithlon. Mae Pennod 18 yn cyflwyno rhai o'r nodweddion hyn.
 
@@ -121,7 +119,7 @@ o'r penodau a chywasgu dwy bennod fer yn un. Hefyd, rwyf wedi ehangu'r drafodaet
 linynnau i gynnwys {term}`mynegiadau rheolaidd <mynegiad rheolaidd>`.
 
 Mae ambell bennod yn defnyddio graffeg crwban. Mewn argraffiadau blaenorol,
-defnyddiais fodiwl `turtle` Python, ond yn anffodus nid yw'n gweithio mewn llyfrau
+defnyddiais {term}`fodiwl <modiwl>` `turtle` Python, ond yn anffodus nid yw'n gweithio mewn llyfrau
 nodiadau Jupyter. Felly rwyf wedi ei ddisodli â modiwl crwban newydd a ddylai fod yn
 haws ei ddefnyddio.
 
@@ -134,7 +132,7 @@ Rwy'n falch iawn o'r argraffiad newydd hwn — gobeithio y byddwch yn ei hoffi!
 
 Ar gyfer y rhan fwyaf o ieithoedd rhaglennu, gan gynnwys Python, mae llawer o
 declynnau y gallwch eu defnyddio i ysgrifennu a rhedeg rhaglenni. Gelwir y teclynnau
-hyn yn amgylcheddau datblygu integredig (IDEau). Yn gyffredinol, mae dau fath o IDE:
+hyn yn {term}`amgylcheddau datblygu integredig <amgylchedd datblygu integredig>` (IDEau). Yn gyffredinol, mae dau fath o IDE:
 
 * Mae rhai yn gweithio gyda ffeiliau sy'n cynnwys cod, felly maent yn darparu
   teclynnau ar gyfer golygu a rhedeg y ffeiliau hyn.

@@ -1,6 +1,6 @@
 # Ychwanegion Python
 
-Dyma fersiynau o'r dosbarthiadau `Card`, `Deck`, a `Hand` o Bennod 17, y byddwn yn eu
+Dyma fersiynau o'r {term}`dosbarthiadau <dosbarth>` `Card`, `Deck`, a `Hand` o Bennod 17, y byddwn yn eu
 defnyddio mewn rhai enghreifftiau yn y bennod hon.
 
 ```python
@@ -68,15 +68,15 @@ effeithlon, ac weithiau'r tri.
 
 ## Setiau
 
-Mae Python yn darparu dosbarth o'r enw `set` sy'n cynrychioli casgliad o elfennau
-unigryw. I greu set wag, gallwn ddefnyddio'r gwrthrych dosbarth fel swyddogaeth.
+Mae Python yn darparu dosbarth o'r enw `set` sy'n cynrychioli casgliad o {term}`elfennau <elfen>`
+unigryw. I greu set wag, gallwn ddefnyddio'r {term}`gwrthrych dosbarth` fel {term}`swyddogaeth`.
 
 ```python
 s1 = set()
 s1
 ```
 
-Gallwn ddefnyddio'r dull `add` i ychwanegu elfennau.
+Gallwn ddefnyddio'r {term}`dull` `add` i ychwanegu elfennau.
 
 ```python
 s1.add('a')
@@ -84,7 +84,7 @@ s1.add('b')
 s1
 ```
 
-Neu gallwn basio unrhyw fath o ddilyniant i `set`.
+Neu gallwn basio unrhyw {term}`fath <math>` o {term}`ddilyniant <dilyniant>` i `set`.
 
 ```python
 s2 = set('acd')
@@ -107,7 +107,7 @@ set('banana')
 ```
 
 Gellir gwneud rhai o'r ymarferion yn y llyfr hwn yn gryno ac yn effeithlon gyda setiau.
-Er enghraifft, dyma ddatrysiad i ymarfer ym Mhennod 11 sy'n defnyddio geiriadur i
+Er enghraifft, dyma ddatrysiad i ymarfer ym Mhennod 11 sy'n defnyddio {term}`geiriadur` i
 wirio a oes unrhyw elfennau dyblyg mewn dilyniant.
 
 ```python
@@ -118,7 +118,7 @@ def has_duplicates(t):
     return len(d) < len(t)
 ```
 
-Mae'r fersiwn hon yn ychwanegu elfennau `t` fel allweddi mewn geiriadur, ac yna'n
+Mae'r fersiwn hon yn ychwanegu elfennau `t` fel {term}`allweddi <allwedd>` mewn geiriadur, ac yna'n
 gwirio a oes llai o allweddi nag elfennau. Gan ddefnyddio setiau, gallwn ysgrifennu'r un
 swyddogaeth fel hyn.
 
@@ -136,7 +136,7 @@ Gall elfen ymddangos mewn set dim ond unwaith, felly os yw elfen yn `t` yn ymdda
 fwy nag unwaith, bydd y set yn llai na `t`. Os nad oes dyblygiadau, bydd y set yr un
 maint â `t`.
 
-Mae gwrthrychau `set` yn darparu dulliau sy'n perfformio gweithrediadau set. Er
+Mae {term}`gwrthrychau <gwrthrych>` `set` yn darparu dulliau sy'n perfformio gweithrediadau set. Er
 enghraifft, mae `union` yn cyfrifo undeb dwy set, sef set newydd sy'n cynnwys pob
 elfen sy'n ymddangos yn y naill set neu'r llall.
 
@@ -144,8 +144,8 @@ elfen sy'n ymddangos yn y naill set neu'r llall.
 s1.union(s2)
 ```
 
-Mae rhai gweithredyddion rhifyddol yn gweithio â setiau. Er enghraifft, mae'r
-gweithredydd `-` yn perfformio tynnu set — y canlyniad yw set newydd sy'n cynnwys pob
+Mae rhai {term}`gweithredyddion rhifyddol <gweithredydd rhifyddol>` yn gweithio â setiau. Er enghraifft, mae'r
+{term}`gweithredydd` `-` yn perfformio tynnu set — y canlyniad yw set newydd sy'n cynnwys pob
 elfen o'r set gyntaf nad ydynt yn yr ail set.
 
 ```python
@@ -154,7 +154,7 @@ s1 - s2
 
 Ym Mhennod 12 defnyddiom eiriaduron i ddod o hyd i'r geiriau sy'n ymddangos mewn
 dogfen ond nid mewn rhestr eiriau. Defnyddiom y swyddogaeth ganlynol, sy'n cymryd
-dau eiriadur ac yn dychwelyd geiriadur newydd sy'n cynnwys dim ond yr allweddi o'r
+dau eiriadur ac yn {term}`dychwelyd` geiriadur newydd sy'n cynnwys dim ond yr allweddi o'r
 cyntaf nad ydynt yn ymddangos yn yr ail.
 
 ```python
@@ -168,7 +168,7 @@ def subtract(d1, d2):
 
 Gyda setiau, nid oes rhaid i ni ysgrifennu'r swyddogaeth hon ein hunain. Os yw
 `word_counter` yn eiriadur sy'n cynnwys y geiriau unigryw yn y ddogfen ac mae
-`word_list` yn rhestr o eiriau dilys, gallwn gyfrifo'r gwahaniaeth set fel hyn.
+`word_list` yn {term}`rhestr` o eiriau dilys, gallwn gyfrifo'r gwahaniaeth set fel hyn.
 
 ```python
 # this cell creates a small example so we can run the following
@@ -185,15 +185,15 @@ set(word_counter) - set(word_list)
 Y canlyniad yw set sy'n cynnwys y geiriau yn y ddogfen nad ydynt yn ymddangos yn y
 rhestr eiriau.
 
-Mae'r gweithredyddion perthynol yn gweithio â setiau. Er enghraifft, mae `<=` yn
-gwirio a yw un set yn is-set o'r llall, gan gynnwys y posibilrwydd eu bod yn gyfartal.
+Mae'r {term}`gweithredyddion perthynol <gweithredydd perthynol>` yn gweithio â setiau. Er enghraifft, mae `<=` yn
+gwirio a yw un set yn {term}`is-set` o'r llall, gan gynnwys y posibilrwydd eu bod yn gyfartal.
 
 ```python
 set('ab') <= set('abc')
 ```
 
 Gyda'r gweithredyddion hyn, gallwn ddefnyddio setiau i wneud rhai o'r ymarferion ym
-Mhennod 7. Er enghraifft, dyma fersiwn o `uses_only` sy'n defnyddio dolen.
+Mhennod 7. Er enghraifft, dyma fersiwn o `uses_only` sy'n defnyddio {term}`dolen`.
 
 ```python
 def uses_only(word, available):
@@ -221,9 +221,9 @@ mae'r `Counter` yn cadw cyfrif o sawl gwaith y mae'n ymddangos. Os ydych yn gyfa
 â'r syniad mathemategol o "amlset", mae `Counter` yn ffordd naturiol o gynrychioli
 amlset.
 
-Diffinnir y dosbarth `Counter` mewn modiwl o'r enw `collections`, felly mae'n rhaid i
-chi ei fewnforio. Yna gallwch ddefnyddio'r gwrthrych dosbarth fel swyddogaeth a phasio
-llinyn, rhestr, neu unrhyw fath arall o ddilyniant fel dadl.
+Diffinnir y dosbarth `Counter` mewn {term}`modiwl` o'r enw `collections`, felly mae'n rhaid i
+chi ei {term}`fewnforio <mewnforio>`. Yna gallwch ddefnyddio'r gwrthrych dosbarth fel swyddogaeth a phasio
+{term}`llinyn`, rhestr, neu unrhyw fath arall o ddilyniant fel {term}`dadl`.
 
 ```python
 from collections import Counter
@@ -232,11 +232,11 @@ counter = Counter('banana')
 counter
 ```
 
-Mae gwrthrych `Counter` yn debyg i eiriadur sy'n mapio o bob allwedd i'r nifer o
+Mae gwrthrych `Counter` yn debyg i eiriadur sy'n {term}`mapio` o bob allwedd i'r nifer o
 weithiau y mae'n ymddangos. Fel mewn geiriaduron, mae'n rhaid i'r allweddi fod yn
-hashadwy.
+{term}`hashadwy`.
 
-Yn wahanol i eiriaduron, nid yw gwrthrychau `Counter` yn achosi eithriad os cyrchwch
+Yn wahanol i eiriaduron, nid yw gwrthrychau `Counter` yn achosi {term}`eithriad` os cyrchwch
 elfen nad yw'n ymddangos. Yn lle hynny, maent yn dychwelyd `0`.
 
 ```python
@@ -255,7 +255,7 @@ def is_anagram(word1, word2):
 ```
 
 Os yw dau air yn anagramau, maent yn cynnwys yr un llythrennau â'r un cyfrifon, felly
-mae eu gwrthrychau `Counter` yn gyfwerth.
+mae eu gwrthrychau `Counter` yn {term}`gyfwerth <cyfwerth>`.
 
 Mae `Counter` yn darparu dull o'r enw `most_common` sy'n dychwelyd rhestr o barau
 gwerth-amlder, wedi'u trefnu o'r mwyaf cyffredin i'r lleiaf.
@@ -283,12 +283,12 @@ bennod hon.
 ## defaultdict
 
 Mae'r modiwl `collections` hefyd yn darparu `defaultdict`, sy'n debyg i eiriadur ac
-eithrio, os cyrchwch allwedd nad yw'n bodoli, mae'n cynhyrchu gwerth newydd yn
+eithrio, os cyrchwch allwedd nad yw'n bodoli, mae'n cynhyrchu {term}`gwerth` newydd yn
 awtomatig.
 
 Pan grëwch `defaultdict`, rydych yn darparu swyddogaeth a ddefnyddir i greu gwerthoedd
 newydd. Gelwir swyddogaeth sy'n creu gwrthrychau weithiau'n **{term}`ffatri`**. Gellir
-defnyddio'r swyddogaethau cynhenid sy'n creu rhestrau, setiau, a mathau eraill fel
+defnyddio'r swyddogaethau {term}`cynhenid` sy'n creu rhestrau, setiau, a mathau eraill fel
 ffatrïoedd.
 
 Er enghraifft, dyma `defaultdict` sy'n creu `list` newydd pan fo angen.
@@ -300,8 +300,7 @@ d = defaultdict(list)
 d
 ```
 
-Sylwch mai `list` yw'r ddadl, sef gwrthrych dosbarth, nid `list()`, sef galwad
-swyddogaeth sy'n creu rhestr newydd. Nid yw'r swyddogaeth ffatri'n cael ei galw oni
+Sylwch mai `list` yw'r ddadl, sef gwrthrych dosbarth, nid `list()`, sef {term}`galwad swyddogaeth` sy'n creu rhestr newydd. Nid yw'r swyddogaeth ffatri'n cael ei galw oni
 bai ein bod yn cyrchu allwedd nad yw'n bodoli.
 
 ```python
@@ -364,7 +363,7 @@ d[key]
 
 ## Mynegiadau Amodol
 
-Defnyddir gosodiadau amodol yn aml i ddewis un o ddau werth, fel hyn:
+Defnyddir {term}`gosodiadau amodol <gosodiad amodol>` yn aml i ddewis un o ddau werth, fel hyn:
 
 ```python
 import math
@@ -382,9 +381,9 @@ else:
 y
 ```
 
-Mae'r gosodiad hwn yn gwirio a yw `x` yn bositif. Os felly, mae'n cyfrifo ei
+Mae'r {term}`gosodiad` hwn yn gwirio a yw `x` yn bositif. Os felly, mae'n cyfrifo ei
 logarithm. Os na, byddai `math.log` yn achosi `ValueError`. Er mwyn osgoi atal y
-rhaglen, rydym yn cynhyrchu `NaN`, sef gwerth arnawf arbennig sy'n cynrychioli "Not a
+{term}`rhaglen`, rydym yn cynhyrchu `NaN`, sef gwerth arnawf arbennig sy'n cynrychioli "Not a
 Number".
 
 Gallwn ysgrifennu'r gosodiad hwn yn fwy cryno gan ddefnyddio **{term}`mynegiad
@@ -401,8 +400,8 @@ y
 Gallwch ddarllen y llinell hon bron fel Saesneg: "mae `y` yn cael log-`x` os yw `x`
 yn fwy na 0; fel arall mae'n cael `NaN`".
 
-Weithiau gellir ysgrifennu swyddogaethau dychweliadol yn gryno gan ddefnyddio
-mynegiadau amodol. Er enghraifft, dyma fersiwn o `factorial` â gosodiad amodol.
+Weithiau gellir ysgrifennu swyddogaethau {term}`dychweliadol` yn gryno gan ddefnyddio
+{term}`mynegiadau <mynegiad>` amodol. Er enghraifft, dyma fersiwn o `factorial` â gosodiad amodol.
 
 ```python
 def factorial(n):
@@ -412,7 +411,7 @@ def factorial(n):
         return n * factorial(n-1)
 ```
 
-A dyma fersiwn â mynegiad amodol.
+A dyma fersiwn â {term}`mynegiad amodol`.
 
 ```python
 def factorial(n):
@@ -420,8 +419,8 @@ def factorial(n):
 ```
 
 Defnydd arall o fynegiadau amodol yw ymdrin â dadleuon dewisol. Er enghraifft, dyma
-ddiffiniad dosbarth â dull `__init__` sy'n defnyddio gosodiad amodol i wirio paramedr
-â gwerth rhagosodedig.
+ddiffiniad dosbarth â dull `__init__` sy'n defnyddio gosodiad amodol i wirio {term}`paramedr`
+â {term}`gwerth rhagosodedig`.
 
 ```python
 class Kangaroo:
@@ -440,7 +439,7 @@ def __init__(self, name, contents=None):
     self.contents = [] if contents is None else contents 
 ```
 
-Yn gyffredinol, gallwch ddisodli gosodiad amodol â mynegiad amodol os yw'r ddau gangen
+Yn gyffredinol, gallwch ddisodli gosodiad amodol â mynegiad amodol os yw'r ddau {term}`gangen <cangen>`
 yn cynnwys un mynegiad a dim gosodiadau.
 
 ## Dirnadaethau Rhestr
@@ -454,7 +453,7 @@ briflythrennu'r holl eiriau.
 title = 'monty python and the holy grail'
 ```
 
-Gallwn ei rannu'n rhestr o linynnau, dolennu drwy'r llinynnau, eu priflythrennu, a'u
+Gallwn ei rannu'n rhestr o linynnau, {term}`dolennu` drwy'r llinynnau, eu priflythrennu, a'u
 hatodi i restr.
 
 ```python
@@ -473,11 +472,11 @@ t = [word.capitalize() for word in title.split()]
 ' '.join(t)
 ```
 
-Mae'r gweithredyddion cromfachau'n dynodi ein bod yn adeiladu rhestr newydd. Mae'r
-mynegiad y tu mewn i'r cromfachau'n nodi elfennau'r rhestr, ac mae'r cymal `for` yn
+Mae'r gweithredyddion {term}`cromfachau`'n dynodi ein bod yn adeiladu rhestr newydd. Mae'r
+mynegiad y tu mewn i'r cromfachau'n nodi elfennau'r rhestr, ac mae'r {term}`cymal` `for` yn
 dynodi pa ddilyniant rydym yn dolennu drwyddo.
 
-Gall cystrawen dirnadaeth rhestr ymddangos yn rhyfedd, am fod y newidyn dolen — `word`
+Gall cystrawen dirnadaeth rhestr ymddangos yn rhyfedd, am fod y {term}`newidyn dolen` — `word`
 yn yr enghraifft hon — yn ymddangos yn y mynegiad cyn i ni gyrraedd ei ddiffiniad.
 Ond rydych yn arfer â hi.
 
@@ -564,7 +563,7 @@ leiaf ar gyfer mynegiadau syml. Ac maent fel arfer yn gyflymach na'r dolenni `fo
 cyfatebol, weithiau'n llawer cyflymach. Felly os ydych yn ddig wrthyf am beidio â sôn
 amdanynt yn gynharach, rwy'n deall.
 
-Ond, i'm hamddiffyn fy hun, mae dirnadaethau rhestr yn anoddach eu dadnamu am na
+Ond, i'm hamddiffyn fy hun, mae dirnadaethau rhestr yn anoddach eu {term}`dadnamu` am na
 allwch roi gosodiad argraffu y tu mewn i'r ddolen. Awgrymaf eich bod yn eu defnyddio
 dim ond os yw'r cyfrifiad yn ddigon syml eich bod yn debygol o'i gael yn iawn y tro
 cyntaf. Neu ystyriwch ysgrifennu a dadnamu dolen `for` ac yna ei throi'n ddirnadaeth
@@ -573,7 +572,7 @@ rhestr.
 ## `any` ac `all`
 
 Mae Python yn darparu swyddogaeth gynhenid, `any`, sy'n cymryd dilyniant o werthoedd
-Boole ac yn dychwelyd `True` os yw unrhyw un o'r gwerthoedd yn `True`.
+{term}`Boole` ac yn dychwelyd `True` os yw unrhyw un o'r gwerthoedd yn `True`.
 
 ```python
 any([False, False, True])
@@ -632,7 +631,7 @@ darllen.
 ## Tŵplau Enwebog
 
 Mae'r modiwl `collections` yn darparu swyddogaeth o'r enw `namedtuple` y gellir ei
-defnyddio i greu dosbarthiadau syml. Er enghraifft, dim ond dau briodoledd sydd gan y
+defnyddio i greu dosbarthiadau syml. Er enghraifft, dim ond dau {term}`briodoledd <priodoledd>` sydd gan y
 gwrthrych `Point` ym Mhennod 16, `x` ac `y`. Dyma sut y gwnaethom ei ddiffinio.
 
 ```python
@@ -658,9 +657,9 @@ Point = namedtuple('Point', ['x', 'y'])
 
 Y ddadl gyntaf yw enw'r dosbarth rydych am ei greu. Yr ail yw rhestr o'r priodoleddau
 dylai fod gan wrthrychau `Point`. Gwrthrych dosbarth yw'r canlyniad, a dyna pam y'i
-neilltuir i newidyn â phriflythyren.
+neilltuir i {term}`newidyn` â phriflythyren.
 
-Mae dosbarth a grëwyd â `namedtuple` yn darparu dull `__init__` sy'n neilltuo
+Mae dosbarth a grëwyd â `namedtuple` yn darparu dull `__init__` sy'n {term}`neilltuo`
 gwerthoedd i'r priodoleddau a dull `__str__` sy'n arddangos y gwrthrych mewn ffurf
 ddarllenadwy. Felly gallwn greu ac arddangos gwrthrych `Point` fel hyn.
 
@@ -676,7 +675,7 @@ gyfwerth — hynny yw, a yw eu priodoleddau'r un fath.
 p == Point(1, 2)
 ```
 
-Gallwch gyrchu elfennau tŵpl enwebog yn ôl enw neu yn ôl mynegai.
+Gallwch gyrchu elfennau {term}`tŵpl enwebog` yn ôl enw neu yn ôl {term}`mynegai`.
 
 ```python
 p.x, p.y
@@ -686,15 +685,15 @@ p.x, p.y
 p[0], p[1]
 ```
 
-Gallwch hefyd drin tŵpl enwebog fel tŵpl, fel yn y neilltuad hwn.
+Gallwch hefyd drin tŵpl enwebog fel {term}`tŵpl`, fel yn y {term}`neilltuad` hwn.
 
 ```python
 x, y = p
 x, y
 ```
 
-Ond mae gwrthrychau `namedtuple` yn anghyfnewidiol. Ar ôl i'r priodoleddau gael eu
-cychwyn, ni ellir eu newid.
+Ond mae gwrthrychau `namedtuple` yn {term}`anghyfnewidiol`. Ar ôl i'r priodoleddau gael eu
+{term}`cychwyn`, ni ellir eu newid.
 
 ```python
 %%expect TypeError
@@ -711,7 +710,7 @@ p.x = 3
 Mae `namedtuple` yn darparu ffordd gyflym o ddiffinio dosbarthiadau syml. Yr
 anfantais yw nad yw dosbarthiadau syml bob amser yn aros yn syml. Efallai y byddwch
 yn penderfynu'n ddiweddarach eich bod am ychwanegu dulliau at dŵpl enwebog. Yn yr
-achos hwnnw, gallwch ddiffinio dosbarth newydd sy'n etifeddu o'r tŵpl enwebog.
+achos hwnnw, gallwch ddiffinio dosbarth newydd sy'n {term}`etifeddu` o'r tŵpl enwebog.
 
 ```python
 class Pointier(Point):
@@ -722,7 +721,7 @@ Neu ar y pwynt hwnnw gallech newid i ddiffiniad dosbarth confensiynol.
 
 ## Pacio Dadleuon Allweddair
 
-Ym Mhennod 11, ysgrifennom swyddogaeth sy'n pacio ei dadleuon mewn tŵpl.
+Ym Mhennod 11, ysgrifennom swyddogaeth sy'n {term}`pacio` ei dadleuon mewn tŵpl.
 
 ```python
 def mean(*args):
@@ -735,7 +734,7 @@ Gallwch alw'r swyddogaeth hon ag unrhyw nifer o ddadleuon.
 mean(1, 2, 3)
 ```
 
-Ond nid yw'r gweithredydd `*` yn pacio dadleuon allweddair. Felly mae galw'r
+Ond nid yw'r gweithredydd `*` yn pacio {term}`dadleuon allweddair <dadl allweddair>`. Felly mae galw'r
 swyddogaeth hon â dadl allweddair yn achosi gwall.
 
 ```python
@@ -753,7 +752,7 @@ def mean(*args, **kwargs):
 ```
 
 Gall y paramedr pacio-allweddair gael unrhyw enw, ond mae `kwargs` yn ddewis cyffredin.
-Geiriadur sy'n mapio o allweddeiriau i werthoedd yw'r canlyniad.
+Geiriadur sy'n mapio o {term}`allweddeiriau <allweddair>` i werthoedd yw'r canlyniad.
 
 ```python
 mean(1, 2, start=3)
@@ -762,7 +761,7 @@ mean(1, 2, start=3)
 Yn yr enghraifft hon, argraffir gwerth `kwargs`, ond fel arall nid oes ganddo unrhyw
 effaith.
 
-Ond gellir hefyd defnyddio'r gweithredydd `**` mewn rhestr ddadleuon i ddadbacio
+Ond gellir hefyd defnyddio'r gweithredydd `**` mewn rhestr ddadleuon i {term}`ddadbacio <dadbacio>`
 geiriadur. Er enghraifft, dyma fersiwn o `mean` sy'n pacio unrhyw ddadleuon allweddair
 y mae'n eu cael ac yna'n eu dadbacio fel dadleuon allweddair ar gyfer `sum`.
 
@@ -823,7 +822,7 @@ def add(a, b):
     return a + b
 ```
 
-Mae'r swyddogaeth hon yn cymryd gwrthrych swyddogaeth ac yn rhedeg ei doctests.
+Mae'r swyddogaeth hon yn cymryd {term}`gwrthrych swyddogaeth` ac yn rhedeg ei doctests.
 
 ```python
 from doctest import run_docstring_examples
@@ -838,7 +837,7 @@ Felly gallwn brofi `add` fel hyn.
 run_doctests(add)
 ```
 
-Nid oes allbwn, sy'n golygu bod yr holl brofion wedi llwyddo.
+Nid oes {term}`allbwn`, sy'n golygu bod yr holl brofion wedi {term}`llwyddo`.
 
 Mae Python yn darparu teclyn arall ar gyfer rhedeg profion awtomataidd, o'r enw
 `unittest`. Mae ychydig yn fwy cymhleth i'w ddefnyddio, ond dyma enghraifft.
@@ -864,7 +863,7 @@ dwy ddadl ac yn gwirio a ydynt yn gyfartal.
 
 Er mwyn rhedeg y dull prawf hwn, mae'n rhaid i ni redeg swyddogaeth yn `unittest` o'r
 enw `main` a darparu sawl dadl allweddair. Mae'r swyddogaeth ganlynol yn dangos y
-manylion — os ydych yn chwilfrydig, gallwch ofyn i gynorthwyydd rhithwir egluro sut
+manylion — os ydych yn chwilfrydig, gallwch ofyn i {term}`gynorthwyydd rhithwir <cynorthwyydd rhithwir>` egluro sut
 mae'n gweithio.
 
 ```python
@@ -887,7 +886,7 @@ run_unittest()
 Mae `unittest.main` yn adrodd nifer y profion a redodd a'r canlyniadau. Yn yr achos
 hwn, mae `OK` yn dynodi bod y profion wedi llwyddo.
 
-I weld beth sy'n digwydd pan fo prawf yn methu, byddwn yn ychwanegu dull prawf
+I weld beth sy'n digwydd pan fo prawf yn {term}`methu`, byddwn yn ychwanegu dull prawf
 anghywir at `TestExample`.
 
 ```python
@@ -904,28 +903,28 @@ Dyma beth sy'n digwydd pan redwn y profion.
 run_unittest()
 ```
 
-Mae'r adroddiad yn cynnwys y dull prawf a fethodd a neges gwall sy'n dangos ble. Mae'r
+Mae'r adroddiad yn cynnwys y dull prawf a fethodd a {term}`neges gwall <neges wall>` sy'n dangos ble. Mae'r
 crynodeb yn dynodi bod dau brawf wedi rhedeg ac un wedi methu.
 
-Yn yr ymarferion isod, awgrymaf rai anogiadau y gallwch eu defnyddio i ofyn i
+Yn yr ymarferion isod, awgrymaf rai {term}`anogiadau <anogiad>` y gallwch eu defnyddio i ofyn i
 gynorthwyydd rhithwir am ragor o wybodaeth am `unittest`.
 
 ## Rhestr Termau'r Bennod
 
-**ffatri:**
+**{term}`ffatri`:**
 Swyddogaeth a ddefnyddir i greu gwrthrychau, a basir yn aml fel paramedr i
 swyddogaeth.
 
-**mynegiad amodol:**
+**{term}`mynegiad amodol`:**
 Mynegiad sy'n defnyddio amod i ddewis un o ddau werth.
 
-**dirnadaeth rhestr:**
+**{term}`dirnadaeth rhestr`:**
 Ffordd gryno o ddolennu drwy ddilyniant a chreu rhestr.
 
-**mynegiad cynhyrchydd:**
+**{term}`mynegiad cynhyrchydd`:**
 Tebyg i ddirnadaeth rhestr ac eithrio nad yw'n creu rhestr.
 
-**darganfod profion:**
+**{term}`darganfod profion`:**
 Proses a ddefnyddir i ddod o hyd i brofion a'u rhedeg.
 
 ## Ymarferion
@@ -1157,7 +1156,7 @@ def binomial_coeff(n, k):
     return binomial_coeff(n-1, k) + binomial_coeff(n-1, k-1)
 ```
 
-Ailysgrifennwch gorff y swyddogaeth gan ddefnyddio mynegiadau amodol nythol.
+Ailysgrifennwch {term}`gorff <corff>` y swyddogaeth gan ddefnyddio mynegiadau {term}`amodol nythol`.
 
 Nid yw'r swyddogaeth hon yn effeithlon iawn am ei bod yn cyfrifo'r un gwerthoedd
 drosodd a throsodd. Gwnewch hi'n fwy effeithlon drwy ei nodio, fel y disgrifiwyd ym

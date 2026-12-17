@@ -1,6 +1,6 @@
 # Meddyliau Terfynol
 
-Nid yw dysgu rhaglennu'n hawdd, ond os ydych wedi cyrraedd cyn belled â hyn, rydych
+Nid yw dysgu {term}`rhaglennu`'n hawdd, ond os ydych wedi cyrraedd cyn belled â hyn, rydych
 wedi dechrau'n dda. Nawr mae gennyf rai awgrymiadau ar gyfer ffyrdd y gallwch barhau
 i ddysgu a chymhwyso'r hyn rydych wedi'i ddysgu.
 
@@ -26,7 +26,7 @@ hoffech:
 * *Think Complexity: Complexity Science and Computational Modeling*, O'Reilly Media,
   2018.
 
-Mae'r rhain yn defnyddio NumPy, SciPy, pandas, a llyfrgelloedd Python eraill ar gyfer
+Mae'r rhain yn defnyddio NumPy, SciPy, pandas, a {term}`llyfrgelloedd <llyfrgell>` Python eraill ar gyfer
 gwyddor data a chyfrifiadura gwyddonol.
 
 Mae'r llyfr hwn yn ceisio dod o hyd i gydbwysedd rhwng egwyddorion cyffredinol
@@ -35,32 +35,32 @@ Python. Am ragor am Python, a chyngor da ar sut i'w defnyddio, rwy'n argymell *F
 Python: Clear, Concise, and Effective Programming*, ail argraffiad gan Luciano
 Ramalho, O'Reilly Media, 2022.
 
-Ar ôl cyflwyniad i raglennu, cam nesaf cyffredin yw dysgu am strwythurau data ac
+Ar ôl cyflwyniad i raglennu, cam nesaf cyffredin yw dysgu am {term}`strwythurau data <strwythur data>` ac
 algorithmau. Mae gennyf waith ar y gweill ar y pwnc hwn, o'r enw *Data Structures and
 Information Retrieval in Python*. Mae fersiwn electronig am ddim ar gael gan Green
 Tea Press yn <https://greenteapress.com>.
 
-Wrth i chi weithio ar raglenni mwy cymhleth, byddwch yn dod ar draws heriau newydd.
+Wrth i chi weithio ar {term}`raglenni <rhaglen>` mwy cymhleth, byddwch yn dod ar draws heriau newydd.
 Efallai y byddwch yn ei chael hi'n ddefnyddiol adolygu'r adrannau yn y llyfr hwn am
-ddadnamu. Yn arbennig, cofiwch Chwe R dadnamu ym Mhennod 12: darllen, rhedeg,
+{term}`ddadnamu <dadnamu>`. Yn arbennig, cofiwch Chwe R dadnamu ym Mhennod 12: darllen, rhedeg,
 myfyrio, hwyaden-rwberu, cilio, a gorffwys.
 
-Mae'r llyfr hwn yn awgrymu teclynnau i helpu gyda dadnamu, gan gynnwys y swyddogaethau
+Mae'r llyfr hwn yn awgrymu teclynnau i helpu gyda dadnamu, gan gynnwys y {term}`swyddogaethau <swyddogaeth>`
 `print` a `repr`, y swyddogaeth `structshape` ym
-{ref}`Mhennod 11 <section_debugging_11>` — a'r swyddogaethau cynhenid `isinstance`,
+{ref}`Mhennod 11 <section_debugging_11>` — a'r swyddogaethau {term}`cynhenid` `isinstance`,
 `hasattr`, a `vars` ym Mhennod 14.
 
-Mae hefyd yn awgrymu teclynnau ar gyfer profi rhaglenni, gan gynnwys y gosodiad
-`assert`, y modiwl `doctest`, a'r modiwl `unittest`. Mae cynnwys profion yn eich
+Mae hefyd yn awgrymu teclynnau ar gyfer profi rhaglenni, gan gynnwys y {term}`gosodiad`
+`assert`, y {term}`modiwl` `doctest`, a'r modiwl `unittest`. Mae cynnwys profion yn eich
 rhaglenni'n un o'r ffyrdd gorau o atal a chanfod gwallau, ac arbed amser dadnamu.
 
 Ond y math gorau o ddadnamu yw'r math nad oes rhaid i chi ei wneud. Os defnyddiwch
 broses ddatblygu raddol fel y disgrifiwyd ym Mhennod 6 — a phrofi wrth fynd — byddwch
 yn gwneud llai o wallau ac yn dod o hyd iddynt yn gyflymach pan wnewch. Hefyd,
-cofiwch amgaead a chyffredinoli o Bennod 4, sy'n arbennig o ddefnyddiol pan fyddwch yn
+cofiwch {term}`amgaead` a {term}`chyffredinoli <cyffredinoli>` o Bennod 4, sy'n arbennig o ddefnyddiol pan fyddwch yn
 datblygu cod mewn llyfrau nodiadau Jupyter.
 
-Ar hyd y llyfr hwn, rwyf wedi awgrymu ffyrdd o ddefnyddio cynorthwywyr rhithwir i'ch
+Ar hyd y llyfr hwn, rwyf wedi awgrymu ffyrdd o ddefnyddio {term}`cynorthwywyr rhithwir <cynorthwyydd rhithwir>` i'ch
 helpu i ddysgu, rhaglennu, a dadnamu. Rwy'n gobeithio eich bod yn gweld y teclynnau
 hyn yn ddefnyddiol.
 
@@ -72,13 +72,12 @@ hoffech eu harchwilio nawr.
 Mae defnyddio teclynnau AI yn effeithiol yn gofyn am rywfaint o arbrofi a myfyrio i
 ddod o hyd i lif sy'n gweithio i chi. Os ydych yn meddwl ei bod yn niwsans copïo cod
 o ChatGPT i Jupyter, efallai y byddai'n well gennych rywbeth fel Copilot. Ond gall y
-gwaith gwybyddol a wnewch i lunio anogiad a dehongli'r ymateb fod mor werthfawr â'r
-cod y mae'r teclyn yn ei gynhyrchu, yn yr un modd â dadnamu hwyaden rwber.
+gwaith gwybyddol a wnewch i lunio {term}`anogiad` a dehongli'r ymateb fod mor werthfawr â'r
+cod y mae'r teclyn yn ei gynhyrchu, yn yr un modd â {term}`dadnamu hwyaden rwber`.
 
 Wrth i chi ennill profiad rhaglennu, efallai yr hoffech archwilio amgylcheddau
 datblygu eraill. Rwy'n credu bod llyfrau nodiadau Jupyter yn lle da i ddechrau, ond
-maent yn gymharol newydd ac nid ydynt mor eang eu defnydd ag amgylcheddau datblygu
-integredig confensiynol (IDE). Ar gyfer Python, mae'r IDEau mwyaf poblogaidd yn
+maent yn gymharol newydd ac nid ydynt mor eang eu defnydd ag {term}`amgylcheddau datblygu integredig <amgylchedd datblygu integredig>` confensiynol (IDE). Ar gyfer Python, mae'r IDEau mwyaf poblogaidd yn
 cynnwys PyCharm a Spyder — a Thonny, sy'n cael ei argymell yn aml ar gyfer
 dechreuwyr. Mae IDEau eraill, fel Visual Studio Code ac Eclipse, yn gweithio ag
 ieithoedd rhaglennu eraill hefyd. Neu, fel dewis arall symlach, gallwch ysgrifennu

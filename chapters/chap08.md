@@ -1,9 +1,9 @@
 # Llinynnau a Mynegiadau Rheolaidd
 
-Nid yw llinynnau fel cyfanrifau, rhifau pwynt arnawf, a Booleaid. Mae llinyn yn
-**{term}`dilyniant`**, sy'n golygu ei fod yn cynnwys sawl gwerth mewn trefn
+Nid yw {term}`llinynnau <llinyn>` fel {term}`cyfanrifau <cyfanrif>`, rhifau {term}`pwynt arnawf`, a Booleaid. Mae llinyn yn
+**{term}`dilyniant`**, sy'n golygu ei fod yn cynnwys sawl {term}`gwerth` mewn trefn
 benodol. Yn y bennod hon byddwn yn gweld sut i gyrchu'r gwerthoedd sy'n
-cyfansoddi llinyn, a byddwn yn defnyddio swyddogaethau sy'n prosesu llinynnau.
+cyfansoddi llinyn, a byddwn yn defnyddio {term}`swyddogaethau <swyddogaeth>` sy'n prosesu llinynnau.
 
 Byddwn hefyd yn defnyddio mynegiadau rheolaidd, sy'n arf pwerus ar gyfer dod o
 hyd i batrymau mewn llinyn a pherfformio gweithrediadau fel chwilio a disodli.
@@ -15,15 +15,15 @@ Fel ymarfer, cewch gyfle i gymhwyso'r arfau hyn i gêm eiriau o'r enw Wordle.
 Mae llinyn yn ddilyniant o nodau. Gall **{term}`nod`** fod yn llythyren (mewn
 bron unrhyw wyddor), yn ddigid, yn arwydd atalnodi, neu'n fwlch gwyn.
 
-Gallwch ddewis nod o linyn gyda'r gweithredydd cromfachau. Mae'r gosodiad
-enghreifftiol hwn yn dewis nod rhif 1 o `fruit` ac yn ei neilltuo i `letter`:
+Gallwch ddewis nod o linyn gyda'r {term}`gweithredydd` {term}`cromfachau`. Mae'r {term}`gosodiad`
+enghreifftiol hwn yn dewis nod rhif 1 o `fruit` ac yn ei {term}`neilltuo` i `letter`:
 
 ```python
 fruit = 'banana'
 letter = fruit[1]
 ```
 
-Gelwir y mynegiad mewn cromfachau yn **{term}`mynegai`**, a elwir felly am ei
+Gelwir y {term}`mynegiad` mewn cromfachau yn **{term}`mynegai`**, a elwir felly am ei
 fod yn *mynegi* pa nod yn y dilyniant i'w ddewis. Ond efallai nad yw'r
 canlyniad yr hyn rydych yn ei ddisgwyl.
 
@@ -40,7 +40,7 @@ fruit[0]
 
 Gallwch feddwl am `'b'` fel llythyren 0fed `'banana'` — ynganir "sero-ed".
 
-Gall y mynegai mewn cromfachau fod yn newidyn.
+Gall y mynegai mewn cromfachau fod yn {term}`newidyn`.
 
 ```python
 i = 1
@@ -62,7 +62,7 @@ Ond mae'n rhaid i werth y mynegai fod yn gyfanrif — fel arall cewch
 fruit[1.5]
 ```
 
-Fel y gwelsom ym Mhennod 1, gallwn ddefnyddio'r swyddogaeth gynhenid `len` i
+Fel y gwelsom ym Mhennod 1, gallwn ddefnyddio'r swyddogaeth {term}`gynhenid <cynhenid>` `len` i
 gael hyd llinyn.
 
 ```python
@@ -106,7 +106,7 @@ fruit = 'banana'
 fruit[0:3]
 ```
 
-Mae'r gweithredydd `[n:m]` yn dychwelyd rhan o'r llinyn o'r `n`fed nod i'r
+Mae'r gweithredydd `[n:m]` yn {term}`dychwelyd` rhan o'r llinyn o'r `n`fed nod i'r
 `m`fed nod, gan gynnwys y cyntaf ond eithrio'r ail. Mae'r ymddygiad hwn yn
 wrthreddfol, ond gall helpu dychmygu'r mynegeion yn pwyntio *rhwng* y nodau,
 fel yn y ffigur hwn:
@@ -178,7 +178,7 @@ fruit[:]
 
 ## Mae Llinynnau'n Anghyfnewidiol
 
-Mae'n demtasiwn defnyddio'r gweithredydd `[]` ar ochr chwith neilltuad, gyda'r
+Mae'n demtasiwn defnyddio'r gweithredydd `[]` ar ochr chwith {term}`neilltuad`, gyda'r
 bwriad o newid nod mewn llinyn, fel hyn:
 
 ```python
@@ -188,7 +188,7 @@ greeting = 'Hello, world!'
 greeting[0] = 'J'
 ```
 
-`TypeError` yw'r canlyniad. Yn y neges wall, y "gwrthrych" yw'r llinyn a'r
+`TypeError` yw'r canlyniad. Yn y {term}`neges wall`, y "gwrthrych" yw'r llinyn a'r
 "eitem" yw'r nod y ceisiom ei neilltuo. Am y tro, mae **{term}`gwrthrych`** yr
 un peth â gwerth, ond byddwn yn mireinio'r diffiniad hwnnw'n ddiweddarach.
 
@@ -201,7 +201,7 @@ new_greeting = 'J' + greeting[1:]
 new_greeting
 ```
 
-Mae'r enghraifft hon yn cydgatenu llythyren gyntaf newydd ar sleisen o
+Mae'r enghraifft hon yn {term}`cydgatenu` llythyren gyntaf newydd ar sleisen o
 `greeting`. Nid oes ganddi unrhyw effaith ar y llinyn gwreiddiol.
 
 ```python
@@ -210,7 +210,7 @@ greeting
 
 ## Cymharu Llinynnau
 
-Mae'r gweithredyddion perthynol yn gweithio ar linynnau. I weld a yw dau
+Mae'r {term}`gweithredyddion perthynol <gweithredydd perthynol>` yn gweithio ar linynnau. I weld a yw dau
 linyn yn hafal, gallwn ddefnyddio'r gweithredydd `==`.
 
 ```python
@@ -250,8 +250,8 @@ raid i chi amddiffyn eich hun yn erbyn dyn arfog ag Pineapple.
 
 ## Dulliau Llinynnau
 
-Mae llinynnau'n darparu dulliau sy'n perfformio amrywiaeth o weithrediadau
-defnyddiol. Mae dull yn debyg i swyddogaeth — mae'n cymryd dadleuon ac yn
+Mae llinynnau'n darparu {term}`dulliau <dull>` sy'n perfformio amrywiaeth o weithrediadau
+defnyddiol. Mae dull yn debyg i swyddogaeth — mae'n cymryd {term}`dadleuon <dadl>` ac yn
 dychwelyd gwerth — ond mae'r gystrawen yn wahanol. Er enghraifft, mae'r dull
 `upper` yn cymryd llinyn ac yn dychwelyd llinyn newydd gyda phob llythyren yn
 briflythyren.
@@ -265,7 +265,7 @@ new_word = word.upper()
 new_word
 ```
 
-Mae'r defnydd hwn o'r gweithredydd dot yn nodi enw'r dull, `upper`, ac enw'r
+Mae'r defnydd hwn o'r {term}`gweithredydd dot` yn nodi enw'r dull, `upper`, ac enw'r
 llinyn i gymhwyso'r dull iddo, `word`. Mae'r cromfachau gwag yn nodi nad yw'r
 dull hwn yn cymryd unrhyw ddadleuon.
 
@@ -286,7 +286,7 @@ download('https://github.com/AllenDowney/ThinkPython/raw/v3/pg345.txt');
 Rwyf wedi lawrlwytho'r llyfr mewn ffeil testun plaen o'r enw `pg345.txt`, y
 gallwn ei hagor i'w darllen fel hyn:
 
-Nid yw'r ddadl allweddair `encoding='utf-8'` yn y llyfr printiedig. Dim ond ar
+Nid yw'r {term}`ddadl allweddair <dadl allweddair>` `encoding='utf-8'` yn y llyfr printiedig. Dim ond ar
 Windows mae ei hangen.
 
 ```python
@@ -308,7 +308,7 @@ def is_special_line(line):
     return line.startswith('*** ')
 ```
 
-Gallwn ddefnyddio'r swyddogaeth hon i ddolennu drwy'r llinellau yn y ffeil ac
+Gallwn ddefnyddio'r swyddogaeth hon i {term}`ddolennu <dolennu>` drwy'r llinellau yn y ffeil ac
 argraffu dim ond y llinellau arbennig.
 
 ```python
@@ -327,7 +327,7 @@ reader = open('pg345.txt', encoding='utf-8')
 writer = open('pg345_cleaned.txt', 'w', encoding='utf-8')
 ```
 
-Mae `open` yn cymryd paramedr dewisol sy'n nodi'r "modd" — yn yr enghraifft
+Mae `open` yn cymryd {term}`paramedr` dewisol sy'n nodi'r "modd" — yn yr enghraifft
 hon, mae `'w'` yn nodi ein bod yn agor y ffeil i ysgrifennu. Os nad yw'r ffeil
 yn bodoli, caiff ei chreu; os yw eisoes yn bodoli, disodlir y cynnwys.
 
@@ -340,11 +340,11 @@ for line in reader:
         break
 ```
 
-Mae'r gosodiad `break` yn "torri" allan o'r ddolen — hynny yw, mae'n achosi
+Mae'r gosodiad `break` yn "torri" allan o'r {term}`ddolen <dolen>` — hynny yw, mae'n achosi
 i'r ddolen ddod i ben ar unwaith, cyn i ni gyrraedd diwedd y ffeil.
 
 Pan ddaw'r ddolen i ben, mae `line` yn cynnwys y llinell arbennig a wnaeth yr
-amod yn wir.
+{term}`amod` yn wir.
 
 ```python
 line
@@ -355,7 +355,7 @@ ddolen i godi lle gadawom.
 
 Mae'r ddolen ganlynol yn darllen gweddill y ffeil, un llinell ar y tro. Pan
 ddarganfyddir y llinell arbennig sy'n nodi diwedd y testun, mae'n torri allan
-o'r ddolen. Fel arall, mae'n ysgrifennu'r llinell i'r ffeil allbwn.
+o'r ddolen. Fel arall, mae'n ysgrifennu'r llinell i'r ffeil {term}`allbwn`.
 
 ```python
 for line in reader:
@@ -480,8 +480,8 @@ A dyma'r **{term}`patrwm`** y byddwn yn ei ddefnyddio i chwilio.
 pattern = 'Dracula'
 ```
 
-Mae modiwl o'r enw `re` yn darparu swyddogaethau sy'n ymwneud â mynegiadau
-rheolaidd. Gallwn ei fewnforio fel hyn a defnyddio'r swyddogaeth `search` i
+Mae {term}`modiwl` o'r enw `re` yn darparu swyddogaethau sy'n ymwneud â mynegiadau
+rheolaidd. Gallwn ei {term}`fewnforio <mewnforio>` fel hyn a defnyddio'r swyddogaeth `search` i
 wirio a yw'r patrwm yn ymddangos yn y testun.
 
 ```python
@@ -513,7 +513,7 @@ mae'r patrwm yn dechrau ac yn gorffen.
 result.span()
 ```
 
-Os nad yw'r patrwm yn ymddangos yn y testun, `None` yw'r gwerth dychwelyd o
+Os nad yw'r patrwm yn ymddangos yn y testun, `None` yw'r {term}`gwerth dychwelyd` o
 `search`.
 
 ```python
@@ -593,7 +593,7 @@ result.string
 ```
 
 A'r nod arbennig `'$'` yn cydweddu â diwedd llinyn, felly gallwn ddarganfod
-llinell sy'n gorffen gyda phatrwm penodol (gan anwybyddu'r llinell newydd ar
+llinell sy'n gorffen gyda phatrwm penodol (gan anwybyddu'r {term}`llinell newydd` ar
 y diwedd).
 
 ```python
@@ -675,7 +675,7 @@ all_matches(names)
 
 ## Dadnamu
 
-Pan fyddwch yn darllen ac yn ysgrifennu ffeiliau, gall dadnamu fod yn anodd.
+Pan fyddwch yn darllen ac yn ysgrifennu ffeiliau, gall {term}`dadnamu` fod yn anodd.
 Os ydych yn gweithio mewn llyfr nodiadau Jupyter, gallwch ddefnyddio
 **{term}`gorchymyn shell`**au i helpu. Er enghraifft, i ddangos ychydig
 linellau cyntaf ffeil, gallwch ddefnyddio'r gorchymyn `!head`, fel hyn:
@@ -693,7 +693,7 @@ rhan o Python. I ddangos ychydig linellau olaf, gallwch ddefnyddio `!tail`.
 
 Pan fyddwch yn gweithio gyda ffeiliau mawr, gall dadnamu fod yn anodd am y
 gallai fod gormod o allbwn i'w wirio â llaw. Strategaeth dadnamu dda yw
-dechrau gyda dim ond rhan o'r ffeil, cael y rhaglen i weithio, ac yna ei
+dechrau gyda dim ond rhan o'r ffeil, cael y {term}`rhaglen` i weithio, ac yna ei
 rhedeg gyda'r ffeil gyfan.
 
 I wneud ffeil fach sy'n cynnwys rhan o ffeil fwy, gallwn ddefnyddio `!head`
@@ -722,43 +722,43 @@ awgrymiadau.
 
 ## Rhestr Termau'r Bennod
 
-**dilyniant:**
+**{term}`dilyniant`:**
 Casgliad trefnus o werthoedd lle mae pob gwerth yn cael ei adnabod gan fynegai
 cyfanrif.
 
-**nod:**
+**{term}`nod`:**
 Elfen o linyn, gan gynnwys llythrennau, rhifau, a symbolau.
 
-**mynegai:**
+**{term}`mynegai`:**
 Gwerth cyfanrif a ddefnyddir i ddewis eitem mewn dilyniant, fel nod mewn
 llinyn. Yn Python mae mynegeion yn dechrau o `0`.
 
-**sleisen:**
+**{term}`sleisen`:**
 Rhan o linyn a nodir gan ystod o fynegeion.
 
-**llinyn gwag:**
+**{term}`llinyn gwag`:**
 Llinyn nad yw'n cynnwys unrhyw nodau ac sydd â hyd `0`.
 
-**gwrthrych:**
+**{term}`gwrthrych`:**
 Rhywbeth y gall newidyn gyfeirio ato. Mae gan wrthrych fath a gwerth.
 
-**anghyfnewidiol:**
+**{term}`anghyfnewidiol`:**
 Os na ellir newid elfennau gwrthrych, mae'r gwrthrych yn anghyfnewidiol.
 
-**galwad dull:**
+**{term}`galwad dull`:**
 Mynegiad — neu ran o fynegiad — sy'n galw dull.
 
-**mynegiad rheolaidd:**
+**{term}`mynegiad rheolaidd`:**
 Dilyniant o nodau sy'n diffinio patrwm chwilio.
 
-**patrwm:**
+**{term}`patrwm`:**
 Rheol sy'n nodi'r gofynion y mae'n rhaid i linyn eu bodloni i gyfansoddi
 cydweddiad.
 
-**amnewid llinynnau:**
+**{term}`amnewid llinynnau`:**
 Disodli llinyn, neu ran o linyn, â llinyn arall.
 
-**gorchymyn shell:**
+**{term}`gorchymyn shell`:**
 Gosodiad mewn iaith shell, sef iaith a ddefnyddir i ryngweithio â system
 weithredu.
 
@@ -767,8 +767,7 @@ weithredu.
 ### Gofyn i gynorthwyydd rhithwir
 
 Yn y bennod hon, dim ond crafu wyneb yr hyn y gall mynegiadau rheolaidd ei
-wneud a wnaethom. I gael syniad o'r hyn sy'n bosibl, gofynnwch i gynorthwyydd
-rhithwir, "Beth yw'r nodau arbennig mwyaf cyffredin a ddefnyddir mewn
+wneud a wnaethom. I gael syniad o'r hyn sy'n bosibl, gofynnwch i {term}`gynorthwyydd rhithwir <cynorthwyydd rhithwir>`, "Beth yw'r nodau arbennig mwyaf cyffredin a ddefnyddir mewn
 mynegiadau rheolaidd Python?"
 
 Gallwch hefyd ofyn am batrwm sy'n cydweddu â mathau penodol o linynnau. Er
