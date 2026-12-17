@@ -1,5 +1,6 @@
 // Localization support
 const messages = {
+  'cy': {"copy": "Copïo", "copy_to_clipboard": "Copïo i'r clipfwrdd", "copy_success": "Wedi'i gopïo!", "copy_failure": "Methwyd copïo"},
   'en': {
     'copy': 'Copy',
     'copy_to_clipboard': 'Copy to clipboard',

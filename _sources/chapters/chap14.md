@@ -1,9 +1,9 @@
 # Dosbarthiadau a Swyddogaethau
 
-Erbyn hyn rydych yn gwybod sut i ddefnyddio swyddogaethau i drefnu cod a
-sut i ddefnyddio mathau cynhenid i drefnu data. Y cam nesaf yw
+Erbyn hyn rydych yn gwybod sut i ddefnyddio {term}`swyddogaethau <swyddogaeth>` i drefnu cod a
+sut i ddefnyddio {term}`mathau <math>` {term}`cynhenid` i drefnu data. Y cam nesaf yw
 **{term}`Rhaglennu Gwrthrych-gyfeiriadol`**, sy'n defnyddio mathau a
-ddiffinnir gan raglenwyr i drefnu cod a data fel ei gilydd.
+ddiffinnir gan {term}`raglenwyr <rhaglennydd>` i drefnu cod a data fel ei gilydd.
 
 Mae rhaglennu gwrthrych-gyfeiriadol yn bwnc mawr, felly byddwn yn mynd
 ymlaen yn raddol. Yn y bennod hon, byddwn yn dechrau gyda chod nad yw'n
@@ -24,11 +24,10 @@ class Time:
     """Represents a time of day."""
 ```
 
-Mae'r pennawd yn dangos mai `Time` yw enw'r dosbarth newydd. Llinyn
-dogfennu sy'n esbonio at beth y mae'r dosbarth yw'r corff. Mae diffinio
+Mae'r {term}`pennawd` yn dangos mai `Time` yw enw'r dosbarth newydd. {term}`Llinyn dogfennu <llinyn dogfennu>` sy'n esbonio at beth y mae'r dosbarth yw'r {term}`corff`. Mae diffinio
 dosbarth yn creu **{term}`gwrthrych dosbarth`**.
 
-Mae'r gwrthrych dosbarth yn debyg i ffatri ar gyfer creu gwrthrychau. I
+Mae'r gwrthrych dosbarth yn debyg i ffatri ar gyfer creu {term}`gwrthrychau <gwrthrych>`. I
 greu gwrthrych `Time`, rydych yn galw `Time` fel pe bai'n swyddogaeth.
 
 ```python
@@ -36,7 +35,7 @@ lunch = Time()
 ```
 
 Gwrthrych newydd y mae ei fath yn `__main__.Time` yw'r canlyniad, lle mae
-`__main__` yn enw'r modiwl lle diffinnir `Time`.
+`__main__` yn enw'r {term}`modiwl` lle diffinnir `Time`.
 
 ```python
 type(lunch)
@@ -55,7 +54,7 @@ gwrthrych yn **{term}`enghraifft`** o'r dosbarth.
 
 ## Priodoleddau
 
-Gall gwrthrych gynnwys newidynnau, a elwir yn **{term}`priodoledd`**au. Gallwn
+Gall gwrthrych gynnwys {term}`newidynnau <newidyn>`, a elwir yn **{term}`priodoledd`**au. Gallwn
 greu priodoleddau gan ddefnyddio nodiant dot.
 
 ```python
@@ -69,7 +68,7 @@ Mae'r enghraifft hon yn creu priodoleddau o'r enw `hour`, `minute`, a
 amser cinio hyd y gwn i.
 
 Mae'r diagram canlynol yn dangos cyflwr `lunch` a'i briodoleddau ar ôl y
-neilltuadau hyn.
+{term}`neilltuadau <neilltuad>` hyn.
 
 ```python
 from diagram import make_frame, make_binding
@@ -89,24 +88,23 @@ bbox = binding.draw(ax, x, y)
 ```
 
 Mae'r newidyn `lunch` yn cyfeirio at wrthrych `Time`, sy'n cynnwys tair
-priodoledd. Mae pob priodoledd yn cyfeirio at gyfanrif. Gelwir diagram
-cyflwr fel hwn — sy'n dangos gwrthrych a'i briodoleddau — yn
+priodoledd. Mae pob priodoledd yn cyfeirio at {term}`gyfanrif <cyfanrif>`. Gelwir {term}`diagram cyflwr` fel hwn — sy'n dangos gwrthrych a'i briodoleddau — yn
 **{term}`diagram gwrthrych`**.
 
-Gallwch ddarllen gwerth priodoledd gan ddefnyddio'r gweithredydd dot.
+Gallwch ddarllen {term}`gwerth` priodoledd gan ddefnyddio'r {term}`gweithredydd dot`.
 
 ```python
 lunch.hour
 ```
 
-Gallwch ddefnyddio priodoledd fel rhan o unrhyw fynegiad.
+Gallwch ddefnyddio priodoledd fel rhan o unrhyw {term}`fynegiad <mynegiad>`.
 
 ```python
 total_minutes = lunch.hour * 60 + lunch.minute
 total_minutes
 ```
 
-A gallwch ddefnyddio'r gweithredydd dot mewn mynegiad mewn llinyn-f.
+A gallwch ddefnyddio'r gweithredydd dot mewn mynegiad mewn {term}`llinyn-f`.
 
 ```python
 f'{lunch.hour}:{lunch.minute}:{lunch.second}'
@@ -114,8 +112,7 @@ f'{lunch.hour}:{lunch.minute}:{lunch.second}'
 
 Ond sylwch nad yw'r enghraifft flaenorol yn y fformat safonol. I'w drwsio,
 mae'n rhaid i ni argraffu'r priodoleddau `minute` a `second` gyda sero
-blaenorol. Gallwn wneud hynny drwy ymestyn y mynegiadau mewn cromfachau
-cyrliog gyda **{term}`penodwr fformat`**. Yn yr enghraifft ganlynol, mae'r
+blaenorol. Gallwn wneud hynny drwy ymestyn y mynegiadau mewn {term}`cromfachau cyrliog` gyda **{term}`penodwr fformat`**. Yn yr enghraifft ganlynol, mae'r
 penodwyr fformat yn dangos y dylai `minute` a `second` gael eu harddangos
 gydag o leiaf dau ddigid a sero blaenorol os oes angen.
 
@@ -124,7 +121,7 @@ f'{lunch.hour}:{lunch.minute:02d}:{lunch.second:02d}'
 ```
 
 Byddwn yn defnyddio'r llinyn-f hwn i ysgrifennu swyddogaeth sy'n dangos
-gwerth gwrthrych `Time`. Gallwch basio gwrthrych fel dadl yn y ffordd
+gwerth gwrthrych `Time`. Gallwch basio gwrthrych fel {term}`dadl` yn y ffordd
 arferol. Er enghraifft, mae'r swyddogaeth ganlynol yn cymryd gwrthrych
 `Time` fel dadl.
 
@@ -142,8 +139,8 @@ print_time(lunch)
 
 ## Gwrthrychau fel Gwerthoedd Dychwelyd
 
-Gall swyddogaethau ddychwelyd gwrthrychau. Er enghraifft, mae `make_time`
-yn cymryd paramedrau o'r enw `hour`, `minute`, a `second`, yn eu storio fel
+Gall swyddogaethau {term}`ddychwelyd <dychwelyd>` gwrthrychau. Er enghraifft, mae `make_time`
+yn cymryd {term}`paramedrau <paramedr>` o'r enw `hour`, `minute`, a `second`, yn eu storio fel
 priodoleddau mewn gwrthrych `Time`, ac yn dychwelyd y gwrthrych newydd.
 
 ```python
@@ -189,7 +186,7 @@ print_time(start)
 
 Bydd y ffilm drosodd am 10:52 PM.
 
-Gadewch i ni amgáu'r cyfrifiant hwn mewn swyddogaeth a'i gyffredinoli i
+Gadewch i ni {term}`amgáu`'r {term}`cyfrifiant` hwn mewn swyddogaeth a'i {term}`gyffredinoli <cyffredinoli>` i
 gymryd hyd y ffilm mewn tri pharamedr: `hours`, `minutes`, ac `seconds`.
 
 ```python
@@ -207,7 +204,7 @@ increment_time(start, 1, 32, 0)
 print_time(start)
 ```
 
-Mae'r diagram pentwr canlynol yn dangos cyflwr y rhaglen ychydig cyn i
+Mae'r {term}`diagram pentwr` canlynol yn dangos cyflwr y {term}`rhaglen` ychydig cyn i
 `increment_time` addasu'r gwrthrych.
 
 ```python
@@ -253,7 +250,7 @@ ac addasu'r copi.
 ## Copïo
 
 Mae'r modiwl `copy` yn darparu swyddogaeth o'r enw `copy` a all ddyblygu
-unrhyw wrthrych. Gallwn ei fewnforio fel hyn.
+unrhyw wrthrych. Gallwn ei {term}`fewnforio <mewnforio>` fel hyn.
 
 ```python
 from copy import copy
@@ -279,7 +276,7 @@ print_time(start)
 print_time(end)
 ```
 
-Ond mae'r gweithredydd `is` yn cadarnhau nad ydynt yr un gwrthrych.
+Ond mae'r {term}`gweithredydd` `is` yn cadarnhau nad ydynt yr un gwrthrych.
 
 ```python
 start is end
@@ -298,7 +295,7 @@ mae ymddygiad rhagosodedig y gweithredydd `==` yr un fath â'r gweithredydd
 
 ## Swyddogaethau Pur
 
-Gallwn ddefnyddio `copy` i ysgrifennu swyddogaethau pur nad ydynt yn
+Gallwn ddefnyddio `copy` i ysgrifennu {term}`swyddogaethau pur <swyddogaeth bur>` nad ydynt yn
 addasu eu paramedrau. Er enghraifft, dyma swyddogaeth sy'n cymryd
 gwrthrych `Time` a hyd mewn oriau, munudau, ac eiliadau. Mae'n gwneud copi
 o'r gwrthrych gwreiddiol, yn defnyddio `increment_time` i addasu'r copi,
@@ -318,8 +315,7 @@ end = add_time(start, 1, 32, 0)
 print_time(end)
 ```
 
-Gwrthrych newydd sy'n cynrychioli amser gorffen y ffilm yw'r gwerth
-dychwelyd. A gallwn gadarnhau nad yw `start` wedi newid.
+Gwrthrych newydd sy'n cynrychioli amser gorffen y ffilm yw'r {term}`gwerth dychwelyd`. A gallwn gadarnhau nad yw `start` wedi newid.
 
 ```python
 print_time(start)
@@ -329,9 +325,9 @@ Mae `add_time` yn swyddogaeth bur am nad yw'n addasu unrhyw un o'r
 gwrthrychau a basiwyd iddi fel dadleuon a'i hunig effaith yw dychwelyd
 gwerth.
 
-Gellir gwneud unrhyw beth y gellir ei wneud gyda swyddogaethau amhur hefyd
+Gellir gwneud unrhyw beth y gellir ei wneud gyda {term}`swyddogaethau amhur <swyddogaeth amhur>` hefyd
 gyda swyddogaethau pur. Mewn gwirionedd, dim ond swyddogaethau pur y mae
-rhai ieithoedd rhaglennu'n eu caniatáu. Efallai y bydd rhaglenni sy'n
+rhai ieithoedd {term}`rhaglennu`'n eu caniatáu. Efallai y bydd rhaglenni sy'n
 defnyddio swyddogaethau pur yn llai tueddol o achosi gwallau, ond mae
 swyddogaethau amhur weithiau'n gyfleus a gallant fod yn fwy effeithlon.
 
@@ -360,7 +356,7 @@ ymdrin ag achosion lle mae nifer yr eiliadau neu'r munudau'n adio i fwy na
 `60`.
 
 Dyma fersiwn well sy'n gwirio a yw `second` yn fwy na neu'n hafal i `60` —
-os felly, mae'n cynyddu `minute` — yna'n gwirio a yw `minute` yn fwy na
+os felly, mae'n {term}`cynyddu` `minute` — yna'n gwirio a yw `minute` yn fwy na
 neu'n hafal i `60` — os felly, mae'n cynyddu `hour`.
 
 ```python
@@ -444,7 +440,7 @@ end = add_time(start, 0, 90, 120)
 print_time(end)
 ```
 
-Mae'r adran hon yn dangos cynllun datblygu rhaglenni a alwaf yn
+Mae'r adran hon yn dangos {term}`cynllun datblygu` rhaglenni a alwaf yn
 **{term}`prototeip a chlwt`**. Dechreuom gyda phrototeip syml a oedd yn
 gweithio'n gywir ar gyfer yr enghraifft gyntaf. Yna fe'i profom gydag
 enghreifftiau mwy anodd — pan ddarganfyddom wall, addasom y rhaglen i'w
@@ -538,7 +534,7 @@ greddf ar gyfer ymdrin â gwerthoedd amser yn well.
 
 Ond os oes gennym y mewnwelediad i drin amseroedd fel rhifau sail 60 — ac
 yn buddsoddi'r ymdrech i ysgrifennu'r swyddogaethau trosi `time_to_int` ac
-`int_to_time` — cawn raglen sy'n fyrrach, yn haws ei darllen a'i dadnamu,
+`int_to_time` — cawn raglen sy'n fyrrach, yn haws ei darllen a'i {term}`dadnamu`,
 ac yn fwy dibynadwy.
 
 Mae hefyd yn haws ychwanegu nodweddion yn ddiweddarach. Er enghraifft,
@@ -574,7 +570,7 @@ ddefnyddio'r swyddogaeth gynhenid `hasattr`.
 hasattr(start, 'hour')
 ```
 
-I gael yr holl briodoleddau, a'u gwerthoedd, mewn geiriadur, gallwch
+I gael yr holl briodoleddau, a'u gwerthoedd, mewn {term}`geiriadur`, gallwch
 ddefnyddio `vars`.
 
 ```python
@@ -597,45 +593,45 @@ structshape(t)
 
 ## Rhestr Termau'r Bennod
 
-**Rhaglennu Gwrthrych-gyfeiriadol:**
+**{term}`Rhaglennu Gwrthrych-gyfeiriadol`:**
 Arddull rhaglennu sy'n defnyddio gwrthrychau i drefnu cod a data.
 
-**dosbarth:**
+**{term}`dosbarth`:**
 Math a ddiffinnir gan raglennydd. Mae diffiniad dosbarth yn creu gwrthrych
 dosbarth newydd.
 
-**gwrthrych dosbarth:**
+**{term}`gwrthrych dosbarth`:**
 Gwrthrych sy'n cynrychioli dosbarth — dyma ganlyniad diffiniad dosbarth.
 
-**enghreifftiad:**
+**{term}`enghreifftiad`:**
 Y broses o greu gwrthrych sy'n perthyn i ddosbarth.
 
-**enghraifft:**
+**{term}`enghraifft`:**
 Gwrthrych sy'n perthyn i ddosbarth.
 
-**priodoledd:**
+**{term}`priodoledd`:**
 Newidyn sy'n gysylltiedig â gwrthrych, a elwir hefyd yn newidyn
 enghraifft.
 
-**diagram gwrthrych:**
+**{term}`diagram gwrthrych`:**
 Cynrychiolaeth graffigol o wrthrych, ei briodoleddau, a'u gwerthoedd.
 
-**penodwr fformat:**
+**{term}`penodwr fformat`:**
 Mewn llinyn-f, mae penodwr fformat yn pennu sut mae gwerth yn cael ei
 drosi'n llinyn.
 
-**swyddogaeth bur:**
+**{term}`swyddogaeth bur`:**
 Swyddogaeth nad yw'n addasu ei pharamedrau nac yn cael unrhyw effaith
 heblaw dychwelyd gwerth.
 
-**arddull rhaglennu swyddogaethol:**
+**{term}`arddull rhaglennu swyddogaethol`:**
 Ffordd o raglennu sy'n defnyddio swyddogaethau pur pryd bynnag y bo modd.
 
-**prototeip a chlwt:**
+**{term}`prototeip a chlwt`:**
 Ffordd o ddatblygu rhaglenni drwy ddechrau gyda drafft bras ac ychwanegu
 nodweddion a thrwsio namau yn raddol.
 
-**datblygu dylunio-yn-gyntaf:**
+**{term}`datblygu dylunio-yn-gyntaf`:**
 Ffordd o ddatblygu rhaglenni gyda mwy o gynllunio gofalus na phrototeip a
 chlwt.
 
@@ -643,8 +639,7 @@ chlwt.
 
 ### Gofyn i gynorthwyydd rhithwir
 
-Mae llawer o eirfa newydd yn y bennod hon. Gall sgwrs gyda chynorthwyydd
-rhithwir helpu i gadarnhau eich dealltwriaeth. Ystyriwch ofyn:
+Mae llawer o eirfa newydd yn y bennod hon. Gall sgwrs gyda {term}`chynorthwyydd rhithwir <cynorthwyydd rhithwir>` helpu i gadarnhau eich dealltwriaeth. Ystyriwch ofyn:
 
 * "Beth yw'r gwahaniaeth rhwng dosbarth a math?"
 
@@ -752,7 +747,7 @@ class Date:
 
 1. Ysgrifennwch swyddogaeth o'r enw `make_date` sy'n cymryd `year`,
    `month`, a `day` fel paramedrau, yn gwneud gwrthrych `Date`, yn
-   neilltuo'r paramedrau i briodoleddau, ac yn dychwelyd y gwrthrych
+   {term}`neilltuo`'r paramedrau i briodoleddau, ac yn dychwelyd y gwrthrych
    newydd. Crëwch wrthrych sy'n cynrychioli Mehefin 22, 1933.
 
 2. Ysgrifennwch swyddogaeth o'r enw `print_date` sy'n cymryd gwrthrych
@@ -766,7 +761,7 @@ class Date:
    yw'n dod ar ôl y gwrthrych cyntaf.
 
 Awgrym: Efallai y gwelwch hi'n ddefnyddiol ysgrifennu swyddogaeth o'r enw
-`date_to_tuple` sy'n cymryd gwrthrych `Date` ac yn dychwelyd tŵpl sy'n
+`date_to_tuple` sy'n cymryd gwrthrych `Date` ac yn dychwelyd {term}`tŵpl` sy'n
 cynnwys ei briodoleddau yn nhrefn blwyddyn, mis, diwrnod.
 
 Gallwch ddefnyddio'r amlinelliad swyddogaeth hwn i ddechrau.

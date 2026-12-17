@@ -1,18 +1,18 @@
 # Tŵpls
 
-Mae'r bennod hon yn cyflwyno un math cynhenid arall, y tŵpl, ac yna'n dangos
-sut mae rhestri, geiriaduron, a thŵpls yn gweithio gyda'i gilydd. Mae hefyd yn
-cyflwyno neilltuad tŵpl a nodwedd ddefnyddiol ar gyfer swyddogaethau â
-rhestrau dadleuon o hyd amrywiol: y gweithredyddion pacio a dadbacio.
+Mae'r bennod hon yn cyflwyno un {term}`math` {term}`cynhenid` arall, y {term}`tŵpl`, ac yna'n dangos
+sut mae {term}`rhestri <rhestr>`, {term}`geiriaduron <geiriadur>`, a thŵpls yn gweithio gyda'i gilydd. Mae hefyd yn
+cyflwyno {term}`neilltuad` tŵpl a nodwedd ddefnyddiol ar gyfer {term}`swyddogaethau <swyddogaeth>` â
+rhestrau {term}`dadleuon <dadl>` o hyd amrywiol: y {term}`gweithredyddion <gweithredydd>` pacio a dadbacio.
 
 Yn yr ymarferion, byddwn yn defnyddio tŵpls, ynghyd â rhestri a geiriaduron,
 i ddatrys rhagor o bosau geiriau a gweithredu algorithmau effeithlon.
 
 ## Mae Tŵpls yn Debyg i Restri
 
-Mae tŵpl yn ddilyniant o werthoedd. Gall y gwerthoedd fod yn unrhyw fath, ac
-fe'u mynegeir â chyfanrifau, felly mae tŵpls yn debyg iawn i restri. Y
-gwahaniaeth pwysig yw bod tŵpls yn anghyfnewidiol.
+Mae tŵpl yn {term}`ddilyniant <dilyniant>` o {term}`werthoedd <gwerth>`. Gall y gwerthoedd fod yn unrhyw fath, ac
+fe'u mynegeir â {term}`chyfanrifau <cyfanrif>`, felly mae tŵpls yn debyg iawn i restri. Y
+gwahaniaeth pwysig yw bod tŵpls yn {term}`anghyfnewidiol`.
 
 I greu tŵpl, gallwch ysgrifennu rhestr o werthoedd wedi'u gwahanu gan
 atalnodau.
@@ -22,14 +22,14 @@ t = 'l', 'u', 'p', 'i', 'n'
 type(t)
 ```
 
-Er nad yw'n angenrheidiol, mae'n gyffredin amgáu tŵpls mewn cromfachau.
+Er nad yw'n angenrheidiol, mae'n gyffredin amgáu tŵpls mewn {term}`cromfachau`.
 
 ```python
 t = ('l', 'u', 'p', 'i', 'n')
 type(t)
 ```
 
-I greu tŵpl ag un elfen sengl, mae'n rhaid i chi gynnwys atalnod terfynol.
+I greu tŵpl ag un {term}`elfen` sengl, mae'n rhaid i chi gynnwys atalnod terfynol.
 
 ```python
 t1 = 'p',
@@ -51,7 +51,7 @@ t = tuple()
 t
 ```
 
-Os yw'r ddadl yn ddilyniant (llinyn, rhestr, neu dŵpl), y canlyniad yw tŵpl
+Os yw'r ddadl yn ddilyniant ({term}`llinyn`, rhestr, neu dŵpl), y canlyniad yw tŵpl
 ag elfennau'r dilyniant.
 
 ```python
@@ -60,7 +60,7 @@ t
 ```
 
 Am mai `tuple` yw enw swyddogaeth gynhenid, dylech osgoi ei defnyddio fel
-enw newidyn.
+enw {term}`newidyn`.
 
 Mae'r rhan fwyaf o weithredyddion rhestr hefyd yn gweithio gyda thŵpls. Er
 enghraifft, mae'r gweithredydd cromfachau'n mynegeio elfen.
@@ -69,13 +69,13 @@ enghraifft, mae'r gweithredydd cromfachau'n mynegeio elfen.
 t[0]
 ```
 
-A'r gweithredydd sleisio'n dewis ystod o elfennau.
+A'r gweithredydd {term}`sleisio`'n dewis ystod o elfennau.
 
 ```python
 t[1:3]
 ```
 
-Mae'r gweithredydd `+` yn cydgatenu tŵpls.
+Mae'r gweithredydd `+` yn {term}`cydgatenu` tŵpls.
 
 ```python
 tuple('lup') + ('i', 'n')
@@ -100,7 +100,7 @@ Mae'r swyddogaeth `reversed` hefyd yn gweithio gyda thŵpls.
 reversed(t)
 ```
 
-Gwrthrych `reversed` yw'r canlyniad, y gallwn ei drosi'n rhestr neu'n dŵpl.
+{term}`Gwrthrych <gwrthrych>` `reversed` yw'r canlyniad, y gallwn ei drosi'n rhestr neu'n dŵpl.
 
 ```python
 tuple(reversed(t))
@@ -118,7 +118,7 @@ Os ceisiwch addasu tŵpl gyda'r gweithredydd cromfachau, cewch `TypeError`.
 t[0] = 'L'
 ```
 
-Ac nid oes gan dŵpls unrhyw un o'r dulliau sy'n addasu rhestri, fel `append`
+Ac nid oes gan dŵpls unrhyw un o'r {term}`dulliau <dull>` sy'n addasu rhestri, fel `append`
 a `remove`.
 
 ```python
@@ -128,12 +128,12 @@ t.remove('l')
 ```
 
 Cofiwch mai newidyn neu ddull sy'n gysylltiedig â gwrthrych yw
-"priodoledd" — mae'r neges wall hon yn golygu nad oes gan dŵpls ddull o'r
+"{term}`priodoledd`" — mae'r {term}`neges wall` hon yn golygu nad oes gan dŵpls ddull o'r
 enw `remove`.
 
-Am fod tŵpls yn anghyfnewidiol, maent yn hashadwy, sy'n golygu y gellir eu
-defnyddio fel allweddi mewn geiriadur. Er enghraifft, mae'r geiriadur
-canlynol yn cynnwys dau dŵpl fel allweddi sy'n mapio i gyfanrifau.
+Am fod tŵpls yn anghyfnewidiol, maent yn {term}`hashadwy`, sy'n golygu y gellir eu
+defnyddio fel {term}`allweddi <allwedd>` mewn geiriadur. Er enghraifft, mae'r geiriadur
+canlynol yn cynnwys dau dŵpl fel allweddi sy'n {term}`mapio` i gyfanrifau.
 
 ```python
 d = {}
@@ -189,7 +189,7 @@ email = 'monty@python.org'
 username, domain = email.split('@')
 ```
 
-Rhestr â dwy elfen yw'r gwerth dychwelyd o `split` — neilltuir yr elfen
+Rhestr â dwy elfen yw'r {term}`gwerth dychwelyd` o `split` — neilltuir yr elfen
 gyntaf i `username`, a'r ail i `domain`.
 
 ```python
@@ -221,11 +221,11 @@ newidyn dros dro.
 a, b = b, a
 ```
 
-Mae hyn yn gweithio am fod pob un o'r mynegiadau ar y dde yn cael eu
-gwerthuso cyn unrhyw un o'r neilltuadau.
+Mae hyn yn gweithio am fod pob un o'r {term}`mynegiadau <mynegiad>` ar y dde yn cael eu
+{term}`gwerthuso` cyn unrhyw un o'r neilltuadau.
 
-Gallwn hefyd ddefnyddio neilltuad tŵpl mewn gosodiad `for`. Er enghraifft, i
-ddolennu drwy eitemau mewn geiriadur, gallwn ddefnyddio'r dull `items`.
+Gallwn hefyd ddefnyddio neilltuad tŵpl mewn {term}`gosodiad` `for`. Er enghraifft, i
+{term}`ddolennu <dolennu>` drwy {term}`eitemau <eitem>` mewn geiriadur, gallwn ddefnyddio'r dull `items`.
 
 ```python
 d = {'one': 1, 'two': 2}
@@ -235,7 +235,7 @@ for item in d.items():
     print(key, '->', value)
 ```
 
-Bob tro drwy'r ddolen, neilltuir tŵpl sy'n cynnwys allwedd a'r gwerth
+Bob tro drwy'r {term}`ddolen <dolen>`, neilltuir tŵpl sy'n cynnwys allwedd a'r gwerth
 cyfatebol i `item`.
 
 Gallwn ysgrifennu'r ddolen hon yn fwy cryno, fel hyn:
@@ -250,7 +250,7 @@ uniongyrchol i `key` ac i `value`.
 
 ## Tŵpls fel Gwerthoedd Dychwelyd
 
-A siarad yn fanwl gywir, dim ond un gwerth y gall swyddogaeth ei ddychwelyd,
+A siarad yn fanwl gywir, dim ond un gwerth y gall swyddogaeth ei {term}`ddychwelyd <dychwelyd>`,
 ond os yw'r gwerth yn dŵpl, mae'r effaith yr un fath â dychwelyd sawl gwerth.
 Er enghraifft, os ydych am rannu dau gyfanrif a chyfrifo'r cyniferydd a'r
 gweddill, mae'n aneffeithlon cyfrifo `x//y` ac yna `x%y`. Mae'n well eu
@@ -289,7 +289,7 @@ ddau werth.
 min_max([2, 4, 1, 3])
 ```
 
-Gallwn neilltuo'r canlyniadau i newidynnau fel hyn:
+Gallwn {term}`neilltuo`'r canlyniadau i newidynnau fel hyn:
 
 ```python
 low, high = min_max([2, 4, 1, 3])
@@ -298,7 +298,7 @@ low, high
 
 ## Pacio Dadleuon
 
-Gall swyddogaethau gymryd nifer amrywiol o ddadleuon. Mae enw paramedr sy'n
+Gall swyddogaethau gymryd nifer amrywiol o ddadleuon. Mae enw {term}`paramedr` sy'n
 dechrau gyda'r gweithredydd `*` yn **{term}`pacio`** dadleuon mewn tŵpl. Er
 enghraifft, mae'r swyddogaeth ganlynol yn cymryd unrhyw nifer o ddadleuon ac
 yn cyfrifo eu cymedr rhifyddol — hynny yw, eu swm wedi'i rannu â nifer y
@@ -436,7 +436,7 @@ numbers = range(len(letters))
 letter_map = dict(zip(letters, numbers))
 ```
 
-Nawr gallwn chwilio am lythyren a chael ei mynegai yn yr wyddor.
+Nawr gallwn chwilio am lythyren a chael ei {term}`mynegai` yn yr wyddor.
 
 ```python
 letter_map['a'], letter_map['z']
@@ -462,7 +462,7 @@ for index, element in enumerate('abc'):
 
 ## Cymharu a Threfnu
 
-Mae'r gweithredyddion perthynol yn gweithio gyda thŵpls a dilyniannau eraill.
+Mae'r {term}`gweithredyddion perthynol <gweithredydd perthynol>` yn gweithio gyda thŵpls a dilyniannau eraill.
 Er enghraifft, os defnyddiwch y gweithredydd `<` gyda thŵpls, mae'n dechrau
 drwy gymharu'r elfen gyntaf o bob dilyniant. Os ydynt yn hafal, mae'n mynd
 ymlaen i'r pâr nesaf o elfennau, ac yn y blaen, nes iddo ddarganfod pâr
@@ -628,7 +628,7 @@ strwythur anghywir. Er enghraifft, os yw swyddogaeth yn disgwyl rhestr o
 gyfanrifau a chi'n rhoi cyfanrif plaen iddi (nid mewn rhestr), mae'n debygol
 na fydd yn gweithio.
 
-I helpu dadnamu'r mathau hyn o wallau, ysgrifennais fodiwl o'r enw
+I helpu {term}`dadnamu`'r mathau hyn o wallau, ysgrifennais {term}`fodiwl <modiwl>` o'r enw
 `structshape` sy'n darparu swyddogaeth, a elwir hefyd yn `structshape`, sy'n
 cymryd unrhyw fath o strwythur data fel dadl ac yn dychwelyd llinyn sy'n
 crynhoi ei strwythur. Gallwch ei lawrlwytho o
@@ -638,7 +638,7 @@ crynhoi ei strwythur. Gallwch ei lawrlwytho o
 download('https://raw.githubusercontent.com/AllenDowney/ThinkPython/v3/structshape.py');
 ```
 
-Gallwn ei fewnforio fel hyn.
+Gallwn ei {term}`fewnforio <mewnforio>` fel hyn.
 
 ```python
 from structshape import structshape
@@ -686,25 +686,25 @@ Os ydych yn cael trafferth cadw golwg ar eich strwythurau data, gall
 
 ## Rhestr Termau'r Bennod
 
-**pacio:**
+**{term}`pacio`:**
 Casglu sawl dadl mewn tŵpl.
 
-**dadbacio:**
+**{term}`dadbacio`:**
 Trin tŵpl (neu ddilyniant arall) fel sawl dadl.
 
-**gwrthrych zip:**
+**{term}`gwrthrych zip`:**
 Canlyniad galw'r swyddogaeth gynhenid `zip`, y gellir ei ddefnyddio i
 ddolennu drwy ddilyniant o dŵpls.
 
-**gwrthrych enumerate:**
+**{term}`gwrthrych enumerate`:**
 Canlyniad galw'r swyddogaeth gynhenid `enumerate`, y gellir ei ddefnyddio i
 ddolennu drwy ddilyniant o dŵpls.
 
-**allwedd trefnu:**
+**{term}`allwedd trefnu`:**
 Gwerth, neu swyddogaeth sy'n cyfrifo gwerth, a ddefnyddir i drefnu elfennau
 casgliad.
 
-**strwythur data:**
+**{term}`strwythur data`:**
 Casgliad o werthoedd, wedi'u trefnu i berfformio gweithrediadau penodol yn
 effeithlon.
 
@@ -713,9 +713,9 @@ effeithlon.
 ### Gofyn i gynorthwyydd rhithwir
 
 Efallai y bydd ymarferion y bennod hon yn fwy anodd nag ymarferion penodau
-blaenorol, felly rwy'n eich annog i gael help gan gynorthwyydd rhithwir. Wrth
+blaenorol, felly rwy'n eich annog i gael help gan {term}`gynorthwyydd rhithwir <cynorthwyydd rhithwir>`. Wrth
 i chi ofyn cwestiynau mwy anodd, efallai y gwelwch nad yw'r atebion yn gywir
-ar yr ymgais gyntaf, felly dyma gyfle i ymarfer llunio anogiadau da a dilyn i
+ar yr ymgais gyntaf, felly dyma gyfle i ymarfer llunio {term}`anogiadau <anogiad>` da a dilyn i
 fyny gyda mireiniadau da.
 
 Un strategaeth y gallech ei hystyried yw rhannu problem fawr yn ddarnau y
@@ -734,7 +734,7 @@ Yn y bennod hon dywedais y gellir defnyddio tŵpls fel allweddi mewn
 geiriaduron am eu bod yn hashadwy, ac maent yn hashadwy am eu bod yn
 anghyfnewidiol. Ond nid yw hynny bob amser yn wir.
 
-Os yw tŵpl yn cynnwys gwerth cyfnewidiol, fel rhestr neu eiriadur, nid yw'r
+Os yw tŵpl yn cynnwys gwerth {term}`cyfnewidiol`, fel rhestr neu eiriadur, nid yw'r
 tŵpl yn hashadwy mwyach am ei fod yn cynnwys elfennau nad ydynt yn hashadwy.
 Fel enghraifft, dyma dŵpl sy'n cynnwys dwy restr o gyfanrifau.
 
@@ -788,7 +788,7 @@ enghraifft, `'b'` yw'r llythyren ym mynegai `1`.
 letters[1]
 ```
 
-Gallwn ddefnyddio `letter_map` a `letters` i amgodio a datgodio geiriau gan
+Gallwn ddefnyddio `letter_map` a `letters` i {term}`amgodio` a datgodio geiriau gan
 ddefnyddio seiffr Cesar.
 
 Mae seiffr Cesar yn fath gwan o amgryptio sy'n golygu symud pob llythyren
@@ -803,7 +803,7 @@ llinyn wedi'u symud y nifer penodol o leoedd.
 I brofi eich swyddogaeth, cadarnhewch fod "cheer" wedi'i symud 7 yn "jolly"
 a "melon" wedi'i symud 16 yn "cubed".
 
-Awgrymiadau: Defnyddiwch y gweithredydd modwlws i lapio'n ôl o `'z'` i
+Awgrymiadau: Defnyddiwch y {term}`gweithredydd modwlws` i lapio'n ôl o `'z'` i
 `'a'`. Dolennwch drwy lythrennau'r gair, symudwch bob un, a'u hychwanegu at
 restr o lythrennau. Yna defnyddiwch `join` i gydgatenu'r llythrennau'n
 llinyn.
@@ -851,7 +851,7 @@ Ysgrifennwch swyddogaeth o'r enw `most_frequent_letters` sy'n cymryd llinyn
 ac yn argraffu'r llythrennau yn nhrefn leihaol amlder.
 
 I gael yr eitemau mewn trefn leihaol, gallwch ddefnyddio `reversed` ynghyd â
-`sorted`, neu gallwch basio `reverse=True` fel paramedr allweddair i
+`sorted`, neu gallwch basio `reverse=True` fel paramedr {term}`allweddair` i
 `sorted`.
 
 Gallwch ddefnyddio'r amlinelliad hwn o'r swyddogaeth i ddechrau.
@@ -879,7 +879,7 @@ lawrlwytho o Project Gutenberg.
 download('https://github.com/AllenDowney/ThinkPython/raw/v3/pg345.txt');
 ```
 
-Nid yw'r ddadl allweddair `encoding='utf-8'` yn y llyfr printiedig. Dim ond
+Nid yw'r {term}`ddadl allweddair <dadl allweddair>` `encoding='utf-8'` yn y llyfr printiedig. Dim ond
 ar Windows mae ei hangen.
 
 ```python
@@ -898,8 +898,8 @@ Mewn ymarfer blaenorol, profom a yw dau linyn yn anagramau drwy drefnu
 llythrennau'r ddau air a gwirio a yw'r llythrennau wedi'u trefnu'r un fath.
 Nawr gadewch i ni wneud y broblem ychydig yn fwy heriol.
 
-Byddwn yn ysgrifennu rhaglen sy'n cymryd rhestr o eiriau ac yn argraffu pob
-set o eiriau sy'n anagramau. Dyma enghraifft o sut y gallai'r allbwn edrych:
+Byddwn yn ysgrifennu {term}`rhaglen` sy'n cymryd rhestr o eiriau ac yn argraffu pob
+set o eiriau sy'n anagramau. Dyma enghraifft o sut y gallai'r {term}`allbwn` edrych:
 
 ```
 ['deltas', 'desalt', 'lasted', 'salted', 'slated', 'staled']
@@ -1052,8 +1052,8 @@ awgrymiadau:
    rhestr o'r holl eiriau y gellir eu ffurfio drwy dynnu un llythyren.
    Dyma "blant" y gair.
 
-2. Yn ddychweliadol, mae gair yn ostyngadwy os yw unrhyw un o'i blant yn
-   ostyngadwy. Fel achos sylfaenol, gallwch ystyried y llinyn gwag yn
+2. Yn {term}`ddychweliadol <dychweliadol>`, mae gair yn ostyngadwy os yw unrhyw un o'i blant yn
+   ostyngadwy. Fel {term}`achos sylfaenol`, gallwch ystyried y {term}`llinyn gwag` yn
    ostyngadwy.
 
 3. Nid yw'r rhestr eiriau rydym wedi bod yn ei defnyddio'n cynnwys geiriau

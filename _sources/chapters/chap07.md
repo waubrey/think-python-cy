@@ -6,27 +6,27 @@ Saesneg, mae ysgrifennu hyd yn oed ychydig eiriau heb ei defnyddio'n anodd. I
 gael syniad o ba mor anodd, yn y bennod hon byddwn yn cyfrifo'r ffracsiwn o
 eiriau Saesneg sydd ag o leiaf un "e".
 
-I wneud hynny, byddwn yn defnyddio gosodiadau `for` i ddolennu drwy'r
-llythrennau mewn llinyn a'r geiriau mewn ffeil, a byddwn yn diweddaru
-newidynnau mewn dolen i gyfrif nifer y geiriau sy'n cynnwys "e". Byddwn yn
-defnyddio'r gweithredydd `in` i wirio a yw llythyren yn ymddangos mewn gair, a
-byddwch yn dysgu patrwm rhaglennu o'r enw "chwiliad llinol".
+I wneud hynny, byddwn yn defnyddio {term}`gosodiadau <gosodiad>` `for` i {term}`ddolennu <dolennu>` drwy'r
+llythrennau mewn {term}`llinyn` a'r geiriau mewn ffeil, a byddwn yn diweddaru
+{term}`newidynnau <newidyn>` mewn {term}`dolen` i gyfrif nifer y geiriau sy'n cynnwys "e". Byddwn yn
+defnyddio'r {term}`gweithredydd` `in` i wirio a yw llythyren yn ymddangos mewn gair, a
+byddwch yn dysgu patrwm {term}`rhaglennu` o'r enw "chwiliad llinol".
 
 Fel ymarfer, byddwch yn defnyddio'r arfau hyn i ddatrys pos geiriau o'r enw
 "Spelling Bee".
 
 ## Dolenni a Llinynnau
 
-Ym Mhennod 3 gwelsom ddolen `for` sy'n defnyddio'r swyddogaeth `range` i
-ddangos dilyniant o rifau.
+Ym Mhennod 3 gwelsom ddolen `for` sy'n defnyddio'r {term}`swyddogaeth` `range` i
+ddangos {term}`dilyniant` o rifau.
 
 ```python
 for i in range(3):
     print(i, end=' ')
 ```
 
-Mae'r fersiwn hon yn defnyddio'r ddadl allweddair `end` fel bod y swyddogaeth
-`print` yn rhoi bwlch ar ôl pob rhif yn hytrach na llinell newydd.
+Mae'r fersiwn hon yn defnyddio'r {term}`ddadl allweddair <dadl allweddair>` `end` fel bod y swyddogaeth
+`print` yn rhoi bwlch ar ôl pob rhif yn hytrach na {term}`llinell newydd`.
 
 Gallwn hefyd ddefnyddio dolen `for` i ddangos y llythrennau mewn llinyn.
 
@@ -36,7 +36,7 @@ for letter in 'Gadsby':
 ```
 
 Sylwch i mi newid enw'r newidyn o `i` i `letter`, sy'n rhoi mwy o wybodaeth
-am y gwerth y mae'n cyfeirio ato. Gelwir y newidyn a ddiffinnir mewn dolen
+am y {term}`gwerth` y mae'n cyfeirio ato. Gelwir y newidyn a ddiffinnir mewn dolen
 `for` yn **{term}`newidyn dolen`**.
 
 Nawr ein bod yn gallu dolennu drwy'r llythrennau mewn gair, gallwn wirio a
@@ -48,7 +48,7 @@ for letter in "Gadsby":
         print('This word has an "e"')
 ```
 
-Cyn i ni fynd ymlaen, gadewch i ni amgáu'r ddolen honno mewn swyddogaeth.
+Cyn i ni fynd ymlaen, gadewch i ni {term}`amgáu`'r ddolen honno mewn swyddogaeth.
 
 ```python
 def has_e():
@@ -57,7 +57,7 @@ def has_e():
             print('This word has an "e"')
 ```
 
-A gadewch i ni ei gwneud yn swyddogaeth bur sy'n dychwelyd `True` os yw'r gair
+A gadewch i ni ei gwneud yn {term}`swyddogaeth bur` sy'n {term}`dychwelyd` `True` os yw'r gair
 yn cynnwys "e" a `False` fel arall.
 
 ```python
@@ -68,7 +68,7 @@ def has_e():
     return False
 ```
 
-Gallwn ei chyffredinoli i gymryd y gair fel paramedr.
+Gallwn ei {term}`chyffredinoli <cyffredinoli>` i gymryd y gair fel {term}`paramedr`.
 
 ```python
 def has_e(word):
@@ -106,7 +106,7 @@ download('https://raw.githubusercontent.com/AllenDowney/ThinkPython/v3/words.txt
 
 Mae'r rhestr eiriau mewn ffeil o'r enw `words.txt`, a lawrlwythir yn y
 llyfr nodiadau ar gyfer y bennod hon. I'w darllen, byddwn yn defnyddio'r
-swyddogaeth gynhenid `open`, sy'n cymryd enw'r ffeil fel paramedr ac yn
+swyddogaeth {term}`gynhenid <cynhenid>` `open`, sy'n cymryd enw'r ffeil fel paramedr ac yn
 dychwelyd **{term}`gwrthrych ffeil`** y gallwn ei ddefnyddio i ddarllen y
 ffeil.
 
@@ -115,7 +115,7 @@ file_object = open('words.txt')
 ```
 
 Mae'r gwrthrych ffeil yn darparu swyddogaeth o'r enw `readline`, sy'n darllen
-nodau o'r ffeil nes iddi gyrraedd llinell newydd ac yn dychwelyd y canlyniad
+{term}`nodau <nod>` o'r ffeil nes iddi gyrraedd llinell newydd ac yn dychwelyd y canlyniad
 fel llinyn:
 
 ```python
@@ -124,9 +124,9 @@ file_object.readline()
 
 Sylwch fod y gystrawen ar gyfer galw `readline` yn wahanol i swyddogaethau
 rydym wedi'u gweld hyd yn hyn. Mae hynny am ei bod yn **{term}`dull`**, sef
-swyddogaeth sy'n gysylltiedig â gwrthrych. Yn yr achos hwn mae `readline`
+swyddogaeth sy'n gysylltiedig â {term}`gwrthrych`. Yn yr achos hwn mae `readline`
 ynghlwm wrth y gwrthrych ffeil, felly rydym yn ei galw gan ddefnyddio enw'r
-gwrthrych, y gweithredydd dot, ac enw'r dull.
+gwrthrych, y {term}`gweithredydd dot`, ac enw'r dull.
 
 Y gair cyntaf yn y rhestr yw "aa", math o lafa. Mae'r dilyniant `\n` yn
 cynrychioli'r nod llinell newydd sy'n gwahanu'r gair hwn oddi wrth y nesaf.
@@ -151,7 +151,7 @@ Mae `strip` yn tynnu nodau gwag — gan gynnwys bylchau, tabiau, a llinellau
 newydd — o ddechrau a diwedd y llinyn.
 
 Gallwch hefyd ddefnyddio gwrthrych ffeil fel rhan o ddolen `for`. Mae'r
-rhaglen hon yn darllen `words.txt` ac yn argraffu pob gair, un bob llinell:
+{term}`rhaglen` hon yn darllen `words.txt` ac yn argraffu pob gair, un bob llinell:
 
 ```python
 for line in open('words.txt'):
@@ -165,7 +165,7 @@ wneud hynny, bydd angen y gallu i ddiweddaru newidynnau.
 ## Diweddaru Newidynnau
 
 Fel y gwnaethoch efallai ddarganfod, mae'n gyfreithlon gwneud mwy nag un
-neilltuad i'r un newidyn. Mae neilltuad newydd yn gwneud i newidyn presennol
+{term}`neilltuad` i'r un newidyn. Mae neilltuad newydd yn gwneud i newidyn presennol
 gyfeirio at werth newydd (a pheidio â chyfeirio at yr hen werth).
 
 Er enghraifft, dyma neilltuad cychwynnol sy'n creu newidyn.
@@ -183,7 +183,7 @@ x
 ```
 
 Mae'r ffigur canlynol yn dangos sut mae'r neilltuadau hyn yn edrych mewn
-diagram cyflwr.
+{term}`diagram cyflwr`.
 
 ```python
 from diagram import make_rebind, draw_bindings
@@ -219,7 +219,7 @@ Mae'r gosodiad hwn yn golygu "cymerwch werth cyfredol `x`, ychwanegwch un, a
 neilltuwch y canlyniad yn ôl i `x`."
 
 Os ceisiwch ddiweddaru newidyn nad yw'n bodoli, cewch wall, am fod Python yn
-gwerthuso'r mynegiad ar y dde cyn iddo neilltuo gwerth i'r newidyn ar y
+{term}`gwerthuso`'r {term}`mynegiad` ar y dde cyn iddo {term}`neilltuo` gwerth i'r newidyn ar y
 chwith.
 
 ```python
@@ -248,7 +248,7 @@ z += 2
 z
 ```
 
-Mae gweithredyddion neilltuo estynedig ar gyfer y gweithredyddion rhifyddol
+Mae gweithredyddion neilltuo estynedig ar gyfer y {term}`gweithredyddion rhifyddol <gweithredydd rhifyddol>`
 eraill, gan gynnwys `-=` a `*=`.
 
 ## Dolennu a Chyfrif
@@ -325,7 +325,7 @@ def has_e(word):
         return False
 ```
 
-Ac am fod gan amod y gosodiad `if` werth Boole, gallwn ddileu'r gosodiad `if`
+Ac am fod gan {term}`amod` y gosodiad `if` werth {term}`Boole`, gallwn ddileu'r gosodiad `if`
 a dychwelyd y Boole yn uniongyrchol.
 
 ```python
@@ -408,7 +408,7 @@ defnyddio'r patrwm hwn.
 
 ## Doctest
 
-Ym Mhennod 4 ({ref}`section_docstring`) defnyddiom linyn dogfennu i ddogfennu
+Ym Mhennod 4 ({ref}`section_docstring`) defnyddiom {term}`linyn dogfennu <llinyn dogfennu>` i ddogfennu
 swyddogaeth — hynny yw, i esbonio beth mae'n ei wneud. Mae hefyd yn bosibl
 defnyddio llinyn dogfennu i *brofi* swyddogaeth. Dyma fersiwn o `uses_any`
 gyda llinyn dogfennu sy'n cynnwys profion.
@@ -428,9 +428,9 @@ def uses_any(word, letters):
     return False
 ```
 
-Mae pob prawf yn dechrau gyda `>>>`, a ddefnyddir fel anogiad mewn rhai
+Mae pob prawf yn dechrau gyda `>>>`, a ddefnyddir fel {term}`anogiad` mewn rhai
 amgylcheddau Python i nodi ble gall y defnyddiwr deipio cod. Mewn doctest,
-caiff yr anogiad ei ddilyn gan fynegiad, fel arfer galwad swyddogaeth. Mae'r
+caiff yr anogiad ei ddilyn gan fynegiad, fel arfer {term}`galwad swyddogaeth`. Mae'r
 llinell ganlynol yn dangos y gwerth y dylai fod gan y mynegiad os yw'r
 swyddogaeth yn gweithio'n gywir.
 
@@ -438,10 +438,9 @@ Yn yr enghraifft gyntaf, mae `'banana'` yn defnyddio `'a'`, felly dylai'r
 canlyniad fod yn `True`. Yn yr ail enghraifft, nid yw `'apple'` yn defnyddio
 unrhyw un o `'xyz'`, felly dylai'r canlyniad fod yn `False`.
 
-I redeg y profion hyn, mae'n rhaid i ni fewnforio'r modiwl `doctest` a rhedeg
+I redeg y profion hyn, mae'n rhaid i ni {term}`fewnforio <mewnforio>`'r {term}`modiwl` `doctest` a rhedeg
 swyddogaeth o'r enw `run_docstring_examples`. I wneud y swyddogaeth hon yn
-haws ei defnyddio, ysgrifennais y swyddogaeth ganlynol, sy'n cymryd gwrthrych
-swyddogaeth fel dadl.
+haws ei defnyddio, ysgrifennais y swyddogaeth ganlynol, sy'n cymryd {term}`gwrthrych swyddogaeth` fel {term}`dadl`.
 
 ```python
 from doctest import run_docstring_examples
@@ -461,7 +460,7 @@ Mae `run_doctests` yn darganfod y mynegiadau yn y llinyn dogfennu ac yn eu
 gwerthuso. Os yw'r canlyniad yn werth disgwyliedig, mae'r prawf yn
 **{term}`llwyddo`**. Fel arall mae'n **{term}`methu`**.
 
-Os yw pob prawf yn llwyddo, nid yw `run_doctests` yn dangos unrhyw allbwn —
+Os yw pob prawf yn llwyddo, nid yw `run_doctests` yn dangos unrhyw {term}`allbwn` —
 yn yr achos hwnnw, dim newyddion yw newyddion da. I weld beth sy'n digwydd
 pan fydd prawf yn methu, dyma fersiwn anghywir o `uses_any`.
 
@@ -491,47 +490,47 @@ Mae'r allbwn yn cynnwys yr enghraifft a fethodd, y gwerth yr oedd disgwyl i'r
 swyddogaeth ei gynhyrchu, a'r gwerth a gynhyrchodd y swyddogaeth mewn
 gwirionedd.
 
-Os nad ydych yn siŵr pam methodd y prawf hwn, cewch gyfle i'w ddadnamu fel
+Os nad ydych yn siŵr pam methodd y prawf hwn, cewch gyfle i'w {term}`ddadnamu <dadnamu>` fel
 ymarfer.
 
 ## Rhestr Termau'r Bennod
 
-**newidyn dolen:**
+**{term}`newidyn dolen`:**
 Newidyn a ddiffinnir ym mhennawd dolen `for`.
 
-**gwrthrych ffeil:**
+**{term}`gwrthrych ffeil`:**
 Gwrthrych sy'n cynrychioli ffeil agored ac yn cadw golwg ar ba rannau o'r
 ffeil sydd wedi'u darllen neu eu hysgrifennu.
 
-**dull:**
+**{term}`dull`:**
 Swyddogaeth sy'n gysylltiedig â gwrthrych ac a elwir gan ddefnyddio'r
 gweithredydd dot.
 
-**diweddariad:**
+**{term}`diweddariad`:**
 Gosodiad neilltuad sy'n rhoi gwerth newydd i newidyn sydd eisoes yn bodoli, yn
 hytrach na chreu newidyn newydd.
 
-**cychwyn:**
+**{term}`cychwyn`:**
 Creu newidyn newydd a rhoi gwerth iddo.
 
-**cynyddu:**
+**{term}`cynyddu`:**
 Cynyddu gwerth newidyn.
 
-**lleihau:**
+**{term}`lleihau`:**
 Lleihau gwerth newidyn.
 
-**cyfrif:**
+**{term}`cyfrif`:**
 Newidyn a ddefnyddir i gyfrif rhywbeth, fel arfer wedi'i gychwyn i sero ac yna
 wedi'i gynyddu.
 
-**chwiliad llinol:**
+**{term}`chwiliad llinol`:**
 Patrwm cyfrifiadurol sy'n chwilio drwy ddilyniant o elfennau ac yn stopio pan
 ddarganfyddir yr hyn y mae'n chwilio amdano.
 
-**llwyddo:**
+**{term}`llwyddo`:**
 Os yw prawf yn rhedeg a'r canlyniad fel y disgwylir, mae'r prawf yn llwyddo.
 
-**methu:**
+**{term}`methu`:**
 Os yw prawf yn rhedeg a'r canlyniad heb fod fel y disgwylir, mae'r prawf yn
 methu.
 
@@ -562,7 +561,7 @@ def uses_any_incorrect(word, letters):
             return False     # INCORRECT!
 ```
 
-Gofynnwch i gynorthwyydd rhithwir beth sydd o'i le gyda'r fersiwn hon.
+Gofynnwch i {term}`gynorthwyydd rhithwir <cynorthwyydd rhithwir>` beth sydd o'i le gyda'r fersiwn hon.
 
 ### Ymarfer
 

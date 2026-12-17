@@ -1,20 +1,20 @@
 # Rhestri
 
-Mae'r bennod hon yn cyflwyno un o fathau cynhenid mwyaf defnyddiol Python,
-rhestri. Byddwch hefyd yn dysgu mwy am wrthrychau a beth all ddigwydd pan fydd
-sawl newidyn yn cyfeirio at yr un gwrthrych.
+Mae'r bennod hon yn cyflwyno un o {term}`fathau <math>` {term}`cynhenid` mwyaf defnyddiol Python,
+rhestri. Byddwch hefyd yn dysgu mwy am {term}`wrthrychau <gwrthrych>` a beth all ddigwydd pan fydd
+sawl {term}`newidyn` yn cyfeirio at yr un gwrthrych.
 
 Yn yr ymarferion ar ddiwedd y bennod, byddwn yn gwneud rhestr eiriau ac yn ei
 defnyddio i chwilio am eiriau arbennig fel palindromau ac anagramau.
 
 ## Mae Rhestr yn Ddilyniant
 
-Fel llinyn, mae **{term}`rhestr`** yn ddilyniant o werthoedd. Mewn llinyn,
-nodau yw'r gwerthoedd; mewn rhestr, gallant fod yn unrhyw fath. Gelwir y
+Fel {term}`llinyn`, mae **{term}`rhestr`** yn {term}`ddilyniant <dilyniant>` o {term}`werthoedd <gwerth>`. Mewn llinyn,
+{term}`nodau <nod>` yw'r gwerthoedd; mewn rhestr, gallant fod yn unrhyw fath. Gelwir y
 gwerthoedd mewn rhestr yn **{term}`elfen`**nau.
 
 Mae sawl ffordd o greu rhestr newydd; y symlaf yw amgáu'r elfennau mewn
-cromfachau sgwâr (`[` a `]`). Er enghraifft, dyma restr o ddau gyfanrif.
+{term}`cromfachau sgwâr` (`[` a `]`). Er enghraifft, dyma restr o ddau {term}`gyfanrif <cyfanrif>`.
 
 ```python
 numbers = [42, 123]
@@ -27,7 +27,7 @@ cheeses = ['Cheddar', 'Edam', 'Gouda']
 ```
 
 Nid oes rhaid i elfennau rhestr fod o'r un math. Mae'r rhestr ganlynol yn
-cynnwys llinyn, rhif pwynt arnawf, cyfanrif, a hyd yn oed rhestr arall.
+cynnwys llinyn, rhif {term}`pwynt arnawf`, cyfanrif, a hyd yn oed rhestr arall.
 
 ```python
 t = ['spam', 2.0, 5, [10, 20]]
@@ -36,13 +36,13 @@ t = ['spam', 2.0, 5, [10, 20]]
 Gelwir rhestr o fewn rhestr arall yn **{term}`rhestr nythol`**.
 
 Gelwir rhestr nad yw'n cynnwys unrhyw elfennau yn rhestr wag; gallwch greu un
-gyda chromfachau gwag, `[]`.
+gyda {term}`chromfachau <cromfachau>` gwag, `[]`.
 
 ```python
 empty = []
 ```
 
-Mae'r swyddogaeth `len` yn dychwelyd hyd rhestr.
+Mae'r {term}`swyddogaeth` `len` yn {term}`dychwelyd` hyd rhestr.
 
 ```python
 len(cheeses)
@@ -54,7 +54,7 @@ Hyd rhestr wag yw `0`.
 len(empty)
 ```
 
-Mae'r ffigur canlynol yn dangos y diagram cyflwr ar gyfer `cheeses`, `numbers`
+Mae'r ffigur canlynol yn dangos y {term}`diagram cyflwr` ar gyfer `cheeses`, `numbers`
 ac `empty`.
 
 ```python
@@ -88,16 +88,16 @@ rhifiedig y tu mewn.
 
 ## Mae Rhestri'n Gyfnewidiol
 
-I ddarllen elfen o restr, gallwn ddefnyddio'r gweithredydd cromfachau. `0` yw
-mynegai'r elfen gyntaf.
+I ddarllen elfen o restr, gallwn ddefnyddio'r {term}`gweithredydd` cromfachau. `0` yw
+{term}`mynegai`'r elfen gyntaf.
 
 ```python
 cheeses[0]
 ```
 
-Yn wahanol i linynnau, mae rhestri'n gyfnewidiol. Pan fydd y gweithredydd
-cromfachau'n ymddangos ar ochr chwith neilltuad, mae'n nodi elfen y rhestr y
-caiff gwerth ei neilltuo iddi.
+Yn wahanol i linynnau, mae rhestri'n {term}`gyfnewidiol <cyfnewidiol>`. Pan fydd y gweithredydd
+cromfachau'n ymddangos ar ochr chwith {term}`neilltuad`, mae'n nodi elfen y rhestr y
+caiff gwerth ei {term}`neilltuo` iddi.
 
 ```python
 numbers[1] = 17
@@ -108,7 +108,7 @@ Mae ail elfen `numbers`, a arferai fod yn `123`, bellach yn `17`.
 
 Mae mynegeion rhestr yn gweithio yn yr un ffordd â mynegeion llinyn:
 
-* Gellir defnyddio unrhyw fynegiad cyfanrif fel mynegai.
+* Gellir defnyddio unrhyw {term}`fynegiad <mynegiad>` cyfanrif fel mynegai.
 
 * Os ceisiwch ddarllen neu ysgrifennu elfen nad yw'n bodoli, cewch
   `IndexError`.
@@ -144,7 +144,7 @@ Ac nid ystyrir `10` yn elfen o `t` am ei fod yn elfen o restr nythol, nid
 
 ## Sleisys Rhestr
 
-Mae'r gweithredydd sleisio'n gweithio ar restri yn yr un ffordd ag y mae'n
+Mae'r gweithredydd {term}`sleisio`'n gweithio ar restri yn yr un ffordd ag y mae'n
 gweithio ar linynnau. Mae'r enghraifft ganlynol yn dewis yr ail a'r drydedd
 elfen o restr o bedair llythyren.
 
@@ -153,7 +153,7 @@ letters = ['a', 'b', 'c', 'd']
 letters[1:3]
 ```
 
-Os hepgorwch y mynegai cyntaf, mae'r sleisen yn dechrau ar y dechrau.
+Os hepgorwch y mynegai cyntaf, mae'r {term}`sleisen` yn dechrau ar y dechrau.
 
 ```python
 letters[:2]
@@ -182,7 +182,7 @@ newidyn.
 
 ## Gweithrediadau Rhestr
 
-Mae'r gweithredydd `+` yn cydgatenu rhestri.
+Mae'r gweithredydd `+` yn {term}`cydgatenu` rhestri.
 
 ```python
 t1 = [1, 2]
@@ -215,7 +215,7 @@ max(t2)
 
 ## Dulliau Rhestr
 
-Mae Python yn darparu dulliau sy'n gweithredu ar restri. Er enghraifft, mae
+Mae Python yn darparu {term}`dulliau <dull>` sy'n gweithredu ar restri. Er enghraifft, mae
 `append` yn ychwanegu elfen newydd at ddiwedd rhestr:
 
 ```python
@@ -223,7 +223,7 @@ letters.append('e')
 letters
 ```
 
-Mae `extend` yn cymryd rhestr fel dadl ac yn ychwanegu pob un o'r elfennau:
+Mae `extend` yn cymryd rhestr fel {term}`dadl` ac yn ychwanegu pob un o'r elfennau:
 
 ```python
 letters.extend(['f', 'g'])
@@ -238,7 +238,7 @@ t = ['a', 'b', 'c']
 t.pop(1)
 ```
 
-Y gwerth dychwelyd yw'r elfen a dynnwyd. A gallwn gadarnhau bod y rhestr
+Y {term}`gwerth dychwelyd` yw'r elfen a dynnwyd. A gallwn gadarnhau bod y rhestr
 wedi'i haddasu.
 
 ```python
@@ -312,12 +312,12 @@ s
 ```
 
 Yn yr achos hwn bwlch yw'r terfynydd, felly mae `join` yn rhoi bwlch rhwng
-geiriau. I gydio llinynnau heb fylchau, gallwch ddefnyddio'r llinyn gwag,
+geiriau. I gydio llinynnau heb fylchau, gallwch ddefnyddio'r {term}`llinyn gwag`,
 `''`, fel terfynydd.
 
 ## Dolennu Drwy Restr
 
-Gallwch ddefnyddio gosodiad `for` i ddolennu drwy elfennau rhestr.
+Gallwch ddefnyddio {term}`gosodiad` `for` i {term}`ddolennu <dolennu>` drwy elfennau rhestr.
 
 ```python
 for cheese in cheeses:
@@ -334,7 +334,7 @@ for word in s.split():
     print(word)
 ```
 
-Nid yw dolen `for` dros restr wag byth yn rhedeg y gosodiadau mewnoledig.
+Nid yw {term}`dolen` `for` dros restr wag byth yn rhedeg y gosodiadau mewnoledig.
 
 ```python
 for x in []:
@@ -375,7 +375,7 @@ rhyngddynt.
 
 ## Gwrthrychau a Gwerthoedd
 
-Os rhedwn y gosodiadau neilltuad hyn:
+Os rhedwn y {term}`gosodiadau neilltuad <gosodiad neilltuad>` hyn:
 
 ```python
 a = 'banana'
@@ -494,7 +494,7 @@ Felly byddem yn dweud bod `a` yn "gweld" y newid hwn. Er y gall yr ymddygiad
 hwn fod yn ddefnyddiol, mae'n dueddol o achosi gwallau. Yn gyffredinol, mae'n
 fwy diogel osgoi arallenwi wrth weithio gyda gwrthrychau cyfnewidiol.
 
-Ar gyfer gwrthrychau anghyfnewidiol fel llinynnau, nid yw arallenwi cymaint
+Ar gyfer gwrthrychau {term}`anghyfnewidiol` fel llinynnau, nid yw arallenwi cymaint
 o broblem. Yn yr enghraifft hon:
 
 ```python
@@ -508,7 +508,7 @@ llinyn ai peidio.
 ## Dadleuon Rhestr
 
 Pan basiwch restr i swyddogaeth, mae'r swyddogaeth yn cael cyfeiriad at y
-rhestr. Os yw'r swyddogaeth yn addasu'r rhestr, mae'r galwr yn gweld y
+rhestr. Os yw'r swyddogaeth yn addasu'r rhestr, mae'r {term}`galwr` yn gweld y
 newid. Er enghraifft, mae `pop_first` yn defnyddio dull rhestr `pop` i dynnu'r
 elfen gyntaf o restr.
 
@@ -531,7 +531,7 @@ gallwn weld drwy ddangos y rhestr a addaswyd.
 letters
 ```
 
-Yn yr enghraifft hon, mae'r paramedr `lst` a'r newidyn `letters` yn
+Yn yr enghraifft hon, mae'r {term}`paramedr` `lst` a'r newidyn `letters` yn
 arallenwau o'r un gwrthrych, felly mae'r diagram cyflwr yn edrych fel hyn:
 
 ```python
@@ -644,42 +644,42 @@ y bydd y gweithrediad nesaf a berfformiwch gyda `t` yn methu.
 t.remove(2)
 ```
 
-Mae'r neges wall hon angen tipyn o esbonio. Mae **{term}`priodoledd`** o
+Mae'r {term}`neges wall` hon angen tipyn o esbonio. Mae **{term}`priodoledd`** o
 wrthrych yn newidyn neu'n ddull sy'n gysylltiedig ag ef. Yn yr achos hwn,
 `None` yw gwerth `t`, sy'n wrthrych `NoneType`, nad oes ganddo briodoledd o'r
 enw `remove`, felly `AttributeError` yw'r canlyniad.
 
-Os gwelwch neges wall fel hon, dylech edrych yn ôl drwy'r rhaglen a gweld a
+Os gwelwch neges wall fel hon, dylech edrych yn ôl drwy'r {term}`rhaglen` a gweld a
 allech fod wedi galw dull rhestr yn anghywir.
 
 ## Rhestr Termau'r Bennod
 
-**rhestr:**
+**{term}`rhestr`:**
 Gwrthrych sy'n cynnwys dilyniant o werthoedd.
 
-**elfen:**
+**{term}`elfen`:**
 Un o'r gwerthoedd mewn rhestr neu ddilyniant arall.
 
-**rhestr nythol:**
+**{term}`rhestr nythol`:**
 Rhestr sy'n elfen o restr arall.
 
-**terfynydd:**
+**{term}`terfynydd`:**
 Nod neu linyn a ddefnyddir i nodi ble y dylid rhannu llinyn.
 
-**cyfwerth:**
+**{term}`cyfwerth`:**
 Yn meddu ar yr un gwerth.
 
-**unfath:**
+**{term}`unfath`:**
 Bod yr un gwrthrych (sy'n awgrymu cyfwerthedd).
 
-**cyfeiriad:**
+**{term}`cyfeiriad`:**
 Y cysylltiad rhwng newidyn a'i werth.
 
-**wedi'i arallenwi:**
+**{term}`wedi'i arallenwi <arallenwi>`:**
 Os oes mwy nag un newidyn yn cyfeirio at wrthrych, mae'r gwrthrych wedi'i
 arallenwi.
 
-**priodoledd:**
+**{term}`priodoledd`:**
 Un o'r gwerthoedd wedi'u henwi sy'n gysylltiedig â gwrthrych.
 
 ## Ymarferion
@@ -697,7 +697,7 @@ honnodd eu bod o ddrama Tom Stoppard, *Rosencrantz and Guildenstern Are
 Dead*.
 
 Os gofynnwch nawr, efallai y cewch ganlyniadau gwahanol. Ond mae'r
-enghraifft hon yn atgoffâd nad yw cynorthwywyr rhithwir bob amser yn gywir,
+enghraifft hon yn atgoffâd nad yw {term}`cynorthwywyr rhithwir <cynorthwyydd rhithwir>` bob amser yn gywir,
 felly dylech wirio a yw'r canlyniadau'n gywir. Wrth i chi ennill profiad,
 cewch synnwyr o ba gwestiynau y gall cynorthwywyr rhithwir eu hateb yn
 ddibynadwy. Yn yr enghraifft hon, gall chwiliad gwe confensiynol adnabod

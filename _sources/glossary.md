@@ -642,4 +642,118 @@ mynegiad cynhyrchydd
 
 darganfod profion
     test discovery
+
+pwynt arnawf
+    floating point
+
+rhaniad cyfanrif
+    integer division
+
+mewnforio
+    import (verb)
+
+neilltuo
+    assign (verb)
+
+cyfnewidiol
+    mutable
+
+esbonyddiad
+    exponentiation
+
+gwerth absoliwt
+    absolute value
+
+trefn y gweithrediadau
+    order of operations
+
+llif cyflawniad
+    flow of execution
+
+galwr
+    caller
+
+cynhenid
+    built-in
+
+cynorthwyydd rhithwir
+    virtual assistant
+
+model iaith fawr
+    large language model (LLM)
+
+amgylchedd datblygu integredig
+    integrated development environment (IDE)
+
+rhanadwy
+    divisible
+
+cromfachau
+    parentheses / brackets
+
+cromfachau sgwâr
+    square brackets
+
+cromfachau cyrliog
+    curly braces
+
+mewnoliad
+    indentation
+
+mewnoli
+    indent (verb)
+
+anogiad
+    prompt
+
+tŵpl enwebog
+    named tuple
+
+swyddogaeth amhur
+    impure function
+
+talgrynnu
+    round (verb)
+
+etifeddu
+    inherit
+
+enghreifftio
+    instantiate
+
+amgáu
+    encapsulate
+
+is-set
+    subset
+
+cymal
+    clause
+
+dolennu
+    loop (verb)
+
+cysonyn
+    constant
+
+cyfrifiant
+    computation
+
+neges wall
+    error message
+
+dyfynodau
+    quotation marks
+
+cyfesurynnau
+    coordinates
+
+hunaniaeth
+    identity
+
+gweithredydd didol
+    bitwise operator
+
+naid ffydd
+    leap of faith
 ```

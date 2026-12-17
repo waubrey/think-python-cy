@@ -1,7 +1,7 @@
 # Etifeddiaeth
 
-Y nodwedd iaith sydd amlaf yn gysylltiedig â rhaglennu gwrthrych-gyfeiriadol yw
-**{term}`etifeddiaeth`**. Etifeddiaeth yw'r gallu i ddiffinio dosbarth newydd sy'n
+Y nodwedd iaith sydd amlaf yn gysylltiedig â {term}`rhaglennu gwrthrych-gyfeiriadol <Rhaglennu Gwrthrych-gyfeiriadol>` yw
+**{term}`etifeddiaeth`**. Etifeddiaeth yw'r gallu i ddiffinio {term}`dosbarth` newydd sy'n
 fersiwn wedi'i newid o ddosbarth sy'n bodoli'n barod. Yn y bennod hon rwy'n dangos
 etifeddiaeth gan ddefnyddio dosbarthiadau sy'n cynrychioli cardiau chwarae, pacynnau o
 gardiau, a dwylo pocer. Os nad ydych yn chwarae pocer, peidiwch â phoeni — fe ddywedaf
@@ -14,14 +14,14 @@ siwt ac un o dri rheng ar ddeg. Y siwtiau yw Spades, Hearts, Diamonds, a Clubs. 
 rhengoedd yw Ace, 2, 3, 4, 5, 6, 7, 8, 9, 10, Jack, Queen, a King. Yn dibynnu ar ba gêm
 rydych yn ei chwarae, gall Ace fod yn uwch na King neu'n is na 2.
 
-Os ydym am ddiffinio gwrthrych newydd i gynrychioli cerdyn chwarae, mae'n amlwg beth
-ddylai'r priodoleddau fod: `rank` a `suit`. Mae'n llai amlwg pa fath ddylai'r
-priodoleddau fod. Un posibilrwydd yw defnyddio llinynnau fel `'Spade'` ar gyfer siwtiau
-a `'Queen'` ar gyfer rhengoedd. Problem gyda'r sylweddoliad hwn fyddai na fyddai'n hawdd
+Os ydym am ddiffinio {term}`gwrthrych` newydd i gynrychioli cerdyn chwarae, mae'n amlwg beth
+ddylai'r {term}`priodoleddau <priodoledd>` fod: `rank` a `suit`. Mae'n llai amlwg pa {term}`fath <math>` ddylai'r
+priodoleddau fod. Un posibilrwydd yw defnyddio {term}`llinynnau <llinyn>` fel `'Spade'` ar gyfer siwtiau
+a `'Queen'` ar gyfer rhengoedd. Problem gyda'r {term}`sylweddoliad` hwn fyddai na fyddai'n hawdd
 cymharu cardiau i weld p'un oedd â rheng neu siwt uwch.
 
-Dewis arall yw defnyddio cyfanrifau i **{term}`amgodio`** y rhengoedd a'r siwtiau. Yn y
-cyd-destun hwn, mae "amgodio" yn golygu ein bod yn mynd i ddiffinio mapio rhwng rhifau a
+Dewis arall yw defnyddio {term}`cyfanrifau <cyfanrif>` i **{term}`amgodio`** y rhengoedd a'r siwtiau. Yn y
+cyd-destun hwn, mae "amgodio" yn golygu ein bod yn mynd i ddiffinio {term}`mapio` rhwng rhifau a
 siwtiau, neu rhwng rhifau a rhengoedd. Nid yw'r math hwn o amgodio i fod yn gyfrinach
 (byddai hynny'n "amgryptio").
 
@@ -49,12 +49,12 @@ ar gyfer y cardiau wyneb.
 A gallwn ddefnyddio naill ai `1` neu `14` i gynrychioli Ace, yn dibynnu a ydym am iddo
 gael ei ystyried yn is neu'n uwch na'r rhengoedd eraill.
 
-I gynrychioli'r amgodiadau hyn, byddwn yn defnyddio dwy restr o linynnau, un â enwau'r
+I gynrychioli'r amgodiadau hyn, byddwn yn defnyddio dwy {term}`restr <rhestr>` o linynnau, un â enwau'r
 siwtiau a'r llall ag enwau'r rhengoedd.
 
 Dyma ddiffiniad ar gyfer dosbarth sy'n cynrychioli cerdyn chwarae, gyda'r rhestrau
-llinynnau hyn fel **{term}`newidyn dosbarth`**ion, sef newidynnau a ddiffinnir y tu
-mewn i ddiffiniad dosbarth, ond nid y tu mewn i ddull.
+llinynnau hyn fel **{term}`newidyn dosbarth`**ion, sef {term}`newidynnau <newidyn>` a ddiffinnir y tu
+mewn i ddiffiniad dosbarth, ond nid y tu mewn i {term}`ddull <dull>`.
 
 ```python
 class Card:
@@ -65,11 +65,11 @@ class Card:
                   '8', '9', '10', 'Jack', 'Queen', 'King', 'Ace']
 ```
 
-Mae elfen gyntaf `rank_names` yn `None` am nad oes cerdyn â rheng sero. Drwy gynnwys
-`None` fel lle-gadwydd, cawn restr â'r briodwedd braf bod y mynegai `2` yn mapio i'r
+Mae {term}`elfen` gyntaf `rank_names` yn `None` am nad oes cerdyn â rheng sero. Drwy gynnwys
+`None` fel lle-gadwydd, cawn restr â'r briodwedd braf bod y {term}`mynegai` `2` yn mapio i'r
 llinyn `'2'`, ac yn y blaen.
 
-Mae newidynnau dosbarth yn gysylltiedig â'r dosbarth, yn hytrach nag ag enghraifft o'r
+Mae newidynnau dosbarth yn gysylltiedig â'r dosbarth, yn hytrach nag ag {term}`enghraifft` o'r
 dosbarth, felly gallwn eu cyrchu fel hyn.
 
 ```python
@@ -91,7 +91,7 @@ Card.rank_names[11]
 ## Priodoleddau Cerdyn
 
 Dyma ddull `__init__` ar gyfer y dosbarth `Card` — mae'n cymryd `suit` a `rank` fel
-paramedrau ac yn eu neilltuo i briodoleddau â'r un enwau.
+{term}`paramedrau <paramedr>` ac yn eu {term}`neilltuo` i briodoleddau â'r un enwau.
 
 ```python
 %%add_method_to Card
@@ -142,7 +142,7 @@ ddarllenadwy o'r cerdyn.
 print(queen)
 ```
 
-Mae'r canlynol yn ddiagram o wrthrych dosbarth `Card` a'r enghraifft Card. Mae `Card`
+Mae'r canlynol yn ddiagram o {term}`wrthrych dosbarth <gwrthrych dosbarth>` `Card` a'r enghraifft Card. Mae `Card`
 yn wrthrych dosbarth, felly `type` yw ei fath. Mae `queen` yn enghraifft o `Card`,
 felly `Card` yw ei fath. I arbed lle, ni thynnais gynnwys `suit_names` a `rank_names`.
 
@@ -194,15 +194,15 @@ queen2 = Card(1, 12)
 print(queen2)
 ```
 
-Os defnyddiwn y gweithredydd `==` i'w cymharu, mae'n gwirio a yw `queen` a `queen2` yn
+Os defnyddiwn y {term}`gweithredydd` `==` i'w cymharu, mae'n gwirio a yw `queen` a `queen2` yn
 cyfeirio at yr un gwrthrych.
 
 ```python
 queen == queen2
 ```
 
-Nid ydynt, felly mae'n dychwelyd `False`. Gallwn newid yr ymddygiad hwn drwy ddiffinio'r
-dull arbennig `__eq__`.
+Nid ydynt, felly mae'n {term}`dychwelyd` `False`. Gallwn newid yr ymddygiad hwn drwy ddiffinio'r
+{term}`dull arbennig` `__eq__`.
 
 ```python
 %%add_method_to Card
@@ -213,7 +213,7 @@ dull arbennig `__eq__`.
 
 Mae `__eq__` yn cymryd dau wrthrych `Card` fel paramedrau ac yn dychwelyd `True` os
 oes ganddynt yr un siwt a rheng, hyd yn oed os nad ydynt yr un gwrthrych. Mewn geiriau
-eraill, mae'n gwirio a ydynt yn gyfwerth, hyd yn oed os nad ydynt yn unfath.
+eraill, mae'n gwirio a ydynt yn {term}`gyfwerth <cyfwerth>`, hyd yn oed os nad ydynt yn {term}`unfath`.
 
 Pan ddefnyddiwn y gweithredydd `==` gyda gwrthrychau `Card`, mae Python yn galw'r dull
 `__eq__`.
@@ -248,7 +248,7 @@ queen != six
 ```
 
 Nawr tybiwch ein bod am gymharu dau gerdyn i weld p'un sy'n fwy. Os defnyddiwn un o'r
-gweithredyddion perthynol, cawn `TypeError`.
+{term}`gweithredyddion perthynol <gweithredydd perthynol>`, cawn `TypeError`.
 
 ```python
 %%expect TypeError
@@ -261,7 +261,7 @@ sy'n fyrfodd am "less than". Er mwyn yr enghraifft hon, gadewch i ni dybio bod s
 bwysicach na rheng — felly mae pob Spade yn drechu pob Heart, sy'n drechu pob Diamond,
 ac yn y blaen. Os oes gan ddau gerdyn yr un siwt, mae'r un â'r reng uwch yn ennill.
 
-I weithredu'r rhesymeg hon, byddwn yn defnyddio'r dull canlynol, sy'n dychwelyd tŵpl
+I weithredu'r rhesymeg hon, byddwn yn defnyddio'r dull canlynol, sy'n dychwelyd {term}`tŵpl`
 sy'n cynnwys siwt a rheng cerdyn, yn y drefn honno.
 
 ```python
@@ -290,7 +290,7 @@ six < queen
 ```
 
 Os defnyddiwn y gweithredydd `>`, mae'n galw dull arbennig o'r enw `__gt__`, os yw'n
-bodoli. Fel arall mae'n galw `__lt__` gyda'r dadleuon yn y drefn arall.
+bodoli. Fel arall mae'n galw `__lt__` gyda'r {term}`dadleuon <dadl>` yn y drefn arall.
 
 ```python
 queen < queen2
@@ -346,8 +346,7 @@ class Deck:
         self.cards = cards
 ```
 
-I greu rhestr sy'n cynnwys y 52 cerdyn mewn pac safonol, byddwn yn defnyddio'r dull
-statig canlynol.
+I greu rhestr sy'n cynnwys y 52 cerdyn mewn pac safonol, byddwn yn defnyddio'r {term}`dull statig` canlynol.
 
 ```python
 %%add_method_to Deck
@@ -361,9 +360,9 @@ statig canlynol.
         return cards
 ```
 
-Yn `make_cards`, mae'r ddolen allanol yn rhifo'r siwtiau o `0` i `3`. Mae'r ddolen
+Yn `make_cards`, mae'r {term}`ddolen <dolen>` allanol yn rhifo'r siwtiau o `0` i `3`. Mae'r ddolen
 fewnol yn rhifo'r rhengoedd o `2` i `14` — lle mae `14` yn cynrychioli Ace sy'n drechu
-King. Mae pob iteriad yn creu `Card` newydd â'r siwt a'r rheng gyfredol, ac yn ei
+King. Mae pob {term}`iteriad` yn creu `Card` newydd â'r siwt a'r rheng gyfredol, ac yn ei
 atodi i `cards`.
 
 Dyma sut rydym yn gwneud rhestr o gardiau a gwrthrych `Deck` sy'n ei chynnwys.
@@ -406,7 +405,7 @@ str(small_deck)
 ```
 
 Pan fo Jupyter yn arddangos llinyn, mae'n dangos ffurf "gynrychioliadol" y llinyn, sy'n
-cynrychioli llinell newydd gyda'r dilyniant `\n`.
+cynrychioli {term}`llinell newydd` gyda'r dilyniant `\n`.
 
 Fodd bynnag, os argraffwn y canlyniad, mae Jupyter yn dangos ffurf "argraffadwy" y
 llinyn, sy'n argraffu'r llinell newydd fel gofod gwag.
@@ -458,7 +457,7 @@ deck.put_card(card)
 len(deck.cards)
 ```
 
-I gymysgu'r pac, gallwn ddefnyddio'r swyddogaeth `shuffle` o'r modiwl `random`:
+I gymysgu'r pac, gallwn ddefnyddio'r {term}`swyddogaeth` `shuffle` o'r {term}`modiwl` `random`:
 
 ```python
 import random
@@ -531,18 +530,18 @@ Mae'r berthynas hon rhwng dosbarthiadau — lle mae un yn fersiwn arbenigol o'r 
 yn addas i etifeddiaeth.
 
 I ddiffinio dosbarth newydd sy'n seiliedig ar ddosbarth sy'n bodoli'n barod, rydym yn
-rhoi enw'r dosbarth sy'n bodoli'n barod mewn cromfachau.
+rhoi enw'r dosbarth sy'n bodoli'n barod mewn {term}`cromfachau`.
 
 ```python
 class Hand(Deck):
     """Represents a hand of playing cards."""
 ```
 
-Mae'r diffiniad hwn yn dynodi bod `Hand` yn etifeddu o `Deck`, sy'n golygu y gall
+Mae'r diffiniad hwn yn dynodi bod `Hand` yn {term}`etifeddu` o `Deck`, sy'n golygu y gall
 gwrthrychau `Hand` gyrchu dulliau a ddiffinnir yn `Deck`, fel `take_card` a `put_card`.
 
 Mae `Hand` hefyd yn etifeddu `__init__` o `Deck`, ond os diffiniwn `__init__` yn
-nosbarth `Hand`, mae'n disodli'r un yn nosbarth `Deck`.
+nosbarth `Hand`, mae'n {term}`disodli`'r un yn nosbarth `Deck`.
 
 ```python
 %%add_method_to Hand
@@ -572,7 +571,7 @@ hand.put_card(card)
 print(hand)
 ```
 
-Gadewch i ni amgáu'r cod hwn mewn dull `Deck` o'r enw `move_cards`.
+Gadewch i ni {term}`amgáu`'r cod hwn mewn dull `Deck` o'r enw `move_cards`.
 
 ```python
 %%add_method_to Deck
@@ -615,7 +614,7 @@ gardiau a chwaraeir yn eang. Byddwn yn etifeddu o `Hand` ac yn ychwanegu dull ne
 enw `high_card_point_count` sy'n gwerthuso llaw gan ddefnyddio dull "pwyntiau cerdyn
 uchel", sy'n adio pwyntiau ar gyfer y cardiau uchel yn y llaw.
 
-Dyma ddiffiniad dosbarth sy'n cynnwys, fel newidyn dosbarth, eiriadur sy'n mapio o
+Dyma ddiffiniad dosbarth sy'n cynnwys, fel newidyn dosbarth, {term}`eiriadur <geiriadur>` sy'n mapio o
 enwau cardiau i'w gwerthoedd pwynt.
 
 ```python
@@ -640,7 +639,7 @@ score = BridgeHand.hcp_dict.get(rank_name, 0)
 rank_name, score
 ```
 
-Mae'r dull canlynol yn dolennu drwy'r cardiau mewn `BridgeHand` ac yn adio eu sgorau.
+Mae'r dull canlynol yn {term}`dolennu` drwy'r cardiau mewn `BridgeHand` ac yn adio eu sgorau.
 
 ```python
 %%add_method_to BridgeHand
@@ -686,7 +685,7 @@ bwrpas penodol, fel chwarae bridge.
 
 ## Dadnamu
 
-Mae etifeddiaeth yn nodwedd ddefnyddiol. Gellir ysgrifennu rhai rhaglenni fyddai'n
+Mae etifeddiaeth yn nodwedd ddefnyddiol. Gellir ysgrifennu rhai {term}`rhaglenni <rhaglen>` fyddai'n
 ailadroddus heb etifeddiaeth yn fwy cryno gyda hi. Hefyd, gall etifeddiaeth hwyluso
 ailddefnyddio cod, gan y gallwch addasu ymddygiad dosbarth rhiant heb orfod ei newid.
 Mewn rhai achosion, mae strwythur yr etifeddiaeth yn adlewyrchu strwythur naturiol y
@@ -696,8 +695,8 @@ Ar y llaw arall, gall etifeddiaeth wneud rhaglenni'n anodd eu darllen. Pan elwir
 weithiau nid yw'n glir ble i ddod o hyd i'w ddiffiniad — gall y cod perthnasol fod wedi'i
 wasgaru ar draws sawl modiwl.
 
-Unrhyw bryd rydych yn ansicr am lif y cyflawniad drwy eich rhaglen, y datrysiad symlaf
-yw ychwanegu gosodiadau argraffu ar ddechrau'r dulliau perthnasol. Os yw `Deck.shuffle`
+Unrhyw bryd rydych yn ansicr am {term}`lif y cyflawniad <llif cyflawniad>` drwy eich rhaglen, y datrysiad symlaf
+yw ychwanegu {term}`gosodiadau <gosodiad>` argraffu ar ddechrau'r dulliau perthnasol. Os yw `Deck.shuffle`
 yn argraffu neges sy'n dweud rhywbeth fel `Running Deck.shuffle`, yna wrth i'r rhaglen
 redeg mae'n olrhain llif y cyflawniad.
 
@@ -716,10 +715,10 @@ def find_defining_class(obj, method_name):
 Mae `find_defining_class` yn defnyddio'r dull `mro` i gael y rhestr o wrthrychau
 dosbarth (mathau) y bydd yn chwilio ynddynt am ddulliau. Mae "MRO" yn sefyll am "method
 resolution order", sef y dilyniant o ddosbarthiadau mae Python yn chwilio ynddynt i
-"ddatrys" enw dull — hynny yw, i ddod o hyd i'r gwrthrych swyddogaeth y mae'r enw'n
+"ddatrys" enw dull — hynny yw, i ddod o hyd i'r {term}`gwrthrych swyddogaeth` y mae'r enw'n
 cyfeirio ato.
 
-Fel enghraifft, gadewch i ni enghreifftio `BridgeHand` ac yna dod o hyd i ddosbarth
+Fel enghraifft, gadewch i ni {term}`enghreifftio` `BridgeHand` ac yna dod o hyd i ddosbarth
 diffiniol `shuffle`.
 
 ```python
@@ -731,32 +730,32 @@ Y dull `shuffle` ar gyfer y gwrthrych `BridgeHand` yw'r un yn `Deck`.
 
 ## Rhestr Termau'r Bennod
 
-**etifeddiaeth:**
+**{term}`etifeddiaeth`:**
 Y gallu i ddiffinio dosbarth newydd sy'n fersiwn wedi'i newid o ddosbarth a
 ddiffiniwyd o'r blaen.
 
-**amgodio:**
+**{term}`amgodio`:**
 Cynrychioli un set o werthoedd gan ddefnyddio set arall o werthoedd drwy adeiladu
 mapio rhyngddynt.
 
-**newidyn dosbarth:**
+**{term}`newidyn dosbarth`:**
 Newidyn a ddiffinnir y tu mewn i ddiffiniad dosbarth, ond nid y tu mewn i unrhyw ddull.
 
-**wedi'u trefnu'n llwyr:**
+**{term}`wedi'u trefnu'n llwyr`:**
 Mae set o wrthrychau wedi'u trefnu'n llwyr os gallwn gymharu unrhyw ddwy elfen a bod
 y canlyniadau'n gyson.
 
-**dirprwyo:**
+**{term}`dirprwyo`:**
 Pan fo un dull yn trosglwyddo cyfrifoldeb i ddull arall i wneud y rhan fwyaf neu'r cyfan
 o'r gwaith.
 
-**dosbarth rhiant:**
+**{term}`dosbarth rhiant`:**
 Dosbarth yr etifeddir ohono.
 
-**dosbarth plentyn:**
+**{term}`dosbarth plentyn`:**
 Dosbarth sy'n etifeddu o ddosbarth arall.
 
-**arbenigaeth:**
+**{term}`arbenigaeth`:**
 Ffordd o ddefnyddio etifeddiaeth i greu dosbarth newydd sy'n fersiwn arbenigol o
 ddosbarth sy'n bodoli'n barod.
 
@@ -769,7 +768,7 @@ darllenadwy, profadwy, ac ailddefnyddiadwy. Ond gall hefyd wneud rhaglenni'n gym
 ac yn anodd eu cynnal. O ganlyniad, mae OOP yn bwnc dadleuol — mae rhai pobl wrth eu
 bodd ag ef, ac nid yw eraill.
 
-I ddysgu mwy am y pwnc, gofynnwch i gynorthwyydd rhithwir:
+I ddysgu mwy am y pwnc, gofynnwch i {term}`gynorthwyydd rhithwir <cynorthwyydd rhithwir>`:
 
 * Beth yw rhai manteision ac anfanteision rhaglennu gwrthrych-gyfeiriadol?
 
@@ -777,7 +776,7 @@ I ddysgu mwy am y pwnc, gofynnwch i gynorthwyydd rhithwir:
 
 * Beth yw egwyddor amnewid Liskov?
 
-* A yw Python yn iaith wrthrych-gyfeiriadol?
+* A yw Python yn {term}`iaith wrthrych-gyfeiriadol`?
 
 * Beth yw'r gofynion er mwyn i set fod wedi'i threfnu'n llwyr?
 
@@ -1141,7 +1140,7 @@ good_hand.has_full_house()     # should return False
 
 ### Ymarfer
 
-Mae'r ymarfer hwn yn stori rybuddiol am wall cyffredin a all fod yn anodd ei ddadnamu.
+Mae'r ymarfer hwn yn stori rybuddiol am wall cyffredin a all fod yn anodd ei {term}`ddadnamu <dadnamu>`.
 Ystyriwch y diffiniad dosbarth canlynol.
 
 ```python
@@ -1175,7 +1174,7 @@ class Kangaroo:
 ```
 
 Mae `__init__` yn cymryd dau baramedr: mae `name` yn ofynnol, ond mae `contents` yn
-ddewisol — os na chaiff ei ddarparu, y gwerth rhagosodedig yw rhestr wag.
+ddewisol — os na chaiff ei ddarparu, y {term}`gwerth rhagosodedig` yw rhestr wag.
 
 Mae `__str__` yn dychwelyd cynrychiolaeth llinynnol o'r gwrthrych sy'n cynnwys yr enw
 a chynnwys y boced.

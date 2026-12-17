@@ -1,7 +1,7 @@
 # Dadansoddi a Chynhyrchu Testun
 
-Erbyn hyn rydym wedi ymdrin â phrif strwythurau data Python — rhestri,
-geiriaduron, a thŵpls — a rhai algorithmau sy'n eu defnyddio. Yn y bennod
+Erbyn hyn rydym wedi ymdrin â phrif {term}`strwythurau data <strwythur data>` Python — {term}`rhestri <rhestr>`,
+{term}`geiriaduron <geiriadur>`, a {term}`thŵpls <tŵpl>` — a rhai algorithmau sy'n eu defnyddio. Yn y bennod
 hon, byddwn yn eu defnyddio i archwilio dadansoddi testun a chynhyrchu
 Markov:
 
@@ -12,7 +12,7 @@ Markov:
 * Mae cynhyrchu Markov yn ffordd o gynhyrchu testun newydd gyda geiriau ac
   ymadroddion tebyg i'r testun gwreiddiol.
 
-Mae'r algorithmau hyn yn debyg i rannau o Fodel Iaith Fawr (LLM), sef prif
+Mae'r algorithmau hyn yn debyg i rannau o {term}`Fodel Iaith Fawr <model iaith fawr>` (LLM), sef prif
 gydran sgwrsfot.
 
 Byddwn yn dechrau drwy gyfrif nifer y troeon y mae pob gair yn ymddangos
@@ -69,11 +69,11 @@ filename = 'dr_jekyll.txt'
 clean_file('pg43.txt', filename)
 ```
 
-Byddwn yn defnyddio dolen `for` i ddarllen llinellau o'r ffeil a `split` i
+Byddwn yn defnyddio {term}`dolen` `for` i ddarllen llinellau o'r ffeil a `split` i
 rannu'r llinellau'n eiriau. Yna, i gadw golwg ar eiriau unigryw, byddwn yn
-storio pob gair fel allwedd mewn geiriadur.
+storio pob gair fel {term}`allwedd` mewn geiriadur.
 
-Nid yw'r ddadl allweddair `encoding='utf-8'` yn y llyfr printiedig. Dim ond
+Nid yw'r {term}`ddadl allweddair <dadl allweddair>` `encoding='utf-8'` yn y llyfr printiedig. Dim ond
 ar Windows mae ei hangen.
 
 ```python
@@ -90,20 +90,20 @@ Hyd y geiriadur yw nifer y geiriau unigryw — tua `6000` yn ôl y ffordd hon
 o gyfrif. Ond os archwiliwn nhw, fe welwn nad yw rhai'n eiriau dilys.
 
 Er enghraifft, gadewch i ni edrych ar y geiriau hiraf yn `unique_words`.
-Gallwn ddefnyddio `sorted` i drefnu'r geiriau, gan basio'r swyddogaeth `len`
+Gallwn ddefnyddio `sorted` i drefnu'r geiriau, gan basio'r {term}`swyddogaeth` `len`
 fel dadl allweddair fel bod y geiriau'n cael eu trefnu yn ôl hyd.
 
 ```python
 sorted(unique_words, key=len)[-5:]
 ```
 
-Mae'r mynegai sleisio, `[-5:]`, yn dewis `5` elfen olaf y rhestr wedi'i
+Mae'r {term}`mynegai` {term}`sleisio`, `[-5:]`, yn dewis `5` {term}`elfen` olaf y rhestr wedi'i
 threfnu, sef y geiriau hiraf.
 
 Mae'r rhestr yn cynnwys rhai geiriau hir dilys, fel "circumscription", a
 rhai geiriau â chysylltnod, fel "chocolate-coloured". Ond mewn gwirionedd,
 dau air wedi'u gwahanu gan dasen yw rhai o'r "geiriau" hiraf. Ac mae geiriau
-eraill yn cynnwys atalnodi fel atalnodau llawn, ebychnodau, a dyfynodau.
+eraill yn cynnwys atalnodi fel atalnodau llawn, ebychnodau, a {term}`dyfynodau`.
 
 Felly, cyn i ni symud ymlaen, gadewch i ni ymdrin â thasennau ac atalnodi
 arall.
@@ -118,8 +118,8 @@ I adnabod y geiriau yn y testun, mae angen i ni ymdrin â dau fater:
 * Ar ôl rhannu'r geiriau, gallwn ddefnyddio `strip` i dynnu atalnodi.
 
 I ymdrin â'r mater cyntaf, gallwn ddefnyddio'r swyddogaeth ganlynol, sy'n
-cymryd llinyn, yn disodli tasennau â bylchau, yn rhannu'r llinyn, ac yn
-dychwelyd y rhestr sy'n deillio o hynny.
+cymryd {term}`llinyn`, yn disodli tasennau â bylchau, yn rhannu'r llinyn, ac yn
+{term}`dychwelyd` y rhestr sy'n deillio o hynny.
 
 ```python
 def split_line(line):
@@ -134,11 +134,11 @@ split_line('coolness—frightened')
 ```
 
 Nawr, i dynnu atalnodi o ddechrau a diwedd pob gair, gallwn ddefnyddio
-`strip`, ond mae angen rhestr o nodau a ystyrir yn atalnodi.
+`strip`, ond mae angen rhestr o {term}`nodau <nod>` a ystyrir yn atalnodi.
 
 Mae nodau mewn llinynnau Python yn Unicode, sef safon ryngwladol a
 ddefnyddir i gynrychioli llythrennau mewn bron pob gwyddor, rhifau,
-symbolau, arwyddion atalnodi, a mwy. Mae'r modiwl `unicodedata` yn darparu
+symbolau, arwyddion atalnodi, a mwy. Mae'r {term}`modiwl` `unicodedata` yn darparu
 swyddogaeth `category` y gallwn ei defnyddio i ddweud pa nodau sy'n
 atalnodi. O gael llythyren, mae'n dychwelyd llinyn gyda gwybodaeth am ba
 gategori y mae'r llythyren ynddo.
@@ -239,8 +239,8 @@ for line in open(filename, encoding='utf-8'):
             word_counter[word] += 1
 ```
 
-Y tro cyntaf i ni weld gair, rydym yn cychwyn ei amlder i `1`. Os gwelwn yr
-un gair eto'n ddiweddarach, rydym yn cynyddu ei amlder.
+Y tro cyntaf i ni weld gair, rydym yn {term}`cychwyn` ei amlder i `1`. Os gwelwn yr
+un gair eto'n ddiweddarach, rydym yn {term}`cynyddu` ei amlder.
 
 I weld pa eiriau sy'n ymddangos amlaf, gallwn ddefnyddio `items` i gael y
 parau allwedd-gwerth o `word_counter`, a'u trefnu yn ôl ail elfen y pâr,
@@ -254,7 +254,7 @@ def second_element(t):
 
 Nawr gallwn ddefnyddio `sorted` gyda dwy ddadl allweddair:
 
-* Mae `key=second_element` yn golygu y trefnir yr eitemau yn ôl amlder y
+* Mae `key=second_element` yn golygu y trefnir yr {term}`eitemau <eitem>` yn ôl amlder y
   geiriau.
 
 * Mae `reverse=True` yn golygu y trefnir yr eitemau mewn trefn wrthdro,
@@ -271,12 +271,12 @@ for word, freq in items[:5]:
     print(freq, word, sep='\t')
 ```
 
-Yn yr adran nesaf, byddwn yn amgáu'r ddolen hon mewn swyddogaeth. A byddwn
-yn ei defnyddio i ddangos nodwedd newydd — paramedrau dewisol.
+Yn yr adran nesaf, byddwn yn {term}`amgáu`'r ddolen hon mewn swyddogaeth. A byddwn
+yn ei defnyddio i ddangos nodwedd newydd — {term}`paramedrau <paramedr>` dewisol.
 
 ## Paramedrau Dewisol
 
-Rydym wedi defnyddio swyddogaethau cynhenid sy'n cymryd paramedrau
+Rydym wedi defnyddio swyddogaethau {term}`cynhenid` sy'n cymryd paramedrau
 dewisol. Er enghraifft, mae `round` yn cymryd paramedr dewisol o'r enw
 `ndigits` sy'n nodi faint o leoedd degol i'w cadw.
 
@@ -296,10 +296,10 @@ def print_most_common(word_counter, num=5):
         print(freq, word, sep='\t')
 ```
 
-Mae'r ail baramedr yn edrych fel gosodiad neilltuad, ond nid yw — paramedr
+Mae'r ail baramedr yn edrych fel {term}`gosodiad neilltuad`, ond nid yw — paramedr
 dewisol ydyw.
 
-Os galwch y swyddogaeth hon gydag un ddadl, mae `num` yn cael y
+Os galwch y swyddogaeth hon gydag un {term}`ddadl <dadl>`, mae `num` yn cael y
 **{term}`gwerth rhagosodedig`**, sef `5`.
 
 ```python
@@ -353,7 +353,7 @@ word_list = open('words.txt').read().split()
 ```
 
 Yna byddwn yn storio'r geiriau fel allweddi mewn geiriadur fel y gallwn
-ddefnyddio'r gweithredydd `in` i wirio'n gyflym a yw gair yn ddilys.
+ddefnyddio'r {term}`gweithredydd` `in` i wirio'n gyflym a yw gair yn ddilys.
 
 ```python
 valid_words = {}
@@ -393,7 +393,7 @@ rhai geiriau un-llythyren (mae Mr. Utterson yn gyfaill a chyfreithiwr Dr.
 Jekyll).
 
 Os dewiswn eiriau sy'n ymddangos unwaith yn unig, maent yn fwy tebygol o
-fod yn gamgymeriadau sillafu gwirioneddol. Gallwn wneud hynny drwy ddolennu
+fod yn gamgymeriadau sillafu gwirioneddol. Gallwn wneud hynny drwy {term}`ddolennu <dolennu>`
 drwy'r eitemau a gwneud rhestr o eiriau ag amlder `1`.
 
 ```python
@@ -415,12 +415,12 @@ leiaf fe wnaethom ddarganfod un gwall go iawn.
 
 ## Rhifau Ar Hap
 
-Fel cam tuag at gynhyrchu testun Markov, nesaf byddwn yn dewis dilyniant ar
+Fel cam tuag at gynhyrchu testun Markov, nesaf byddwn yn dewis {term}`dilyniant` ar
 hap o eiriau o `word_counter`. Ond yn gyntaf gadewch i ni siarad am
 hapgrwydd.
 
-O gael yr un mewnbynnau, mae'r rhan fwyaf o raglenni cyfrifiadurol yn
-**{term}`penderfyniadol`**, sy'n golygu eu bod yn cynhyrchu'r un allbynnau
+O gael yr un {term}`mewnbynnau <mewnbwn>`, mae'r rhan fwyaf o {term}`raglenni <rhaglen>` cyfrifiadurol yn
+**{term}`penderfyniadol`**, sy'n golygu eu bod yn cynhyrchu'r un {term}`allbynnau <allbwn>`
 bob tro. Mae penderfynoliaeth fel arfer yn beth da, gan ein bod yn disgwyl
 i'r un cyfrifiad roi'r un canlyniad. Ar gyfer rhai cymwysiadau, serch
 hynny, rydym am i'r cyfrifiadur fod yn anrhagweladwy. Mae gemau'n un
@@ -429,13 +429,13 @@ enghraifft, ond mae mwy.
 Mae gwneud rhaglen yn wirioneddol an-benderfyniadol yn anodd, ond mae
 ffyrdd o'i ffugio. Un ohonynt yw defnyddio algorithmau sy'n cynhyrchu
 rhifau **{term}`ffug-hap`**. Nid yw rhifau ffug-hap yn wirioneddol ar hap am
-eu bod yn cael eu cynhyrchu gan gyfrifiant penderfyniadol, ond wrth edrych
+eu bod yn cael eu cynhyrchu gan {term}`gyfrifiant <cyfrifiant>` penderfyniadol, ond wrth edrych
 ar y rhifau'n unig mae bron yn amhosibl gwahaniaethu rhyngddynt a rhifau ar
 hap.
 
 Mae'r modiwl `random` yn darparu swyddogaethau sy'n cynhyrchu rhifau
 ffug-hap — y byddaf yn eu galw'n syml "ar hap" o hyn ymlaen. Gallwn ei
-fewnforio fel hyn.
+{term}`fewnforio <mewnforio>` fel hyn.
 
 ```python
 import random
@@ -493,7 +493,7 @@ Rhan o'r broblem yw nad ydym yn ystyried bod rhai geiriau'n fwy cyffredin
 nag eraill. Bydd y canlyniadau'n well os dewiswn eiriau â gwahanol
 "bwysau", fel bod rhai'n cael eu dewis yn amlach nag eraill.
 
-Os defnyddiwn y gwerthoedd o `word_counter` fel pwysau, dewisir pob gair â
+Os defnyddiwn y {term}`gwerthoedd <gwerth>` o `word_counter` fel pwysau, dewisir pob gair â
 thebygolrwydd sy'n dibynnu ar ei amlder.
 
 ```python
@@ -542,7 +542,7 @@ yn defnyddio geiriadur lle
 
 * Tŵpls o linynnau sy'n cynrychioli deuair yw'r allweddi, a
 
-* Cyfanrifau sy'n cynrychioli amlderau yw'r gwerthoedd.
+* {term}`Cyfanrifau <cyfanrif>` sy'n cynrychioli amlderau yw'r gwerthoedd.
 
 Gadewch i ni ei alw'n `bigram_counter`.
 
@@ -607,7 +607,7 @@ for line in open(filename, encoding='utf-8'):
         process_word(word)
 ```
 
-Geiriadur sy'n mapio o bob deuair i nifer y troeon y mae'n ymddangos yw'r
+Geiriadur sy'n {term}`mapio` o bob deuair i nifer y troeon y mae'n ymddangos yw'r
 canlyniad. Gallwn ddefnyddio `print_most_common` i weld y deuair mwyaf
 cyffredin.
 
@@ -837,7 +837,7 @@ gyfle i weithredu'r dadansoddiad hwn a gweld sut mae'r canlyniadau'n edrych.
 ## Dadnamu
 
 Erbyn hyn rydym yn ysgrifennu rhaglenni mwy sylweddol, ac efallai y gwelwch
-eich hun yn treulio mwy o amser yn dadnamu. Os ydych yn sownd ar nam anodd,
+eich hun yn treulio mwy o amser yn {term}`dadnamu`. Os ydych yn sownd ar {term}`nam` anodd,
 dyma ychydig o bethau i roi cynnig arnynt:
 
 * Darllen: Archwiliwch eich cod, ei ddarllen yn ôl i chi'ch hun, a gwiriwch
@@ -845,11 +845,10 @@ dyma ychydig o bethau i roi cynnig arnynt:
 
 * Rhedeg: Arbrofwch drwy wneud newidiadau a rhedeg gwahanol fersiynau. Yn
   aml, os dangoswch y peth iawn yn y lle iawn yn y rhaglen, mae'r broblem
-  yn dod yn amlwg, ond weithiau mae'n rhaid i chi adeiladu sgaffaldiau.
+  yn dod yn amlwg, ond weithiau mae'n rhaid i chi adeiladu {term}`sgaffaldiau`.
 
 * Myfyrio: Cymerwch amser i feddwl! Pa fath o wall ydyw: cystrawen,
-  rhedeg, neu semantig? Pa wybodaeth y gallwch ei chael o'r negeseuon
-  gwall, neu o allbwn y rhaglen? Pa fath o wall a allai achosi'r broblem
+  rhedeg, neu semantig? Pa wybodaeth y gallwch ei chael o'r {term}`negeseuon gwall <neges wall>`, neu o allbwn y rhaglen? Pa fath o wall a allai achosi'r broblem
   rydych yn ei gweld? Beth wnaethoch chi newid ddiwethaf, cyn i'r broblem
   ymddangos?
 
@@ -867,7 +866,7 @@ dyma ychydig o bethau i roi cynnig arnynt:
 * Gorffwys: Os rhowch seibiant i'ch ymennydd, weithiau bydd yn darganfod y
   broblem i chi.
 
-Mae rhaglenwyr newydd weithiau'n mynd yn sownd ar un o'r gweithgareddau
+Mae {term}`rhaglenwyr <rhaglennydd>` newydd weithiau'n mynd yn sownd ar un o'r gweithgareddau
 hyn ac yn anghofio'r lleill. Mae gan bob gweithgaredd ei fodd methu ei hun.
 
 Er enghraifft, mae darllen eich cod yn gweithio os mai gwall teipograffyddol
@@ -900,37 +899,37 @@ gynnig ar y lleill.
 
 ## Rhestr Termau'r Bennod
 
-**gwerth rhagosodedig:**
+**{term}`gwerth rhagosodedig`:**
 Y gwerth a neilltuir i baramedr os na ddarperir dadl.
 
-**disodli:**
+**{term}`disodli`:**
 Disodli gwerth rhagosodedig â dadl.
 
-**penderfyniadol:**
+**{term}`penderfyniadol`:**
 Mae rhaglen benderfyniadol yn gwneud yr un peth bob tro y mae'n rhedeg, o
 gael yr un mewnbynnau.
 
-**ffug-hap:**
+**{term}`ffug-hap`:**
 Mae dilyniant ffug-hap o rifau'n ymddangos yn ar hap, ond fe'i cynhyrchir
 gan raglen benderfyniadol.
 
-**deuair:**
+**{term}`deuair`:**
 Dilyniant o ddwy elfen, geiriau yn aml.
 
-**triair:**
+**{term}`triair`:**
 Dilyniant o dair elfen.
 
-**n-air:**
+**{term}`n-air`:**
 Dilyniant o nifer amhenodol o elfennau.
 
-**dadnamu hwyaden rwber:**
+**{term}`dadnamu hwyaden rwber`:**
 Ffordd o ddadnamu drwy esbonio problem yn uchel i wrthrych difywyd.
 
 ## Ymarferion
 
 ### Gofyn i gynorthwyydd rhithwir
 
-Yn `add_bigram`, mae'r gosodiad `if` yn creu rhestr newydd neu'n ychwanegu
+Yn `add_bigram`, mae'r {term}`gosodiad` `if` yn creu rhestr newydd neu'n ychwanegu
 elfen at restr bresennol, yn dibynnu a yw'r allwedd eisoes yn y geiriadur.
 
 ```python
@@ -943,8 +942,8 @@ def add_bigram(bigram):
         successor_map[first].append(second)
 ```
 
-Mae geiriaduron yn darparu dull o'r enw `setdefault` y gallwn ei ddefnyddio
-i wneud yr un peth yn fwy cryno. Gofynnwch i gynorthwyydd rhithwir sut mae'n
+Mae geiriaduron yn darparu {term}`dull` o'r enw `setdefault` y gallwn ei ddefnyddio
+i wneud yr un peth yn fwy cryno. Gofynnwch i {term}`gynorthwyydd rhithwir <cynorthwyydd rhithwir>` sut mae'n
 gweithio, neu gopïwch `add_bigram` i gynorthwyydd rhithwir a gofyn "Allwch
 chi ailysgrifennu hyn gan ddefnyddio `setdefault`?"
 
@@ -1088,7 +1087,7 @@ hyn:
 
 2. Dewiswch un ohonynt ar hap a'i argraffu.
 
-3. Ar gyfer yr iteriad nesaf, gwnewch ddeuair newydd sy'n cynnwys ail air
+3. Ar gyfer yr {term}`iteriad` nesaf, gwnewch ddeuair newydd sy'n cynnwys ail air
    `bigram` a'r olynydd a ddewiswyd.
 
 Er enghraifft, os dechreuwn gyda'r deuair `('doubted', 'if')` a dewis

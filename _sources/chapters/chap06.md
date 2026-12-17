@@ -1,9 +1,9 @@
 # Gwerthoedd Dychwelyd
 
-Mewn penodau blaenorol, rydym wedi defnyddio swyddogaethau cynhenid — fel `abs`
-a `round` — a swyddogaethau yn y modiwl math — fel `sqrt` a `pow`. Pan alwch un
-o'r swyddogaethau hyn, mae'n dychwelyd gwerth y gallwch ei neilltuo i newidyn
-neu ei ddefnyddio fel rhan o fynegiad.
+Mewn penodau blaenorol, rydym wedi defnyddio {term}`swyddogaethau <swyddogaeth>` {term}`cynhenid` — fel `abs`
+a `round` — a swyddogaethau yn y {term}`modiwl` math — fel `sqrt` a `pow`. Pan alwch un
+o'r swyddogaethau hyn, mae'n {term}`dychwelyd` {term}`gwerth` y gallwch ei {term}`neilltuo` i {term}`newidyn`
+neu ei ddefnyddio fel rhan o {term}`fynegiad <mynegiad>`.
 
 Mae'r swyddogaethau rydym wedi'u hysgrifennu hyd yn hyn yn wahanol. Mae rhai'n
 defnyddio'r swyddogaeth `print` i ddangos gwerthoedd, ac mae rhai'n defnyddio
@@ -16,7 +16,7 @@ gwerthoedd.
 ## Mae Gan Rai Swyddogaethau Werthoedd Dychwelyd
 
 Pan alwch swyddogaeth fel `math.sqrt`, gelwir y canlyniad yn **{term}`gwerth dychwelyd`**.
-Os yw'r alwad swyddogaeth yn ymddangos ar ddiwedd cell, mae Jupyter yn dangos y
+Os yw'r {term}`alwad swyddogaeth <galwad swyddogaeth>` yn ymddangos ar ddiwedd cell, mae Jupyter yn dangos y
 gwerth dychwelyd ar unwaith.
 
 ```python
@@ -51,10 +51,10 @@ def circle_area(radius):
     return area
 ```
 
-Mae `circle_area` yn cymryd `radius` fel paramedr ac yn cyfrifo arwynebedd
+Mae `circle_area` yn cymryd `radius` fel {term}`paramedr` ac yn cyfrifo arwynebedd
 cylch gyda'r radiws hwnnw.
 
-Mae'r llinell olaf yn osodiad `return` sy'n dychwelyd gwerth `area`.
+Mae'r llinell olaf yn {term}`osodiad <gosodiad>` `return` sy'n dychwelyd gwerth `area`.
 
 Os galwn y swyddogaeth fel hyn, mae Jupyter yn dangos y gwerth dychwelyd.
 
@@ -88,7 +88,7 @@ Ond ni allwn gyrchu `area`.
 area
 ```
 
-Mae `area` yn newidyn lleol mewn swyddogaeth, felly ni allwn ei gyrchu o'r tu
+Mae `area` yn {term}`newidyn lleol` mewn swyddogaeth, felly ni allwn ei gyrchu o'r tu
 allan i'r swyddogaeth.
 
 ## A Mae Gan Rai None
@@ -108,7 +108,7 @@ Os galwn hi fel hyn, mae'n dangos llinell gyntaf cân Monty Python "Finland".
 repeat('Finland, ', 3)
 ```
 
-Mae'r swyddogaeth hon yn defnyddio'r swyddogaeth `print` i ddangos llinyn, ond
+Mae'r swyddogaeth hon yn defnyddio'r swyddogaeth `print` i ddangos {term}`llinyn`, ond
 nid yw'n defnyddio gosodiad `return` i ddychwelyd gwerth. Os neilltuwn y
 canlyniad i newidyn, mae'n dangos y llinyn beth bynnag.
 
@@ -175,7 +175,7 @@ dychwelyd `x` ac mae'r swyddogaeth yn dod i ben. Felly mae'r swyddogaeth hon yn
 gywir.
 
 Fodd bynnag, os rhowch osodiadau `return` mewn amodol, mae'n rhaid i chi wneud
-yn siŵr bod pob llwybr posibl drwy'r rhaglen yn taro gosodiad `return`. Er
+yn siŵr bod pob {term}`llwybr` posibl drwy'r {term}`rhaglen` yn taro gosodiad `return`. Er
 enghraifft, dyma fersiwn anghywir o `absolute_value`.
 
 ```python
@@ -186,13 +186,13 @@ def absolute_value_wrong(x):
         return x
 ```
 
-Dyma beth sy'n digwydd os galwn y swyddogaeth hon gyda `0` fel dadl.
+Dyma beth sy'n digwydd os galwn y swyddogaeth hon gyda `0` fel {term}`dadl`.
 
 ```python
 absolute_value_wrong(0)
 ```
 
-Cawn ddim byd! Dyma'r broblem: pan fo `x` yn `0`, nid yw'r un o'r amodau'n
+Cawn ddim byd! Dyma'r broblem: pan fo `x` yn `0`, nid yw'r un o'r {term}`amodau <amod>`'n
 wir, ac mae'r swyddogaeth yn dod i ben heb daro gosodiad `return`, sy'n golygu
 mai `None` yw'r gwerth dychwelyd, felly nid yw Jupyter yn dangos dim byd.
 
@@ -221,18 +221,18 @@ gallai fod yn ddryslyd i rywun sy'n ceisio deall y rhaglen.
 ## Datblygiad Graddol
 
 Wrth i chi ysgrifennu swyddogaethau mwy, efallai y gwelwch eich hun yn treulio
-mwy o amser yn dadnamu. I ymdopi â rhaglenni cynyddol gymhleth, efallai yr
+mwy o amser yn {term}`dadnamu`. I ymdopi â rhaglenni cynyddol gymhleth, efallai yr
 hoffech roi cynnig ar **{term}`datblygiad graddol`**, sef ffordd o ychwanegu a
 phrofi dim ond ychydig o god ar y tro.
 
 Fel enghraifft, tybiwch eich bod am ddarganfod y pellter rhwng dau bwynt a
-gynrychiolir gan y cyfesurynnau $(x_1, y_1)$ a $(x_2, y_2)$. Yn ôl theorem
+gynrychiolir gan y {term}`cyfesurynnau` $(x_1, y_1)$ a $(x_2, y_2)$. Yn ôl theorem
 Pythagoras, y pellter yw:
 
 $$\mathrm{pellter} = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$$
 
 Y cam cyntaf yw ystyried sut y dylai swyddogaeth `distance` edrych yn Python —
-hynny yw, beth yw'r mewnbynnau (paramedrau) a beth yw'r allbwn (gwerth
+hynny yw, beth yw'r {term}`mewnbynnau <mewnbwn>` (paramedrau) a beth yw'r {term}`allbwn` (gwerth
 dychwelyd)?
 
 Ar gyfer y swyddogaeth hon, y mewnbynnau yw cyfesurynnau'r pwyntiau. Y gwerth
@@ -259,7 +259,7 @@ fertigol yn `4`. Felly, `5` yw'r canlyniad, hypotenws triongl ongl sgwâr
 `3-4-5`. Wrth brofi swyddogaeth, mae'n ddefnyddiol gwybod yr ateb cywir.
 
 Ar hyn o bryd rydym wedi cadarnhau bod y swyddogaeth yn rhedeg ac yn dychwelyd
-gwerth, a gallwn ddechrau ychwanegu cod at y corff. Cam nesaf da yw darganfod y
+gwerth, a gallwn ddechrau ychwanegu cod at y {term}`corff`. Cam nesaf da yw darganfod y
 gwahaniaethau `x2 - x1` ac `y2 - y1`. Dyma fersiwn sy'n storio'r gwerthoedd
 hynny mewn newidynnau dros dro ac yn eu dangos.
 
@@ -274,7 +274,7 @@ def distance(x1, y1, x2, y2):
 
 Os yw'r swyddogaeth yn gweithio, dylai ddangos `dx is 3` a `dy is 4`. Os felly,
 rydym yn gwybod bod y swyddogaeth yn cael y dadleuon cywir ac yn perfformio'r
-cyfrifiant cyntaf yn gywir. Os nad yw, dim ond ychydig o linellau sydd angen eu
+{term}`cyfrifiant` cyntaf yn gywir. Os nad yw, dim ond ychydig o linellau sydd angen eu
 gwirio.
 
 ```python
@@ -364,9 +364,9 @@ datblygiad graddol arbed llawer o amser dadnamu i chi.
 
 ## Swyddogaethau Boole
 
-Gall swyddogaethau ddychwelyd y gwerthoedd Boole `True` a `False`, sy'n aml yn
-gyfleus ar gyfer amgáu prawf cymhleth mewn swyddogaeth. Er enghraifft, mae
-`is_divisible` yn gwirio a yw `x` yn rhanadwy â `y` heb weddill.
+Gall swyddogaethau ddychwelyd y gwerthoedd {term}`Boole` `True` a `False`, sy'n aml yn
+gyfleus ar gyfer {term}`amgáu` prawf cymhleth mewn swyddogaeth. Er enghraifft, mae
+`is_divisible` yn gwirio a yw `x` yn {term}`rhanadwy` â `y` heb weddill.
 
 ```python
 def is_divisible(x, y):
@@ -386,7 +386,7 @@ is_divisible(6, 4)
 is_divisible(6, 3)
 ```
 
-Y tu mewn i'r swyddogaeth, mae canlyniad y gweithredydd `==` yn Boole, felly
+Y tu mewn i'r swyddogaeth, mae canlyniad y {term}`gweithredydd` `==` yn Boole, felly
 gallwn ysgrifennu'r swyddogaeth yn fwy cryno drwy ei ddychwelyd yn
 uniongyrchol.
 
@@ -395,7 +395,7 @@ def is_divisible(x, y):
     return x % y == 0
 ```
 
-Defnyddir swyddogaethau Boole yn aml mewn gosodiadau amodol.
+Defnyddir swyddogaethau Boole yn aml mewn {term}`gosodiadau amodol <gosodiad amodol>`.
 
 ```python
 if is_divisible(6, 2):
@@ -414,12 +414,12 @@ Ond mae'r cymhariaeth yn ddiangen.
 ## Dychweliad gyda Gwerthoedd Dychwelyd
 
 Nawr ein bod yn gallu ysgrifennu swyddogaethau â gwerthoedd dychwelyd, gallwn
-ysgrifennu swyddogaethau dychweliadol gyda gwerthoedd dychwelyd, a chyda'r
-gallu hwnnw, rydym wedi croesi trothwy pwysig — mae'r is-set o Python sydd
+ysgrifennu swyddogaethau {term}`dychweliadol` gyda gwerthoedd dychwelyd, a chyda'r
+gallu hwnnw, rydym wedi croesi trothwy pwysig — mae'r {term}`is-set` o Python sydd
 gennym bellach yn **{term}`Turing-gyflawn`**, sy'n golygu y gallwn berfformio
 unrhyw gyfrifiant y gellir ei ddisgrifio gan algorithm.
 
-I ddangos dychweliad gyda gwerthoedd dychwelyd, byddwn yn gwerthuso ychydig o
+I ddangos {term}`dychweliad` gyda gwerthoedd dychwelyd, byddwn yn {term}`gwerthuso` ychydig o
 swyddogaethau mathemategol a ddiffinnir yn ddychweliadol. Mae diffiniad
 dychweliadol yn debyg i ddiffiniad cylchol, yn yr ystyr bod y diffiniad yn
 cyfeirio at y peth sy'n cael ei ddiffinio. Nid yw diffiniad gwirioneddol
@@ -473,10 +473,10 @@ def factorial(n):
         return n * recurse
 ```
 
-Mae llif cyflawniad y rhaglen hon yn debyg i lif `countdown` ym Mhennod 5. Os
+Mae {term}`llif cyflawniad` y rhaglen hon yn debyg i lif `countdown` ym Mhennod 5. Os
 galwn `factorial` gyda'r gwerth `3`:
 
-Gan nad yw `3` yn `0`, cymerwn yr ail gangen a chyfrifo ffactorial `n-1`...
+Gan nad yw `3` yn `0`, cymerwn yr ail {term}`gangen <cangen>` a chyfrifo ffactorial `n-1`...
 
 > Gan nad yw `2` yn `0`, cymerwn yr ail gangen a chyfrifo ffactorial `n-1`...
 >
@@ -492,7 +492,7 @@ Gan nad yw `3` yn `0`, cymerwn yr ail gangen a chyfrifo ffactorial `n-1`...
 Lluosir y gwerth dychwelyd `2` â `n`, sef `3`, ac mae'r canlyniad, `6`, yn
 dod yn werth dychwelyd yr alwad swyddogaeth a ddechreuodd y broses gyfan.
 
-Mae'r ffigur canlynol yn dangos y diagram pentwr ar gyfer y dilyniant hwn o
+Mae'r ffigur canlynol yn dangos y {term}`diagram pentwr` ar gyfer y dilyniant hwn o
 alwadau swyddogaeth.
 
 ```python
@@ -531,7 +531,7 @@ bbox = stack.draw(ax, x, y)
 ```
 
 Dangosir y gwerthoedd dychwelyd yn cael eu pasio'n ôl i fyny'r pentwr. Ym mhob
-ffram, y gwerth dychwelyd yw lluoswm `n` a `recurse`.
+{term}`ffram`, y gwerth dychwelyd yw lluoswm `n` a `recurse`.
 
 Yn y ffram olaf, nid yw'r newidyn lleol `recurse` yn bodoli am nad yw'r gangen
 sy'n ei greu yn rhedeg.
@@ -604,16 +604,16 @@ Beth sy'n digwydd os galwn `factorial` a rhoi `1.5` iddi fel dadl?
 factorial(1.5)
 ```
 
-Mae'n edrych fel dychweliad anfeidrol. Sut all hynny fod? Mae gan y
+Mae'n edrych fel {term}`dychweliad anfeidrol`. Sut all hynny fod? Mae gan y
 swyddogaeth achosion sylfaenol pan fo `n == 1` neu `n == 0`. Ond os nad yw `n`
-yn gyfanrif, gallwn *fethu* â chyrraedd yr achos sylfaenol a dychwelyd am byth.
+yn {term}`gyfanrif <cyfanrif>`, gallwn *fethu* â chyrraedd yr {term}`achos sylfaenol` a dychwelyd am byth.
 
 Yn yr enghraifft hon, gwerth cychwynnol `n` yw `1.5`. Yn yr alwad ddychweliadol
 gyntaf, gwerth `n` yw `0.5`. Yn y nesaf, mae'n `-0.5`. O'r fan honno, mae'n
 mynd yn llai (yn fwy negatif), ond ni fydd byth yn `0`.
 
 I osgoi dychweliad anfeidrol gallwn ddefnyddio'r swyddogaeth gynhenid
-`isinstance` i wirio math y ddadl. Dyma sut rydym yn gwirio a yw gwerth yn
+`isinstance` i wirio {term}`math` y ddadl. Dyma sut rydym yn gwirio a yw gwerth yn
 gyfanrif.
 
 ```python
@@ -640,8 +640,7 @@ def factorial(n):
         return n * factorial(n-1)
 ```
 
-Yn gyntaf mae'n gwirio a yw `n` yn gyfanrif. Os nad yw, mae'n dangos neges
-wall ac yn dychwelyd `None`.
+Yn gyntaf mae'n gwirio a yw `n` yn gyfanrif. Os nad yw, mae'n dangos {term}`neges wall` ac yn dychwelyd `None`.
 
 ```python
 factorial('crunchy frog')
@@ -667,11 +666,11 @@ ar gyfer dadnamu. Os nad yw swyddogaeth yn gweithio, mae tri phosibilrwydd i'w
 hystyried:
 
 * Mae rhywbeth o'i le ar y dadleuon y mae'r swyddogaeth yn eu cael — hynny
-  yw, mae rhag-amod wedi'i dorri.
+  yw, mae {term}`rhag-amod` wedi'i dorri.
 
-* Mae rhywbeth o'i le ar y swyddogaeth — hynny yw, mae ôl-amod wedi'i dorri.
+* Mae rhywbeth o'i le ar y swyddogaeth — hynny yw, mae {term}`ôl-amod` wedi'i dorri.
 
-* Mae'r galwr yn gwneud rhywbeth o'i le gyda'r gwerth dychwelyd.
+* Mae'r {term}`galwr` yn gwneud rhywbeth o'i le gyda'r gwerth dychwelyd.
 
 I ddiystyru'r posibilrwydd cyntaf, gallwch ychwanegu gosodiad `print` ar
 ddechrau'r swyddogaeth sy'n dangos gwerthoedd y paramedrau (ac efallai eu
@@ -703,7 +702,7 @@ def factorial(n):
         return result
 ```
 
-Mae `space` yn llinyn o nodau bwlch sy'n rheoli mewnoliad yr allbwn. Dyma
+Mae `space` yn llinyn o {term}`nodau <nod>` bwlch sy'n rheoli {term}`mewnoliad` yr allbwn. Dyma
 ganlyniad `factorial(3)`:
 
 ```python
@@ -716,31 +715,31 @@ gall ychydig o sgaffaldiau arbed llawer o ddadnamu.
 
 ## Rhestr Termau'r Bennod
 
-**gwerth dychwelyd:**
+**{term}`gwerth dychwelyd`:**
 Canlyniad swyddogaeth. Os defnyddir galwad swyddogaeth fel mynegiad, y gwerth
 dychwelyd yw gwerth y mynegiad.
 
-**swyddogaeth bur:**
+**{term}`swyddogaeth bur`:**
 Swyddogaeth nad yw'n dangos dim byd nac yn cael unrhyw effaith arall, heblaw
 dychwelyd gwerth dychwelyd.
 
-**cod marw:**
+**{term}`cod marw`:**
 Rhan o raglen na all byth redeg, yn aml am ei bod yn ymddangos ar ôl gosodiad
 `return`.
 
-**datblygiad graddol:**
+**{term}`datblygiad graddol`:**
 Cynllun datblygu rhaglenni a fwriedir i osgoi dadnamu drwy ychwanegu a phrofi
 dim ond ychydig o god ar y tro.
 
-**sgaffaldiau:**
+**{term}`sgaffaldiau`:**
 Cod a ddefnyddir yn ystod datblygiad rhaglen ond nad yw'n rhan o'r fersiwn
 derfynol.
 
-**Turing-gyflawn:**
+**{term}`Turing-gyflawn`:**
 Mae iaith, neu is-set o iaith, yn Turing-gyflawn os gall berfformio unrhyw
 gyfrifiant y gellir ei ddisgrifio gan algorithm.
 
-**dilysu mewnbwn:**
+**{term}`dilysu mewnbwn`:**
 Gwirio paramedrau swyddogaeth i wneud yn siŵr bod ganddynt y mathau a'r
 gwerthoedd cywir.
 
@@ -781,7 +780,7 @@ def is_divisible(x, y):
         return False
 ```
 
-Gofynnwch i gynorthwyydd rhithwir beth sydd o'i le gyda phob un o'r
+Gofynnwch i {term}`gynorthwyydd rhithwir <cynorthwyydd rhithwir>` beth sydd o'i le gyda phob un o'r
 swyddogaethau hyn a gweler a all nodi'r gwallau neu wella'r arddull.
 
 Yna gofynnwch "Ysgrifennwch swyddogaeth sy'n cymryd cyfesurynnau dau bwynt ac

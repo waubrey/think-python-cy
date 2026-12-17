@@ -1,15 +1,15 @@
 # Newidynnau a Gosodiadau
 
-Yn y bennod flaenorol, defnyddiom weithredyddion i ysgrifennu mynegiadau sy'n
-perfformio cyfrifiannau rhifyddol.
+Yn y bennod flaenorol, defnyddiom {term}`weithredyddion <gweithredydd>` i ysgrifennu {term}`mynegiadau <mynegiad>` sy'n
+perfformio {term}`cyfrifiannau <cyfrifiant>` rhifyddol.
 
 Yn y bennod hon, byddwch yn dysgu am newidynnau a gosodiadau, y gosodiad `import`,
-a'r swyddogaeth `print`. A byddaf yn cyflwyno rhagor o'r eirfa a ddefnyddiwn i siarad
-am raglenni, gan gynnwys "dadl" a "modiwl".
+a'r {term}`swyddogaeth` `print`. A byddaf yn cyflwyno rhagor o'r eirfa a ddefnyddiwn i siarad
+am {term}`raglenni <rhaglen>`, gan gynnwys "dadl" a "modiwl".
 
 ## Newidynnau
 
-Mae **{term}`newidyn`** yn enw sy'n cyfeirio at werth. I greu newidyn, gallwn
+Mae **{term}`newidyn`** yn enw sy'n cyfeirio at {term}`werth <gwerth>`. I greu newidyn, gallwn
 ysgrifennu **{term}`gosodiad neilltuad`** fel hyn.
 
 ```python
@@ -17,20 +17,20 @@ n = 17
 ```
 
 Mae gan osodiad neilltuad dri rhan: enw'r newidyn ar y chwith, y gweithredydd
-hafal, `=`, a mynegiad ar y dde. Yn yr enghraifft hon, cyfanrif yw'r mynegiad. Yn
-yr enghraifft ganlynol, rhif pwynt arnawf yw'r mynegiad.
+hafal, `=`, a mynegiad ar y dde. Yn yr enghraifft hon, {term}`cyfanrif` yw'r mynegiad. Yn
+yr enghraifft ganlynol, rhif {term}`pwynt arnawf` yw'r mynegiad.
 
 ```python
 pi = 3.141592653589793
 ```
 
-Ac yn yr enghraifft ganlynol, llinyn yw'r mynegiad.
+Ac yn yr enghraifft ganlynol, {term}`llinyn` yw'r mynegiad.
 
 ```python
 message = 'And now for something completely different'
 ```
 
-Pan fyddwch yn rhedeg gosodiad neilltuad, nid oes allbwn. Mae Python yn creu'r
+Pan fyddwch yn rhedeg gosodiad neilltuad, nid oes {term}`allbwn`. Mae Python yn creu'r
 newidyn ac yn rhoi gwerth iddo, ond nid oes gan y gosodiad neilltuad unrhyw effaith
 weladwy. Fodd bynnag, ar ôl creu newidyn, gallwch ei ddefnyddio fel mynegiad. Felly
 gallwn ddangos gwerth `message` fel hyn:
@@ -39,7 +39,7 @@ gallwn ddangos gwerth `message` fel hyn:
 message
 ```
 
-Gallwch hefyd ddefnyddio newidyn fel rhan o fynegiad gyda gweithredyddion rhifyddol.
+Gallwch hefyd ddefnyddio newidyn fel rhan o fynegiad gyda {term}`gweithredyddion rhifyddol <gweithredydd rhifyddol>`.
 
 ```python
 n + 25
@@ -101,7 +101,7 @@ Yr unig atalnodi a all ymddangos mewn enw newidyn yw'r cymeriad tanlinell, `_`. 
 defnyddir yn aml mewn enwau gyda sawl gair, fel `your_name` neu
 `airspeed_of_unladen_swallow`.
 
-Os rhowch enw anghyfreithlon i newidyn, cewch wall cystrawen. Mae'r enw `million!`
+Os rhowch enw anghyfreithlon i newidyn, cewch {term}`wall cystrawen <gwall cystrawen>`. Mae'r enw `million!`
 yn anghyfreithlon am ei fod yn cynnwys atalnodi.
 
 ```python
@@ -154,7 +154,7 @@ enw newidyn, byddwch yn gwybod.
 
 ## Y Gosodiad Import
 
-Er mwyn defnyddio rhai nodweddion Python, mae'n rhaid i chi eu **mewnforio**. Er
+Er mwyn defnyddio rhai nodweddion Python, mae'n rhaid i chi eu **{term}`mewnforio`**. Er
 enghraifft, mae'r gosodiad canlynol yn mewnforio'r modiwl `math`.
 
 ```python
@@ -162,7 +162,7 @@ import math
 ```
 
 Mae **{term}`modiwl`** yn gasgliad o newidynnau a swyddogaethau. Mae'r modiwl math
-yn darparu newidyn o'r enw `pi` sy'n cynnwys gwerth y cysonyn mathemategol a
+yn darparu newidyn o'r enw `pi` sy'n cynnwys gwerth y {term}`cysonyn` mathemategol a
 ddynodir $\pi$. Gallwn ddangos ei werth fel hyn.
 
 ```python
@@ -186,15 +186,14 @@ math.pow(5, 2)
 ```
 
 Erbyn hyn rydym wedi gweld dwy ffordd o godi rhif i bŵer: gallwn ddefnyddio'r
-swyddogaeth `math.pow` neu'r gweithredydd esbonyddiad, `**`. Mae'r ddau'n iawn, ond
+swyddogaeth `math.pow` neu'r gweithredydd {term}`esbonyddiad`, `**`. Mae'r ddau'n iawn, ond
 defnyddir y gweithredydd yn amlach na'r swyddogaeth.
 
 ## Mynegiadau a Gosodiadau
 
 Hyd yn hyn, rydym wedi gweld rhai mathau o fynegiadau. Gall mynegiad fod yn werth
 sengl, fel cyfanrif, rhif pwynt arnawf, neu linyn. Gall hefyd fod yn gasgliad o
-werthoedd a gweithredyddion. A gall gynnwys enwau newidynnau a galwadau
-swyddogaeth. Dyma fynegiad sy'n cynnwys sawl un o'r elfennau hyn.
+werthoedd a gweithredyddion. A gall gynnwys enwau newidynnau a {term}`galwadau swyddogaeth <galwad swyddogaeth>`. Dyma fynegiad sy'n cynnwys sawl un o'r elfennau hyn.
 
 ```python
 19 + n + round(math.pi) * 2
@@ -208,7 +207,7 @@ newidyn ac yn rhoi gwerth iddo, ond nid oes gan y gosodiad ei hun werth.
 n = 17
 ```
 
-Yn yr un modd, mae gan osodiad mewnforio effaith — mae'n mewnforio modiwl fel y
+Yn yr un modd, mae gan {term}`osodiad mewnforio <gosodiad mewnforio>` effaith — mae'n mewnforio modiwl fel y
 gallwn ddefnyddio'r newidynnau a'r swyddogaethau y mae'n eu cynnwys — ond nid oes
 ganddo unrhyw effaith weladwy.
 
@@ -249,7 +248,7 @@ print('The value of pi is approximately')
 print(math.pi)
 ```
 
-Gallwch hefyd ddefnyddio dilyniant o fynegiadau wedi'u gwahanu gan atalnodau.
+Gallwch hefyd ddefnyddio {term}`dilyniant` o fynegiadau wedi'u gwahanu gan atalnodau.
 
 ```python
 print('The value of pi is approximately', math.pi)
@@ -259,7 +258,7 @@ Sylwch fod y swyddogaeth `print` yn rhoi bwlch rhwng y gwerthoedd.
 
 ## Dadleuon
 
-Pan fyddwch yn galw swyddogaeth, gelwir y mynegiad mewn cromfachau yn
+Pan fyddwch yn galw swyddogaeth, gelwir y mynegiad mewn {term}`cromfachau` yn
 **{term}`dadl`**. Fel arfer byddwn yn esbonio pam, ond yn yr achos hwn nid oes gan
 ystyr technegol y term bron ddim i'w wneud ag ystyr cyffredin y gair, felly ni wnaf
 hyd yn oed geisio.
@@ -287,7 +286,7 @@ int('101', 2)
 Mae'r dilyniant o ddigidau `101` yn sail 2 yn cynrychioli'r rhif 5 yn sail 10.
 
 Mae `round` hefyd yn cymryd ail ddadl ddewisol, sef nifer y lleoedd degol i
-dalgrynnu iddynt.
+{term}`dalgrynnu <talgrynnu>` iddynt.
 
 ```python
 round(math.pi, 3)
@@ -315,7 +314,7 @@ Os darparwch rhy ychydig o ddadleuon, mae hynny hefyd yn `TypeError`.
 math.pow(2)
 ```
 
-Ac os darparwch ddadl gyda math na all y swyddogaeth ei thrin, mae hynny'n
+Ac os darparwch ddadl gyda {term}`math` na all y swyddogaeth ei thrin, mae hynny'n
 `TypeError`, hefyd.
 
 ```python
@@ -330,11 +329,11 @@ helpu i ganfod a chywiro gwallau.
 ## Sylwadau
 
 Wrth i raglenni fynd yn fwy ac yn fwy cymhleth, maent yn mynd yn anoddach eu
-darllen. Mae ieithoedd ffurfiol yn ddwys, ac mae'n aml yn anodd edrych ar ddarn o
+darllen. Mae {term}`ieithoedd ffurfiol <iaith ffurfiol>` yn ddwys, ac mae'n aml yn anodd edrych ar ddarn o
 god a chanfod beth mae'n ei wneud a pham.
 
 Am y rheswm hwn, mae'n syniad da ychwanegu nodiadau at eich rhaglenni i esbonio mewn
-iaith naturiol beth mae'r rhaglen yn ei wneud. Gelwir y nodiadau hyn yn
+{term}`iaith naturiol` beth mae'r rhaglen yn ei wneud. Gelwir y nodiadau hyn yn
 **{term}`sylwad`**au, ac maent yn dechrau gyda'r symbol `#`.
 
 ```python
@@ -379,7 +378,7 @@ gyflymach.
 
 * **Gwall cystrawen**: Mae "cystrawen" yn cyfeirio at strwythur rhaglen a'r
   rheolau ynghylch y strwythur hwnnw. Os oes gwall cystrawen yn unrhyw le yn eich
-  rhaglen, nid yw Python yn rhedeg y rhaglen. Mae'n dangos neges wall ar unwaith.
+  rhaglen, nid yw Python yn rhedeg y rhaglen. Mae'n dangos {term}`neges wall` ar unwaith.
 
 * **Gwall rhedeg**: Os nad oes gwallau cystrawen yn eich rhaglen, gall ddechrau
   rhedeg. Ond os aiff rhywbeth o'i le, mae Python yn dangos neges wall ac yn
@@ -410,7 +409,7 @@ Os defnyddiwch weithredydd gyda math nad yw'n ei gefnogi, mae hynny'n wall rhede
 ```
 
 Yn olaf, dyma enghraifft o wall semantig. Tybiwch ein bod am gyfrifo cyfartaledd `1`
-a `3`, ond ein bod yn anghofio am drefn y gweithrediadau ac yn ysgrifennu hyn:
+a `3`, ond ein bod yn anghofio am {term}`drefn y gweithrediadau <trefn y gweithrediadau>` ac yn ysgrifennu hyn:
 
 ```python
 1 + 3 / 2
@@ -423,61 +422,61 @@ rhedeg ond nid yw'n gwneud yr hyn a fwriadwyd.
 
 ## Rhestr Termau'r Bennod
 
-**newidyn:**
+**{term}`newidyn`:**
 Enw sy'n cyfeirio at werth.
 
-**gosodiad neilltuad:**
+**{term}`gosodiad neilltuad`:**
 Gosodiad sy'n neilltuo gwerth i newidyn.
 
-**diagram cyflwr:**
+**{term}`diagram cyflwr`:**
 Cynrychiolaeth graffigol o set o newidynnau a'r gwerthoedd y maent yn cyfeirio
 atynt.
 
-**allweddair:**
+**{term}`allweddair`:**
 Gair arbennig a ddefnyddir i nodi strwythur rhaglen.
 
-**gosodiad mewnforio:**
+**{term}`gosodiad mewnforio`:**
 Gosodiad sy'n darllen ffeil modiwl fel y gallwn ddefnyddio'r newidynnau a'r
 swyddogaethau y mae'n eu cynnwys.
 
-**modiwl:**
+**{term}`modiwl`:**
 Ffeil sy'n cynnwys cod Python, gan gynnwys diffiniadau swyddogaeth ac weithiau
 osodiadau eraill.
 
-**gweithredydd dot:**
+**{term}`gweithredydd dot`:**
 Y gweithredydd, `.`, a ddefnyddir i gyrchu swyddogaeth mewn modiwl arall drwy nodi
 enw'r modiwl wedi'i ddilyn gan ddot ac enw'r swyddogaeth.
 
-**gwerthuso:**
+**{term}`gwerthuso`:**
 Perfformio'r gweithrediadau mewn mynegiad er mwyn cyfrifo gwerth.
 
-**gosodiad:**
+**{term}`gosodiad`:**
 Un neu fwy o linellau cod sy'n cynrychioli gorchymyn neu weithred.
 
-**cyflawniad:**
+**{term}`cyflawniad`:**
 Rhedeg gosodiad a gwneud yr hyn y mae'n ei ddweud.
 
-**dadl:**
+**{term}`dadl`:**
 Gwerth a ddarperir i swyddogaeth pan gaiff ei galw.
 
-**sylwad:**
+**{term}`sylwad`:**
 Testun wedi'i gynnwys mewn rhaglen sy'n rhoi gwybodaeth am y rhaglen ond nad oes
 ganddo effaith ar ei chyflawniad.
 
-**gwall rhedeg:**
+**{term}`gwall rhedeg`:**
 Gwall sy'n achosi i raglen ddangos neges wall a therfynu.
 
-**eithriad:**
+**{term}`eithriad`:**
 Gwall a ganfyddir tra bo'r rhaglen yn rhedeg.
 
-**gwall semantig:**
+**{term}`gwall semantig`:**
 Gwall sy'n achosi i raglen wneud y peth anghywir, ond heb ddangos neges wall.
 
 ## Ymarferion
 
 ### Gofyn i gynorthwyydd rhithwir
 
-Unwaith eto, rwy'n eich annog i ddefnyddio cynorthwyydd rhithwir i ddysgu mwy am
+Unwaith eto, rwy'n eich annog i ddefnyddio {term}`cynorthwyydd rhithwir` i ddysgu mwy am
 unrhyw un o bynciau'r bennod hon.
 
 Os ydych yn chwilfrydig am unrhyw un o'r allweddeiriau a restrais, gallech ofyn
@@ -490,7 +489,7 @@ swyddogaethau. Felly mae'n *gyfreithlon* cael newidyn neu swyddogaeth gydag un o
 enwau hynny, ond fe'i hanghymeradwyir yn gryf. Gofynnwch i gynorthwyydd "Pam mae'n
 ddrwg defnyddio int, float, a str fel enwau newidynnau?"
 
-Gofynnwch hefyd, "Beth yw'r swyddogaethau cynhenid yn Python?" Os ydych yn
+Gofynnwch hefyd, "Beth yw'r swyddogaethau {term}`cynhenid` yn Python?" Os ydych yn
 chwilfrydig am unrhyw un ohonynt, gofynnwch am ragor o wybodaeth.
 
 Yn y bennod hon fe wnaethom fewnforio'r modiwl `math` a defnyddio rhai o'r

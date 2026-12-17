@@ -1,23 +1,23 @@
 # Dosbarthiadau a Dulliau
 
 Mae Python yn **{term}`iaith wrthrych-gyfeiriadol`** — hynny yw, mae'n
-darparu nodweddion sy'n cefnogi rhaglennu gwrthrych-gyfeiriadol, sydd â'r
+darparu nodweddion sy'n cefnogi {term}`rhaglennu gwrthrych-gyfeiriadol <Rhaglennu Gwrthrych-gyfeiriadol>`, sydd â'r
 nodweddion diffiniol hyn:
 
-* Mynegir y rhan fwyaf o'r cyfrifiant mewn termau gweithrediadau ar
-  wrthrychau.
+* Mynegir y rhan fwyaf o'r {term}`cyfrifiant` mewn termau gweithrediadau ar
+  {term}`wrthrychau <gwrthrych>`.
 
 * Mae gwrthrychau'n aml yn cynrychioli pethau yn y byd go iawn, ac mae
   dulliau'n aml yn cyfateb i'r ffyrdd y mae pethau yn y byd go iawn yn
   rhyngweithio.
 
-* Mae rhaglenni'n cynnwys diffiniadau dosbarth a dull.
+* Mae {term}`rhaglenni <rhaglen>`'n cynnwys diffiniadau {term}`dosbarth` a dull.
 
 Er enghraifft, yn y bennod flaenorol diffiniom ddosbarth `Time` sy'n
 cyfateb i'r ffordd y mae pobl yn cofnodi amser y dydd, a diffiniom
-swyddogaethau sy'n cyfateb i'r mathau o bethau y mae pobl yn eu gwneud
+{term}`swyddogaethau <swyddogaeth>` sy'n cyfateb i'r mathau o bethau y mae pobl yn eu gwneud
 gydag amseroedd. Ond nid oedd cysylltiad eglur rhwng diffiniad y dosbarth
-`Time` a'r diffiniadau swyddogaeth a ddilynodd. Gallwn wneud y cysylltiad
+`Time` a'r {term}`diffiniadau swyddogaeth <diffiniad swyddogaeth>` a ddilynodd. Gallwn wneud y cysylltiad
 yn eglur drwy ailysgrifennu swyddogaeth fel **{term}`dull`**, a ddiffinnir
 y tu mewn i ddiffiniad dosbarth.
 
@@ -37,9 +37,9 @@ def print_time(time):
 
 I wneud `print_time` yn ddull, y cyfan sydd angen i ni ei wneud yw symud y
 diffiniad swyddogaeth y tu mewn i'r diffiniad dosbarth. Sylwch ar y newid
-mewn mewnoliad.
+mewn {term}`mewnoliad`.
 
-Ar yr un pryd, byddwn yn newid enw'r paramedr o `time` i `self`. Nid yw'r
+Ar yr un pryd, byddwn yn newid enw'r {term}`paramedr` o `time` i `self`. Nid yw'r
 newid hwn yn angenrheidiol, ond mae'n gonfensiynol i baramedr cyntaf dull
 gael ei enwi'n `self`.
 
@@ -52,7 +52,7 @@ class Time:
         print(s)
 ```
 
-I alw'r dull hwn, mae'n rhaid i chi basio gwrthrych `Time` fel dadl. Dyma'r
+I alw'r dull hwn, mae'n rhaid i chi basio gwrthrych `Time` fel {term}`dadl`. Dyma'r
 swyddogaeth y byddwn yn ei defnyddio i wneud gwrthrych `Time`.
 
 ```python
@@ -123,7 +123,7 @@ ddulliau dosbarth y tu mewn i'r diffiniad dosbarth, felly fe'u diffinnir
 ar yr un pryd â'r dosbarth. Ond ar gyfer y llyfr hwn, mae'n ddefnyddiol
 diffinio un dull ar y tro.
 
-Fel yn yr enghraifft flaenorol, mae'r diffiniad dull wedi'i fewnoli ac
+Fel yn yr enghraifft flaenorol, mae'r diffiniad dull wedi'i {term}`fewnoli <mewnoli>` ac
 mae enw'r paramedr yn `self`. Ar wahân i hynny, mae'r dull yr un fath â'r
 swyddogaeth. Dyma sut rydym yn ei alw.
 
@@ -146,7 +146,7 @@ def int_to_time(seconds):
     return make_time(hour, minute, second)
 ```
 
-Mae'r swyddogaeth hon yn cymryd `seconds` fel paramedr ac yn dychwelyd
+Mae'r swyddogaeth hon yn cymryd `seconds` fel paramedr ac yn {term}`dychwelyd`
 gwrthrych `Time` newydd. Os trosom ef yn ddull o'r dosbarth `Time`, mae'n
 rhaid i ni ei alw ar wrthrych `Time`. Ond os ydym yn ceisio creu gwrthrych
 `Time` newydd, ar beth rydym i fod i'w alw?
@@ -165,7 +165,7 @@ rydym yn ailysgrifennu'r swyddogaeth hon fel dull statig.
 ```
 
 Am ei fod yn ddull statig, nid oes ganddo `self` fel paramedr. I'w alw,
-rydym yn defnyddio `Time`, sef y gwrthrych dosbarth.
+rydym yn defnyddio `Time`, sef y {term}`gwrthrych dosbarth`.
 
 ```python
 start = Time.int_to_time(34800)
@@ -237,12 +237,12 @@ end.is_after(start)
 Un peth braf am y gystrawen hon yw ei bod bron yn darllen fel cwestiwn,
 "ydy `end` ar ôl `start`?"
 
-## Y Dull __str__
+## Y Dull `__str__`
 
 Pan ysgrifennwch ddull, gallwch ddewis bron unrhyw enw a hoffech. Fodd
 bynnag, mae gan rai enwau ystyron arbennig. Er enghraifft, os oes gan
 wrthrych ddull o'r enw `__str__`, mae Python yn defnyddio'r dull hwnnw i
-drosi'r gwrthrych yn llinyn. Er enghraifft, dyma ddull `__str__` ar gyfer
+drosi'r gwrthrych yn {term}`llinyn`. Er enghraifft, dyma ddull `__str__` ar gyfer
 gwrthrych amser.
 
 ```python
@@ -263,7 +263,7 @@ end.__str__()
 ```
 
 Ond gall Python hefyd ei alw ar eich rhan. Os defnyddiwch y swyddogaeth
-gynhenid `str` i drosi gwrthrych `Time` yn llinyn, mae Python yn defnyddio'r
+{term}`gynhenid <cynhenid>` `str` i drosi gwrthrych `Time` yn llinyn, mae Python yn defnyddio'r
 dull `__str__` yn nosbarth `Time`.
 
 ```python
@@ -282,7 +282,7 @@ hadnabod am fod eu henwau'n dechrau ac yn gorffen gyda dau danlinell.
 ## Y Dull init
 
 Y mwyaf arbennig o'r dulliau arbennig yw `__init__`, a elwir felly am ei
-fod yn cychwyn priodoleddau gwrthrych newydd. Gallai dull `__init__` ar
+fod yn {term}`cychwyn` {term}`priodoleddau <priodoledd>` gwrthrych newydd. Gallai dull `__init__` ar
 gyfer y dosbarth `Time` edrych fel hyn:
 
 ```python
@@ -304,14 +304,14 @@ print(time)
 ```
 
 Yn yr enghraifft hon, mae'r paramedrau'n ddewisol, felly os galwch `Time`
-heb ddadleuon, cewch y gwerthoedd rhagosodedig.
+heb ddadleuon, cewch y {term}`gwerthoedd rhagosodedig <gwerth rhagosodedig>`.
 
 ```python
 time = Time()
 print(time)
 ```
 
-Os darparwch un ddadl, mae'n disodli `hour`:
+Os darparwch un ddadl, mae'n {term}`disodli` `hour`:
 
 ```python
 time = Time(9)
@@ -329,12 +329,12 @@ Ac os darparwch dair dadl, maent yn disodli'r tri gwerth rhagosodedig.
 
 Pan ysgrifennaf ddosbarth newydd, bron bob amser byddaf yn dechrau drwy
 ysgrifennu `__init__`, sy'n ei gwneud hi'n haws creu gwrthrychau, ac
-`__str__`, sy'n ddefnyddiol ar gyfer dadnamu.
+`__str__`, sy'n ddefnyddiol ar gyfer {term}`dadnamu`.
 
 ## Gorlwytho Gweithredydd
 
 Drwy ddiffinio dulliau arbennig eraill, gallwch nodi ymddygiad
-gweithredyddion ar fathau a ddiffinnir gan raglenwyr. Er enghraifft, os
+{term}`gweithredyddion <gweithredydd>` ar fathau a ddiffinnir gan {term}`raglenwyr <rhaglennydd>`. Er enghraifft, os
 diffiniwch ddull o'r enw `__add__` ar gyfer y dosbarth `Time`, gallwch
 ddefnyddio'r gweithredydd `+` ar wrthrychau Time.
 
@@ -365,15 +365,15 @@ Mae llawer yn digwydd wrth i ni redeg y tair llinell hyn o god:
 
 * A phan argraffwn wrthrych `Time`, gelwir ei ddull `__str__`.
 
-Gelwir newid ymddygiad gweithredydd fel ei fod yn gweithio â mathau a
+Gelwir newid ymddygiad gweithredydd fel ei fod yn gweithio â {term}`mathau <math>` a
 ddiffinnir gan raglenwyr yn **{term}`gorlwytho gweithredydd`**. Ar gyfer
 pob gweithredydd, fel `+`, mae dull arbennig cyfatebol, fel `__add__`.
 
 ## Dadnamu
 
-Mae gwrthrych `Time` yn ddilys os yw gwerthoedd `minute` a `second` rhwng
+Mae gwrthrych `Time` yn ddilys os yw {term}`gwerthoedd <gwerth>` `minute` a `second` rhwng
 `0` a `60` — gan gynnwys `0` ond nid `60` — ac os yw `hour` yn bositif.
-Hefyd, dylai `hour` a `minute` fod yn werthoedd cyfanrif, ond efallai y
+Hefyd, dylai `hour` a `minute` fod yn werthoedd {term}`cyfanrif`, ond efallai y
 caniatawn i `second` gael rhan ffracsiynol.
 
 Gelwir gofynion fel y rhain yn **{term}`amod cyson`**ion am y dylent fod
@@ -412,7 +412,7 @@ yn ddilys.
         return self.time_to_int() > other.time_to_int()
 ```
 
-Mae'r gosodiad `assert` yn gwerthuso'r mynegiad sy'n ei ddilyn. Os yw'r
+Mae'r {term}`gosodiad` `assert` yn {term}`gwerthuso`'r {term}`mynegiad` sy'n ei ddilyn. Os yw'r
 canlyniad yn `True`, nid yw'n gwneud dim; os yw'r canlyniad yn `False`, mae'n
 achosi `AssertionError`. Dyma enghraifft.
 
@@ -432,39 +432,39 @@ sy'n ymdrin ag amodau normal a chod sy'n gwirio am wallau.
 
 ## Rhestr Termau'r Bennod
 
-**iaith wrthrych-gyfeiriadol:**
+**{term}`iaith wrthrych-gyfeiriadol`:**
 Iaith sy'n darparu nodweddion i gefnogi rhaglennu gwrthrych-gyfeiriadol, yn
 enwedig mathau a ddiffinnir gan ddefnyddwyr.
 
-**dull:**
+**{term}`dull`:**
 Swyddogaeth a ddiffinnir y tu mewn i ddiffiniad dosbarth ac a elwir ar
 enghreifftiau'r dosbarth hwnnw.
 
-**derbynnydd:**
+**{term}`derbynnydd`:**
 Y gwrthrych y gelwir dull arno.
 
-**dull statig:**
+**{term}`dull statig`:**
 Dull y gellir ei alw heb wrthrych fel derbynnydd.
 
-**dull enghraifft:**
+**{term}`dull enghraifft`:**
 Dull y mae'n rhaid ei alw gyda gwrthrych fel derbynnydd.
 
-**dull arbennig:**
+**{term}`dull arbennig`:**
 Dull sy'n newid y ffordd y mae gweithredyddion a rhai swyddogaethau'n
 gweithio gyda gwrthrych.
 
-**gorlwytho gweithredydd:**
+**{term}`gorlwytho gweithredydd`:**
 Y broses o ddefnyddio dulliau arbennig i newid y ffordd y mae
 gweithredyddion yn gweithio gyda mathau a ddiffinnir gan ddefnyddwyr.
 
-**amod cyson:**
+**{term}`amod cyson`:**
 Amod a ddylai fod bob amser yn wir yn ystod cyflawniad rhaglen.
 
 ## Ymarferion
 
 ### Gofyn i gynorthwyydd rhithwir
 
-Am fwy o wybodaeth am ddulliau statig, gofynnwch i gynorthwyydd rhithwir:
+Am fwy o wybodaeth am ddulliau statig, gofynnwch i {term}`gynorthwyydd rhithwir <cynorthwyydd rhithwir>`:
 
 * "Beth yw'r gwahaniaeth rhwng dull enghraifft a dull statig?"
 
@@ -497,10 +497,10 @@ Nawr gadewch i ni ymarfer ailysgrifennu'r swyddogaethau hynny fel dulliau.
    dyddiad — hynny yw, blwyddyn, mis, a diwrnod o'r mis.
 
 2. Ysgrifennwch ddull `__init__` sy'n cymryd `year`, `month`, a `day` fel
-   paramedrau ac yn neilltuo'r paramedrau i briodoleddau. Crëwch wrthrych
+   paramedrau ac yn {term}`neilltuo`'r paramedrau i briodoleddau. Crëwch wrthrych
    sy'n cynrychioli Mehefin 22, 1933.
 
-3. Ysgrifennwch ddull `__str__` sy'n defnyddio llinyn-f i fformatio'r
+3. Ysgrifennwch ddull `__str__` sy'n defnyddio {term}`llinyn-f` i fformatio'r
    priodoleddau ac yn dychwelyd y canlyniad. Os profwch ef gyda'r `Date` a
    grëoch, dylai'r canlyniad fod yn `1933-06-22`.
 
@@ -510,7 +510,7 @@ Nawr gadewch i ni ymarfer ailysgrifennu'r swyddogaethau hynny fel dulliau.
    gwrthrych cyntaf.
 
 Awgrym: Efallai y gwelwch hi'n ddefnyddiol ysgrifennu dull o'r enw
-`to_tuple` sy'n dychwelyd tŵpl sy'n cynnwys priodoleddau gwrthrych `Date`
+`to_tuple` sy'n dychwelyd {term}`tŵpl` sy'n cynnwys priodoleddau gwrthrych `Date`
 yn nhrefn blwyddyn-mis-diwrnod.
 
 ```python

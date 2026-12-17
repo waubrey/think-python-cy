@@ -1,15 +1,15 @@
 # Swyddogaethau a Rhyngwynebau
 
-Mae'r bennod hon yn cyflwyno modiwl o'r enw `jupyturtle`, sy'n caniatáu i chi greu
+Mae'r bennod hon yn cyflwyno {term}`modiwl` o'r enw `jupyturtle`, sy'n caniatáu i chi greu
 lluniadau syml drwy roi cyfarwyddiadau i grwban dychmygol. Byddwn yn defnyddio'r
-modiwl hwn i ysgrifennu swyddogaethau sy'n tynnu sgwariau, polygonau, a chylchoedd
+modiwl hwn i ysgrifennu {term}`swyddogaethau <swyddogaeth>` sy'n tynnu sgwariau, polygonau, a chylchoedd
 — ac i ddangos **{term}`dylunio rhyngwyneb`**, sef ffordd o ddylunio swyddogaethau
 sy'n gweithio gyda'i gilydd.
 
 (section_turtle_module)=
 ## Y Modiwl jupyturtle
 
-I ddefnyddio'r modiwl `jupyturtle`, gallwn ei fewnforio fel hyn.
+I ddefnyddio'r modiwl `jupyturtle`, gallwn ei {term}`fewnforio <mewnforio>` fel hyn.
 
 ```python
 import jupyturtle
@@ -39,7 +39,7 @@ Mae hynny'n bosibl os mewnforiwn y modiwl fel hyn.
 from jupyturtle import make_turtle, forward
 ```
 
-Mae'r fersiwn hon o'r gosodiad mewnforio yn mewnforio `make_turtle` a `forward` o'r
+Mae'r fersiwn hon o'r {term}`gosodiad mewnforio` yn mewnforio `make_turtle` a `forward` o'r
 modiwl `jupyturtle` fel y gallwn eu galw fel hyn.
 
 ```python
@@ -54,7 +54,7 @@ enw `left` a `right`. Byddwn yn eu mewnforio fel hyn.
 from jupyturtle import left, right
 ```
 
-Mae `left` yn achosi i'r crwban droi i'r chwith. Mae'n cymryd un ddadl, sef ongl y
+Mae `left` yn achosi i'r crwban droi i'r chwith. Mae'n cymryd un {term}`ddadl <dadl>`, sef ongl y
 tro mewn graddau. Er enghraifft, gallwn wneud tro 90 gradd i'r chwith fel hyn.
 
 ```python
@@ -64,7 +64,7 @@ left(90)
 forward(50)
 ```
 
-Mae'r rhaglen hon yn symud y crwban i'r dwyrain ac yna i'r gogledd, gan adael dau
+Mae'r {term}`rhaglen` hon yn symud y crwban i'r dwyrain ac yna i'r gogledd, gan adael dau
 segment llinell ar ei hôl. Cyn i chi fynd ymlaen, gweler a allwch addasu'r
 rhaglen flaenorol i wneud sgwâr.
 
@@ -89,7 +89,7 @@ left(90)
 ```
 
 Gan fod y rhaglen hon yn ailadrodd yr un pâr o linellau bedair gwaith, gallwn wneud
-yr un peth yn fwy cryno gyda dolen `for`.
+yr un peth yn fwy cryno gyda {term}`dolen` `for`.
 
 ```python
 make_turtle()
@@ -118,12 +118,12 @@ square()
 ```
 
 Gelwir lapio darn o god mewn swyddogaeth yn **{term}`amgaead`**. Un o fanteision
-amgáu yw ei fod yn clymu enw wrth y cod, sy'n gweithredu fel math o ddogfennaeth.
+{term}`amgáu` yw ei fod yn clymu enw wrth y cod, sy'n gweithredu fel math o ddogfennaeth.
 Mantais arall yw, os ailddefnyddiwch y cod, ei bod yn fwy cryno galw swyddogaeth
-ddwywaith nag yw copïo a gludo'r corff!
+ddwywaith nag yw copïo a gludo'r {term}`corff`!
 
 Yn y fersiwn gyfredol, maint y sgwâr yw `50` bob amser. Os ydym am dynnu sgwariau
-â gwahanol feintiau, gallwn gymryd hyd yr ochrau fel paramedr.
+â gwahanol feintiau, gallwn gymryd hyd yr ochrau fel {term}`paramedr`.
 
 ```python
 def square(length):
@@ -176,9 +176,9 @@ polygon(n=7, length=30)
 
 Gelwir y rhain weithiau'n "ddadleuon wedi'u henwi" am eu bod yn cynnwys enwau'r
 paramedrau. Ond yn Python fe'u gelwir yn amlach yn **{term}`dadl allweddair`**
-(peidiwch â'u drysu ag allweddeiriau Python fel `for` a `def`).
+(peidiwch â'u drysu ag {term}`allweddeiriau <allweddair>` Python fel `for` a `def`).
 
-Mae'r defnydd hwn o'r gweithredydd neilltuo, `=`, yn atgoffa sut mae dadleuon a
+Mae'r defnydd hwn o'r {term}`gweithredydd` {term}`neilltuo`, `=`, yn atgoffa sut mae dadleuon a
 pharamedrau'n gweithio — pan alwch swyddogaeth, caiff y dadleuon eu neilltuo i'r
 paramedrau.
 
@@ -205,7 +205,7 @@ sef cylchedd cylch gyda'r radiws penodol. `n` yw nifer yr ochrau, felly
 
 Gallai'r swyddogaeth hon gymryd amser hir i redeg. Gallwn ei chyflymu drwy alw
 `make_turtle` gyda dadl allweddair o'r enw `delay` sy'n gosod yr amser, mewn
-eiliadau, y mae'r crwban yn aros ar ôl pob cam. Y gwerth rhagosodedig yw `0.2`
+eiliadau, y mae'r crwban yn aros ar ôl pob cam. Y {term}`gwerth rhagosodedig` yw `0.2`
 eiliad — os gosodwn ef i `0.02` mae'n rhedeg tua 10 gwaith yn gyflymach.
 
 ```python
@@ -213,7 +213,7 @@ make_turtle(delay=0.02)
 circle(30)
 ```
 
-Cyfyngiad y datrysiad hwn yw bod `n` yn gysonyn, sy'n golygu, ar gyfer cylchoedd
+Cyfyngiad y datrysiad hwn yw bod `n` yn {term}`gysonyn <cysonyn>`, sy'n golygu, ar gyfer cylchoedd
 mawr iawn, fod yr ochrau'n rhy hir, ac ar gyfer cylchoedd bach, ein bod yn gwastraffu
 amser yn tynnu ochrau byr iawn. Un dewis yw cyffredinoli'r swyddogaeth drwy gymryd
 `n` fel paramedr. Ond gadewch i ni gadw pethau'n syml am y tro.
@@ -295,7 +295,7 @@ wedi dysgu rhywbeth.
 ## Diagram Pentwr
 
 Pan alwn `circle`, mae'n galw `arc`, sy'n galw `polyline`. Gallwn ddefnyddio
-diagram pentwr i ddangos y dilyniant hwn o alwadau swyddogaeth a'r paramedrau ar
+{term}`diagram pentwr` i ddangos y dilyniant hwn o {term}`alwadau swyddogaeth <galwad swyddogaeth>` a'r paramedrau ar
 gyfer pob un.
 
 ```python
@@ -320,9 +320,9 @@ bbox = stack.draw(ax, x, y)
 #adjust(x, y, bbox)
 ```
 
-Sylwch fod gwerth `angle` yn `polyline` yn wahanol i werth `angle` yn `arc`. Mae
+Sylwch fod {term}`gwerth` `angle` yn `polyline` yn wahanol i werth `angle` yn `arc`. Mae
 paramedrau'n lleol, sy'n golygu y gallwch ddefnyddio'r un enw paramedr mewn
-gwahanol swyddogaethau; mae'n newidyn gwahanol ym mhob swyddogaeth, a gall
+gwahanol swyddogaethau; mae'n {term}`newidyn` gwahanol ym mhob swyddogaeth, a gall
 gyfeirio at wahanol werth.
 
 ## Cynllun Datblygu
@@ -330,7 +330,7 @@ gyfeirio at wahanol werth.
 Mae **{term}`cynllun datblygu`** yn broses ar gyfer ysgrifennu rhaglenni. Y broses
 a ddefnyddiom yn y bennod hon yw "amgáu a chyffredinoli". Camau'r broses hon yw:
 
-1. Dechreuwch drwy ysgrifennu rhaglen fach heb ddiffiniadau swyddogaeth.
+1. Dechreuwch drwy ysgrifennu rhaglen fach heb {term}`ddiffiniadau swyddogaeth <diffiniad swyddogaeth>`.
 
 2. Unwaith y byddwch wedi cael y rhaglen i weithio, nodwch ddarn cydlynol ohoni,
    amgaewch y darn mewn swyddogaeth a rhowch enw iddi.
@@ -380,7 +380,7 @@ paramedrau ac yn gwneud yr un peth — ond mae ganddynt wahanol sylweddoliadau.
 (section_docstring)=
 ## Llinynnau Dogfennu
 
-Mae **{term}`llinyn dogfennu`** yn llinyn ar ddechrau swyddogaeth sy'n esbonio'r
+Mae **{term}`llinyn dogfennu`** yn {term}`llinyn` ar ddechrau swyddogaeth sy'n esbonio'r
 rhyngwyneb ("doc" yn fyr am "dogfennaeth"). Dyma enghraifft:
 
 ```python
@@ -415,64 +415,64 @@ drafferth esbonio un o'ch swyddogaethau, efallai y gellid gwella'r rhyngwyneb.
 
 ## Dadnamu
 
-Mae rhyngwyneb fel contract rhwng swyddogaeth a galwr. Mae'r galwr yn cytuno i
+Mae rhyngwyneb fel contract rhwng swyddogaeth a {term}`galwr`. Mae'r galwr yn cytuno i
 ddarparu dadleuon penodol ac mae'r swyddogaeth yn cytuno i wneud gwaith penodol.
 
 Er enghraifft, mae `polyline` yn gofyn am dair dadl: mae'n rhaid i `n` fod yn
-gyfanrif; dylai `length` fod yn rif positif; ac mae'n rhaid i `angle` fod yn rif,
+{term}`gyfanrif <cyfanrif>`; dylai `length` fod yn rif positif; ac mae'n rhaid i `angle` fod yn rif,
 a ddeallir i fod mewn graddau.
 
 Gelwir y gofynion hyn yn **{term}`rhag-amod`**au am eu bod i fod yn wir cyn i'r
-swyddogaeth ddechrau cyflawni. I'r gwrthwyneb, gelwir amodau ar ddiwedd y
+swyddogaeth ddechrau cyflawni. I'r gwrthwyneb, gelwir {term}`amodau <amod>` ar ddiwedd y
 swyddogaeth yn **{term}`ôl-amod`**au. Mae ôl-amodau'n cynnwys effaith fwriadedig
 y swyddogaeth (fel tynnu segmentau llinell) ac unrhyw sgil-effeithiau (fel symud
 y crwban neu wneud newidiadau eraill).
 
 Cyfrifoldeb y galwr yw'r rhag-amodau. Os bydd y galwr yn torri rhag-amod ac nad
-yw'r swyddogaeth yn gweithio'n gywir, mae'r nam yn y galwr, nid yn y swyddogaeth.
+yw'r swyddogaeth yn gweithio'n gywir, mae'r {term}`nam` yn y galwr, nid yn y swyddogaeth.
 
 Os bodlonir y rhag-amodau a heb fodloni'r ôl-amodau, mae'r nam yn y swyddogaeth.
-Os yw eich rhag-amodau a'ch ôl-amodau'n glir, gallant helpu gyda dadnamu.
+Os yw eich rhag-amodau a'ch ôl-amodau'n glir, gallant helpu gyda {term}`dadnamu`.
 
 ## Rhestr Termau'r Bennod
 
-**dylunio rhyngwyneb:**
+**{term}`dylunio rhyngwyneb`:**
 Proses ar gyfer dylunio rhyngwyneb swyddogaeth, sy'n cynnwys y paramedrau y dylai
 eu cymryd.
 
-**cynfas:**
+**{term}`cynfas`:**
 Ffenestr a ddefnyddir i ddangos elfennau graffigol gan gynnwys llinellau,
 cylchoedd, petryalau, a siapiau eraill.
 
-**amgaead:**
+**{term}`amgaead`:**
 Y broses o drawsnewid dilyniant o osodiadau yn ddiffiniad swyddogaeth.
 
-**cyffredinoli:**
+**{term}`cyffredinoli`:**
 Y broses o ddisodli rhywbeth sy'n ddiangen o benodol (fel rhif) â rhywbeth sy'n
 briodol o gyffredinol (fel newidyn neu baramedr).
 
-**dadl allweddair:**
+**{term}`dadl allweddair`:**
 Dadl sy'n cynnwys enw'r paramedr.
 
-**ailstrwythuro:**
+**{term}`ailstrwythuro`:**
 Y broses o addasu rhaglen sy'n gweithio er mwyn gwella rhyngwynebau swyddogaeth
 ac agweddau eraill ar y cod.
 
-**cynllun datblygu:**
+**{term}`cynllun datblygu`:**
 Proses ar gyfer ysgrifennu rhaglenni.
 
-**llinyn dogfennu:**
+**{term}`llinyn dogfennu`:**
 Llinyn sy'n ymddangos ar ddechrau diffiniad swyddogaeth i ddogfennu rhyngwyneb y
 swyddogaeth.
 
-**llinyn aml-linell:**
+**{term}`llinyn aml-linell`:**
 Llinyn wedi'i amgáu mewn tridyfynodau a all rychwantu mwy nag un llinell o
 raglen.
 
-**rhag-amod:**
+**{term}`rhag-amod`:**
 Gofyniad y dylai'r galwr ei fodloni cyn i swyddogaeth ddechrau.
 
-**ôl-amod:**
+**{term}`ôl-amod`:**
 Gofyniad y dylai'r swyddogaeth ei fodloni cyn iddi ddod i ben.
 
 ## Ymarferion
@@ -656,9 +656,9 @@ render()
 
 Mae sawl modiwl fel `jupyturtle` yn Python, ac mae'r un a ddefnyddiwyd gennym yn
 y bennod hon wedi'i deilwra ar gyfer y llyfr hwn. Felly os gofynnwch i
-gynorthwyydd rhithwir am help, ni fydd yn gwybod pa fodiwl i'w ddefnyddio. Ond os
+{term}`gynorthwyydd rhithwir <cynorthwyydd rhithwir>` am help, ni fydd yn gwybod pa fodiwl i'w ddefnyddio. Ond os
 rhowch ychydig o enghreifftiau iddo i weithio gyda nhw, mae'n debygol y gall ei
-ddarganfod. Er enghraifft, rhowch gynnig ar yr anogiad hwn a gweler a all
+ddarganfod. Er enghraifft, rhowch gynnig ar yr {term}`anogiad` hwn a gweler a all
 ysgrifennu swyddogaeth sy'n tynnu sbiral:
 
 ```

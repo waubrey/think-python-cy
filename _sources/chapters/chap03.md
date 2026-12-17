@@ -1,17 +1,17 @@
 # Swyddogaethau
 
-Yn y bennod flaenorol fe wnaethom ddefnyddio sawl swyddogaeth a ddarperir gan
-Python, fel `int` a `float`, a rhai a ddarperir gan y modiwl `math`, fel `sqrt` a
+Yn y bennod flaenorol fe wnaethom ddefnyddio sawl {term}`swyddogaeth` a ddarperir gan
+Python, fel `int` a `float`, a rhai a ddarperir gan y {term}`modiwl` `math`, fel `sqrt` a
 `pow`.
 
 Yn y bennod hon, byddwch yn dysgu sut i greu eich swyddogaethau eich hun a'u
 rhedeg. A byddwn yn gweld sut gall un swyddogaeth alw un arall. Fel enghreifftiau,
 byddwn yn dangos geiriau caneuon gan Monty Python. Mae'r enghreifftiau ffôl hyn yn
 dangos nodwedd bwysig — mae'r gallu i ysgrifennu eich swyddogaethau eich hun yn
-sylfaen rhaglennu.
+sylfaen {term}`rhaglennu`.
 
-Mae'r bennod hon hefyd yn cyflwyno gosodiad newydd, y ddolen `for`, a ddefnyddir i
-ailadrodd cyfrifiant.
+Mae'r bennod hon hefyd yn cyflwyno {term}`gosodiad` newydd, y ddolen `for`, a ddefnyddir i
+ailadrodd {term}`cyfrifiant`.
 
 ## Diffinio swyddogaethau newydd
 
@@ -24,17 +24,17 @@ def print_lyrics():
     print("I sleep all night and I work all day.")
 ```
 
-Mae `def` yn allweddair sy'n nodi mai diffiniad swyddogaeth yw hwn. Enw'r
-swyddogaeth yw `print_lyrics`. Mae unrhyw beth sy'n enw newidyn cyfreithlon hefyd
+Mae `def` yn {term}`allweddair` sy'n nodi mai diffiniad swyddogaeth yw hwn. Enw'r
+swyddogaeth yw `print_lyrics`. Mae unrhyw beth sy'n enw {term}`newidyn` cyfreithlon hefyd
 yn enw swyddogaeth cyfreithlon.
 
-Mae'r cromfachau gwag ar ôl yr enw yn nodi nad yw'r swyddogaeth hon yn cymryd
-unrhyw ddadleuon.
+Mae'r {term}`cromfachau` gwag ar ôl yr enw yn nodi nad yw'r swyddogaeth hon yn cymryd
+unrhyw {term}`ddadleuon <dadl>`.
 
 Gelwir llinell gyntaf y diffiniad swyddogaeth yn **{term}`pennawd`** — gelwir
 gweddill y diffiniad yn **{term}`corff`**. Mae'n rhaid i'r pennawd orffen gyda
-cholon ac mae'n rhaid i'r corff fod wedi'i fewnoli. Yn ôl confensiwn, pedwar bwlch
-yw mewnoliad bob amser. Corff y swyddogaeth hon yw dau osodiad `print`; yn
+cholon ac mae'n rhaid i'r corff fod wedi'i {term}`fewnoli <mewnoli>`. Yn ôl confensiwn, pedwar bwlch
+yw {term}`mewnoliad` bob amser. Corff y swyddogaeth hon yw dau osodiad `print`; yn
 gyffredinol, gall corff swyddogaeth gynnwys unrhyw nifer o osodiadau o unrhyw fath.
 
 Mae diffinio swyddogaeth yn creu **{term}`gwrthrych swyddogaeth`**, y gallwn ei
@@ -44,11 +44,11 @@ ddangos fel hyn.
 print_lyrics
 ```
 
-Mae'r allbwn yn dangos mai swyddogaeth heb ddadleuon yw `print_lyrics`. `__main__`
+Mae'r {term}`allbwn` yn dangos mai swyddogaeth heb ddadleuon yw `print_lyrics`. `__main__`
 yw enw'r modiwl sy'n cynnwys `print_lyrics`.
 
 Nawr ein bod wedi diffinio swyddogaeth, gallwn ei galw yn yr un ffordd ag y
-galwn swyddogaethau cynhenid.
+galwn swyddogaethau {term}`cynhenid`.
 
 ```python
 print_lyrics()
@@ -72,7 +72,7 @@ def print_twice(string):
 ```
 
 Mae'r enw newidyn mewn cromfachau yn **{term}`paramedr`**. Pan gaiff y swyddogaeth
-ei galw, caiff gwerth y ddadl ei neilltuo i'r paramedr. Er enghraifft, gallwn alw
+ei galw, caiff {term}`gwerth` y ddadl ei {term}`neilltuo` i'r paramedr. Er enghraifft, gallwn alw
 `print_twice` fel hyn.
 
 ```python
@@ -193,7 +193,7 @@ arfer yn dechrau o `0`.
 Pan fydd y gosodiad `for` yn rhedeg, mae'n neilltuo'r gwerth cyntaf o `range` i
 `i` ac yna'n rhedeg y swyddogaeth `print` yn y corff, sy'n dangos `0`.
 
-Pan gyrhaeddir diwedd y corff, mae'n dolennu'n ôl i'r pennawd, a dyna pam y gelwir
+Pan gyrhaeddir diwedd y corff, mae'n {term}`dolennu`'n ôl i'r pennawd, a dyna pam y gelwir
 y gosodiad hwn yn **{term}`dolen`**. Yr ail dro drwy'r ddolen, mae'n neilltuo'r
 gwerth nesaf o `range` i `i`, ac yn ei ddangos. Yna, am mai dyna'r gwerth olaf o
 `range`, mae'r ddolen yn dod i ben.
@@ -208,7 +208,7 @@ for i in range(2):
 ```
 
 Gallwch roi dolen `for` y tu mewn i swyddogaeth. Er enghraifft, mae
-`print_n_verses` yn cymryd paramedr o'r enw `n`, sy'n rhaid iddo fod yn gyfanrif,
+`print_n_verses` yn cymryd paramedr o'r enw `n`, sy'n rhaid iddo fod yn {term}`gyfanrif <cyfanrif>`,
 ac yn dangos y nifer penodol o benillion.
 
 ```python
@@ -225,7 +225,7 @@ rhaid cael enw newidyn yn y pennawd beth bynnag.
 
 Pan fyddwch yn creu newidyn y tu mewn i swyddogaeth, mae'n **{term}`newidyn lleol`**,
 sy'n golygu ei fod ond yn bodoli y tu mewn i'r swyddogaeth. Er enghraifft, mae'r
-swyddogaeth ganlynol yn cymryd dwy ddadl, yn eu cydgatenu, ac yn argraffu'r
+swyddogaeth ganlynol yn cymryd dwy ddadl, yn eu {term}`cydgatenu`, ac yn argraffu'r
 canlyniad ddwywaith.
 
 ```python
@@ -259,7 +259,7 @@ y fath beth â `part1` na `part2`.
 ## Diagramau Pentwr
 
 I gadw golwg ar ba newidynnau y gellir eu defnyddio lle, mae weithiau'n ddefnyddiol
-tynnu **{term}`diagram pentwr`**. Fel diagramau cyflwr, mae diagramau pentwr yn
+tynnu **{term}`diagram pentwr`**. Fel {term}`diagramau cyflwr <diagram cyflwr>`, mae diagramau pentwr yn
 dangos gwerth pob newidyn, ond maent hefyd yn dangos pa swyddogaeth y mae pob
 newidyn yn perthyn iddi.
 
@@ -309,12 +309,12 @@ Pan fyddwch yn creu newidyn y tu allan i unrhyw swyddogaeth, mae'n perthyn i
 `__main__`.
 
 Yn ffram `print`, mae'r marc cwestiwn yn dangos nad ydym yn gwybod enw'r
-paramedr. Os ydych yn chwilfrydig, gofynnwch i gynorthwyydd rhithwir, "Beth yw
+paramedr. Os ydych yn chwilfrydig, gofynnwch i {term}`gynorthwyydd rhithwir <cynorthwyydd rhithwir>`, "Beth yw
 paramedrau swyddogaeth print Python?"
 
 ## Hanes Galwadau
 
-Pan fydd gwall rhedeg yn digwydd mewn swyddogaeth, mae Python yn dangos enw'r
+Pan fydd {term}`gwall rhedeg` yn digwydd mewn swyddogaeth, mae Python yn dangos enw'r
 swyddogaeth oedd yn rhedeg, enw'r swyddogaeth a'i galwodd, ac yn y blaen, i fyny'r
 pentwr. I ddangos enghraifft, byddaf yn diffinio fersiwn o `print_twice` sy'n
 cynnwys gwall — mae'n ceisio argraffu `cat`, sy'n newidyn lleol mewn swyddogaeth
@@ -341,7 +341,7 @@ Nawr dyma beth sy'n digwydd pan redwn `cat_twice`.
 cat_twice(line1, line2)
 ```
 
-Mae'r neges wall yn cynnwys **{term}`hanes galwadau`**, sy'n dangos y swyddogaeth
+Mae'r {term}`neges wall` yn cynnwys **{term}`hanes galwadau`**, sy'n dangos y swyddogaeth
 oedd yn rhedeg pan ddigwyddodd y gwall, y swyddogaeth a'i galwodd, ac yn y blaen.
 Yn yr enghraifft hon, mae'n dangos bod `cat_twice` wedi galw `print_twice`, ac i'r
 gwall ddigwydd yn `print_twice`.
@@ -351,11 +351,11 @@ diagram pentwr. Mae'r swyddogaeth oedd yn rhedeg ar y gwaelod.
 
 ## Pam Swyddogaethau?
 
-Efallai nad yw'n glir eto pam mae'n werth y drafferth i rannu rhaglen yn
+Efallai nad yw'n glir eto pam mae'n werth y drafferth i rannu {term}`rhaglen` yn
 swyddogaethau. Mae sawl rheswm:
 
 * Mae creu swyddogaeth newydd yn rhoi cyfle i chi enwi grŵp o osodiadau, sy'n
-  gwneud eich rhaglen yn haws ei darllen a'i dadnamu.
+  gwneud eich rhaglen yn haws ei darllen a'i {term}`dadnamu`.
 
 * Gall swyddogaethau wneud rhaglen yn llai drwy ddileu cod ailadroddus. Yn
   ddiweddarach, os gwnewch newid, dim ond mewn un lle y mae'n rhaid i chi ei
@@ -394,38 +394,38 @@ efallai y gwelwch y gallwch symud yn gyflymach.
 
 ## Rhestr Termau'r Bennod
 
-**diffiniad swyddogaeth:**
+**{term}`diffiniad swyddogaeth`:**
 Gosodiad sy'n creu swyddogaeth.
 
-**pennawd:**
+**{term}`pennawd`:**
 Llinell gyntaf diffiniad swyddogaeth.
 
-**corff:**
+**{term}`corff`:**
 Dilyniant y gosodiadau y tu mewn i ddiffiniad swyddogaeth.
 
-**gwrthrych swyddogaeth:**
+**{term}`gwrthrych swyddogaeth`:**
 Gwerth a grëwyd gan ddiffiniad swyddogaeth. Mae enw'r swyddogaeth yn newidyn sy'n
 cyfeirio at wrthrych swyddogaeth.
 
-**paramedr:**
+**{term}`paramedr`:**
 Enw a ddefnyddir y tu mewn i swyddogaeth i gyfeirio at y gwerth a basiwyd fel dadl.
 
-**dolen:**
+**{term}`dolen`:**
 Gosodiad sy'n rhedeg un gosodiad neu fwy, yn aml dro ar ôl tro.
 
-**newidyn lleol:**
+**{term}`newidyn lleol`:**
 Newidyn a ddiffinnir y tu mewn i swyddogaeth, ac y gellir ond ei gyrchu y tu mewn
 i'r swyddogaeth honno.
 
-**diagram pentwr:**
+**{term}`diagram pentwr`:**
 Cynrychiolaeth graffigol o bentwr o swyddogaethau, eu newidynnau, a'r gwerthoedd y
 maent yn cyfeirio atynt.
 
-**ffram:**
+**{term}`ffram`:**
 Blwch mewn diagram pentwr sy'n cynrychioli galwad swyddogaeth. Mae'n cynnwys
 newidynnau lleol a pharamedrau'r swyddogaeth.
 
-**hanes galwadau:**
+**{term}`hanes galwadau`:**
 Rhestr o'r swyddogaethau sy'n cyflawni, a argraffir pan ddigwydd eithriad.
 
 ## Ymarferion
@@ -440,7 +440,7 @@ yn chwilfrydig am hanes y ddadl fawr hon, gofynnwch i gynorthwyydd rhithwir i
 Mae cynorthwywyr rhithwir yn eithaf da am ysgrifennu swyddogaethau bach.
 
 1. Gofynnwch i'ch hoff gynorthwyydd rhithwir "Ysgrifennwch swyddogaeth o'r enw
-   repeat sy'n cymryd llinyn a chyfanrif ac yn argraffu'r llinyn y nifer penodol
+   repeat sy'n cymryd {term}`llinyn` a chyfanrif ac yn argraffu'r llinyn y nifer penodol
    o weithiau."
 
 2. Os yw'r canlyniad yn defnyddio dolen `for`, gallech ofyn, "Allwch chi ei wneud
@@ -475,7 +475,7 @@ llythyren olaf y llinyn yn y 40fed golofn o'r arddangosfa.
 # Ateb yma
 ```
 
-Awgrym: Defnyddiwch y swyddogaeth `len`, gweithredydd cydgatenu llinynnau (`+`) a
+Awgrym: Defnyddiwch y swyddogaeth `len`, {term}`gweithredydd` cydgatenu llinynnau (`+`) a
 gweithredydd ailadrodd llinynnau (`*`).
 
 Dyma enghraifft sy'n dangos sut y dylai weithio.
@@ -564,7 +564,7 @@ linell, neu linell olaf y pennill, ac yna ei defnyddio i ysgrifennu
 # Ateb yma
 ```
 
-Defnyddiwch yr alwad swyddogaeth hon i ddangos y pennill cyntaf.
+Defnyddiwch yr {term}`alwad swyddogaeth <galwad swyddogaeth>` hon i ddangos y pennill cyntaf.
 
 ```python
 bottle_verse(99)

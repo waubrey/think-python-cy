@@ -1,21 +1,21 @@
 # Dosbarthiadau a Gwrthrychau
 
-Erbyn hyn rydym wedi diffinio dosbarthiadau a chreu gwrthrychau sy'n cynrychioli amser
-y dydd a diwrnod y flwyddyn. Ac rydym wedi diffinio dulliau sy'n creu, yn newid, ac yn
+Erbyn hyn rydym wedi diffinio {term}`dosbarthiadau <dosbarth>` a chreu {term}`gwrthrychau <gwrthrych>` sy'n cynrychioli amser
+y dydd a diwrnod y flwyddyn. Ac rydym wedi diffinio {term}`dulliau <dull>` sy'n creu, yn newid, ac yn
 perfformio cyfrifiadau â'r gwrthrychau hyn.
 
-Yn y bennod hon byddwn yn parhau â'n taith drwy raglennu gwrthrych-gyfeiriadol (OOP)
+Yn y bennod hon byddwn yn parhau â'n taith drwy {term}`raglennu gwrthrych-gyfeiriadol <Rhaglennu Gwrthrych-gyfeiriadol>` (OOP)
 drwy ddiffinio dosbarthiadau sy'n cynrychioli gwrthrychau geometrig, gan gynnwys
 pwyntiau, llinellau, petryalau, a chylchoedd. Byddwn yn ysgrifennu dulliau sy'n creu
-ac yn newid y gwrthrychau hyn, a byddwn yn defnyddio'r modiwl `jupyturtle` i'w tynnu.
+ac yn newid y gwrthrychau hyn, a byddwn yn defnyddio'r {term}`modiwl` `jupyturtle` i'w tynnu.
 
-Byddaf yn defnyddio'r dosbarthiadau hyn i ddangos pynciau OOP gan gynnwys hunaniaeth
+Byddaf yn defnyddio'r dosbarthiadau hyn i ddangos pynciau OOP gan gynnwys {term}`hunaniaeth`
 a chyfwerthedd gwrthrychau, copïo bas a dwfn, a pholymorffiaeth.
 
 ## Creu Pwynt
 
 Mewn graffeg cyfrifiadurol, mae lleoliad ar y sgrin yn aml yn cael ei gynrychioli
-gan ddefnyddio pâr o gyfesurynnau mewn plân `x`-`y`. Yn ôl confensiwn, mae'r pwynt
+gan ddefnyddio pâr o {term}`gyfesurynnau <cyfesurynnau>` mewn plân `x`-`y`. Yn ôl confensiwn, mae'r pwynt
 `(0, 0)` fel arfer yn cynrychioli cornel chwith-uchaf y sgrin, ac mae `(x, y)` yn
 cynrychioli'r pwynt `x` uned i'r dde a `y` uned i lawr o'r tarddbwynt. O'i gymharu
 â'r system gyfesurynnau Gartesaidd y gallech fod wedi'i gweld mewn dosbarth mathemateg,
@@ -23,11 +23,11 @@ mae'r echelin `y` wyneb i waered.
 
 Mae sawl ffordd y gallem gynrychioli pwynt yn Python:
 
-* Gallwn storio'r cyfesurynnau ar wahân mewn dau newidyn, `x` ac `y`.
+* Gallwn storio'r cyfesurynnau ar wahân mewn dau {term}`newidyn`, `x` ac `y`.
 
-* Gallwn storio'r cyfesurynnau fel elfennau mewn rhestr neu dŵpl.
+* Gallwn storio'r cyfesurynnau fel {term}`elfennau <elfen>` mewn {term}`rhestr` neu {term}`dŵpl <tŵpl>`.
 
-* Gallwn greu math newydd i gynrychioli pwyntiau fel gwrthrychau.
+* Gallwn greu {term}`math` newydd i gynrychioli pwyntiau fel gwrthrychau.
 
 Mewn rhaglennu gwrthrych-gyfeiriadol, byddai'n fwyaf idiomatig creu math newydd.
 I wneud hynny, byddwn yn dechrau gyda diffiniad dosbarth ar gyfer `Point`.
@@ -44,18 +44,18 @@ class Point:
         return f'Point({self.x}, {self.y})'
 ```
 
-Mae'r dull `__init__` yn cymryd y cyfesurynnau fel paramedrau ac yn eu neilltuo i'r
-priodoleddau `x` ac `y`. Mae'r dull `__str__` yn dychwelyd cynrychiolaeth llinynnol
+Mae'r dull `__init__` yn cymryd y cyfesurynnau fel {term}`paramedrau <paramedr>` ac yn eu {term}`neilltuo` i'r
+{term}`priodoleddau <priodoledd>` `x` ac `y`. Mae'r dull `__str__` yn {term}`dychwelyd` cynrychiolaeth llinynnol
 o'r `Point`.
 
-Nawr gallwn enghreifftio ac arddangos gwrthrych `Point` fel hyn.
+Nawr gallwn {term}`enghreifftio` ac arddangos gwrthrych `Point` fel hyn.
 
 ```python
 start = Point(0, 0)
 print(start)
 ```
 
-Yn gyffredinol, mae mathau a ddiffinnir gan raglenwyr yn newidiadwy, felly gallwn
+Yn gyffredinol, mae mathau a ddiffinnir gan {term}`raglenwyr <rhaglennydd>` yn {term}`newidiadwy <cyfnewidiol>`, felly gallwn
 ysgrifennu dull fel `translate` sy'n cymryd dau rif, `dx` a `dy`, ac yn eu hychwanegu
 at y priodoleddau `x` ac `y`.
 
@@ -67,7 +67,7 @@ at y priodoleddau `x` ac `y`.
         self.y += dy
 ```
 
-Mae'r swyddogaeth hon yn trosi'r `Point` o un lleoliad yn y plân i'r llall. Os nad
+Mae'r {term}`swyddogaeth` hon yn trosi'r `Point` o un lleoliad yn y plân i'r llall. Os nad
 ydym am newid `Point` sy'n bodoli'n barod, gallwn ddefnyddio `copy` i gopïo'r
 gwrthrych gwreiddiol ac yna newid y copi.
 
@@ -79,7 +79,7 @@ end1.translate(300, 0)
 print(end1)
 ```
 
-Gallwn amgáu'r camau hynny mewn dull arall o'r enw `translated`.
+Gallwn {term}`amgáu`'r camau hynny mewn dull arall o'r enw `translated`.
 
 ```python
 %%add_method_to Point
@@ -127,22 +127,22 @@ print(line1)
 ```
 
 Pan alwn `print` a phasio `line` fel paramedr, mae `print` yn galw `__str__` ar
-`line`. Mae'r dull `__str__` yn defnyddio llinyn-f i greu cynrychiolaeth llinynnol
+`line`. Mae'r dull `__str__` yn defnyddio {term}`llinyn-f` i greu cynrychiolaeth llinynnol
 o'r `line`.
 
-Mae'r llinyn-f yn cynnwys dau fynegiad mewn bachau cyrliog, `self.p1` a `self.p2`.
-Pan werthuso'r mynegiadau hynny, gwrthrychau `Point` yw'r canlyniadau. Yna, pan
-drosir y rheiny'n llinynnau, caiff y dull `__str__` o ddosbarth `Point` ei alw.
+Mae'r llinyn-f yn cynnwys dau {term}`fynegiad <mynegiad>` mewn {term}`bachau cyrliog <cromfachau cyrliog>`, `self.p1` a `self.p2`.
+Pan {term}`werthuso <gwerthuso>`'r mynegiadau hynny, gwrthrychau `Point` yw'r canlyniadau. Yna, pan
+drosir y rheiny'n {term}`llinynnau <llinyn>`, caiff y dull `__str__` o ddosbarth `Point` ei alw.
 
 Dyna pam, pan arddangoswn `Line`, mae'r canlyniad yn cynnwys cynrychiolaethau
 llinynnol y gwrthrychau `Point`.
 
-Mae cynrychiolaethau llinynnol a diagramau gwrthrych yn ddefnyddiol ar gyfer
-dadnamu, ond pwrpas yr enghraifft hon yw cynhyrchu graffeg, nid testun! Felly
+Mae cynrychiolaethau llinynnol a {term}`diagramau gwrthrych <diagram gwrthrych>` yn ddefnyddiol ar gyfer
+{term}`dadnamu`, ond pwrpas yr enghraifft hon yw cynhyrchu graffeg, nid testun! Felly
 byddwn yn defnyddio'r modiwl `jupyturtle` i dynnu llinellau ar y sgrin.
 
 Fel y gwnaethom ym [Mhennod 4](section_turtle_module), byddwn yn defnyddio
-`make_turtle` i greu gwrthrych `Turtle` a chynfas bach lle gall dynnu lluniau.
+`make_turtle` i greu gwrthrych `Turtle` a {term}`chynfas <cynfas>` bach lle gall dynnu lluniau.
 I dynnu llinellau, byddwn yn defnyddio dwy swyddogaeth newydd o'r modiwl
 `jupyturtle`:
 
@@ -152,7 +152,7 @@ I dynnu llinellau, byddwn yn defnyddio dwy swyddogaeth newydd o'r modiwl
 * `moveto`, sy'n symud y `Turtle` o'i leoliad presennol i'r lleoliad a roddir, ac
   yn tynnu segment llinell rhyngddynt.
 
-Dyma sut rydym yn eu mewnforio.
+Dyma sut rydym yn eu {term}`mewnforio`.
 
 ```python
 from jupyturtle import make_turtle, jumpto, moveto
@@ -196,7 +196,7 @@ p1 = Point(200, 100)
 p2 = Point(200, 100)
 ```
 
-Os defnyddiwn y gweithredydd `==` i'w cymharu, cawn yr ymddygiad rhagosodedig ar
+Os defnyddiwn y {term}`gweithredydd` `==` i'w cymharu, cawn yr ymddygiad rhagosodedig ar
 gyfer mathau a ddiffinnir gan raglenwyr — mae'r canlyniad yn `True` dim ond os
 ydynt yn un gwrthrych, nad ydynt.
 
@@ -204,9 +204,9 @@ ydynt yn un gwrthrych, nad ydynt.
 p1 == p2
 ```
 
-Os ydym am newid yr ymddygiad hwnnw, gallwn ddarparu dull arbennig o'r enw
+Os ydym am newid yr ymddygiad hwnnw, gallwn ddarparu {term}`dull arbennig` o'r enw
 `__eq__` sy'n diffinio beth mae'n ei olygu i ddau wrthrych `Point` fod yn
-gyfwerth.
+{term}`gyfwerth <cyfwerth>`.
 
 ```python
 %%add_method_to Point
@@ -229,8 +229,8 @@ Ond mae'r gweithredydd `is` yn dal i ddynodi eu bod yn wrthrychau gwahanol.
 p1 is p2
 ```
 
-Nid yw'n bosib disodli'r gweithredydd `is` — mae bob amser yn gwirio a yw'r
-gwrthrychau'n unfath. Ond ar gyfer mathau a ddiffinnir gan raglenwyr, gallwch
+Nid yw'n bosib {term}`disodli`'r gweithredydd `is` — mae bob amser yn gwirio a yw'r
+gwrthrychau'n {term}`unfath`. Ond ar gyfer mathau a ddiffinnir gan raglenwyr, gallwch
 ddisodli'r gweithredydd `==` fel ei fod yn gwirio a yw'r gwrthrychau'n gyfwerth.
 A gallwch ddiffinio beth mae cyfwerth yn ei olygu.
 
@@ -325,7 +325,7 @@ Mae'r ffigur yn cynnwys dwy linell i gynrychioli'r echelinau.
 ## Newid Petryalau
 
 Nawr gadewch i ni ystyried dau ddull sy'n newid petryalau, `grow` a `translate`.
-Fe welwn fod `grow` yn gweithio fel y disgwyliwyd, ond mae gan `translate` nam
+Fe welwn fod `grow` yn gweithio fel y disgwyliwyd, ond mae gan `translate` {term}`nam`
 cynnil. Gwelwch a allwch ei ddarganfod cyn i mi egluro.
 
 Mae `grow` yn cymryd dau rif, `dwidth` a `dheight`, ac yn eu hychwanegu at
@@ -469,7 +469,7 @@ shapes = [line1, line2, box3, box4]
 ```
 
 Mae elfennau'r rhestr hon yn fathau gwahanol, ond maent i gyd yn darparu dull
-`draw`, felly gallwn ddolennu drwy'r rhestr a galw `draw` ar bob un.
+`draw`, felly gallwn {term}`ddolennu <dolennu>` drwy'r rhestr a galw `draw` ar bob un.
 
 ```python
 make_turtle()
@@ -478,7 +478,7 @@ for shape in shapes:
     shape.draw()
 ```
 
-Y tro cyntaf a'r ail dro drwy'r ddolen, mae `shape` yn cyfeirio at wrthrych
+Y tro cyntaf a'r ail dro drwy'r {term}`ddolen <dolen>`, mae `shape` yn cyfeirio at wrthrych
 `Line`, felly pan elwir `draw`, y dull sy'n rhedeg yw'r un a ddiffinnir yn
 nosbarth `Line`.
 
@@ -507,8 +507,8 @@ osgoi rhannu gwrthrychau neu gallwch osgoi eu newid.
 I osgoi rhannu gwrthrychau, gallwch ddefnyddio copi dwfn, fel y gwnaethom yn y
 bennod hon.
 
-I osgoi newid gwrthrychau, ystyriwch ddisodli swyddogaethau amhur fel
-`translate` â swyddogaethau pur fel `translated`. Er enghraifft, dyma fersiwn
+I osgoi newid gwrthrychau, ystyriwch ddisodli {term}`swyddogaethau amhur <swyddogaeth amhur>` fel
+`translate` â {term}`swyddogaethau pur <swyddogaeth bur>` fel `translated`. Er enghraifft, dyma fersiwn
 o `translated` sy'n creu `Point` newydd ac na fydd byth yn newid ei
 briodoleddau.
 
@@ -521,24 +521,24 @@ briodoleddau.
 
 Mae Python yn darparu nodweddion sy'n ei gwneud hi'n haws osgoi newid
 gwrthrychau. Maent y tu hwnt i gwmpas y llyfr hwn, ond os ydych yn chwilfrydig,
-gofynnwch i gynorthwyydd rhithwir, "Sut rwy'n gwneud gwrthrych Python yn
-anghyfnewidiol?"
+gofynnwch i {term}`gynorthwyydd rhithwir <cynorthwyydd rhithwir>`, "Sut rwy'n gwneud gwrthrych Python yn
+{term}`anghyfnewidiol`?"
 
 Mae creu gwrthrych newydd yn cymryd mwy o amser na newid un sy'n bodoli'n
-barod, ond anaml y mae'r gwahaniaeth yn bwysig yn ymarferol. Mae rhaglenni
+barod, ond anaml y mae'r gwahaniaeth yn bwysig yn ymarferol. Mae {term}`rhaglenni <rhaglen>`
 sy'n osgoi gwrthrychau a rennir a swyddogaethau amhur yn aml yn haws eu
 datblygu, eu profi, a'u dadnamu — a'r math gorau o ddadnamu yw'r math nad oes
 rhaid i chi ei wneud.
 
 ## Rhestr Termau'r Bennod
 
-**copi bas:**
+**{term}`copi bas`:**
 Gweithrediad copïo nad yw'n copïo gwrthrychau nythol.
 
-**copi dwfn:**
+**{term}`copi dwfn`:**
 Gweithrediad copïo sydd hefyd yn copïo gwrthrychau nythol.
 
-**polymorffiaeth:**
+**{term}`polymorffiaeth`:**
 Gallu dull neu weithredydd i weithio gyda sawl math o wrthrych.
 
 ## Ymarferion

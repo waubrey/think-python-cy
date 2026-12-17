@@ -1,6 +1,6 @@
 # Geiriaduron
 
-Mae'r bennod hon yn cyflwyno math cynhenid o'r enw geiriadur. Mae'n un o
+Mae'r bennod hon yn cyflwyno {term}`math` {term}`cynhenid` o'r enw geiriadur. Mae'n un o
 nodweddion gorau Python — ac yn floc adeiladu llawer o algorithmau effeithlon
 a chain.
 
@@ -10,8 +10,8 @@ defnyddio geiriaduron i ddatrys posau geiriau.
 
 ## Mae Geiriadur yn Fapio
 
-Mae **{term}`geiriadur`** yn debyg i restr, ond yn fwy cyffredinol. Mewn
-rhestr, mae'n rhaid i'r mynegeion fod yn gyfanrifau; mewn geiriadur gallant
+Mae **{term}`geiriadur`** yn debyg i {term}`restr <rhestr>`, ond yn fwy cyffredinol. Mewn
+rhestr, mae'n rhaid i'r {term}`mynegeion <mynegai>` fod yn {term}`gyfanrifau <cyfanrif>`; mewn geiriadur gallant
 fod yn (bron) unrhyw fath. Er enghraifft, tybiwch ein bod yn gwneud rhestr o
 eiriau rhifau, fel hyn.
 
@@ -27,7 +27,7 @@ lst[1]
 
 Ond tybiwch ein bod am fynd i'r cyfeiriad arall, a chwilio am air i gael y
 cyfanrif cyfatebol. Ni allwn wneud hynny gyda rhestr, ond gallwn gyda
-geiriadur. Byddwn yn dechrau drwy greu geiriadur gwag a'i neilltuo i
+geiriadur. Byddwn yn dechrau drwy greu geiriadur gwag a'i {term}`neilltuo` i
 `numbers`.
 
 ```python
@@ -35,16 +35,16 @@ numbers = {}
 numbers
 ```
 
-Mae'r cromfachau cyrliog, `{}`, yn cynrychioli geiriadur gwag. I ychwanegu
-eitemau at y geiriadur, byddwn yn defnyddio cromfachau sgwâr.
+Mae'r {term}`cromfachau cyrliog`, `{}`, yn cynrychioli geiriadur gwag. I ychwanegu
+eitemau at y geiriadur, byddwn yn defnyddio {term}`cromfachau sgwâr`.
 
 ```python
 numbers['zero'] = 0
 ```
 
-Mae'r neilltuad hwn yn ychwanegu **{term}`eitem`** at y geiriadur, sy'n
+Mae'r {term}`neilltuad` hwn yn ychwanegu **{term}`eitem`** at y geiriadur, sy'n
 cynrychioli cysylltiad **{term}`allwedd`** a **{term}`gwerth`**. Yn yr
-enghraifft hon, y llinyn `'zero'` yw'r allwedd a'r cyfanrif `0` yw'r gwerth.
+enghraifft hon, y {term}`llinyn` `'zero'` yw'r allwedd a'r cyfanrif `0` yw'r gwerth.
 Os dangoswn y geiriadur, gwelwn ei fod yn cynnwys un eitem, sy'n cynnwys
 allwedd a gwerth wedi'u gwahanu gan golon, `:`.
 
@@ -63,7 +63,7 @@ numbers
 Nawr mae'r geiriadur yn cynnwys tair eitem.
 
 I chwilio am allwedd a chael y gwerth cyfatebol, rydym yn defnyddio'r
-gweithredydd cromfachau.
+{term}`gweithredydd` {term}`cromfachau`.
 
 ```python
 numbers['two']
@@ -77,7 +77,7 @@ numbers['three']
 
 ```
 
-Mae'r swyddogaeth `len` yn gweithio ar eiriaduron; mae'n dychwelyd nifer yr
+Mae'r {term}`swyddogaeth` `len` yn gweithio ar eiriaduron; mae'n {term}`dychwelyd` nifer yr
 eitemau.
 
 ```python
@@ -89,7 +89,7 @@ allweddi i werthoedd, felly gallwch hefyd ddweud bod pob allwedd yn "mapio
 i" werth. Yn yr enghraifft hon, mae pob gair rhif yn mapio i'r cyfanrif
 cyfatebol.
 
-Mae'r ffigur canlynol yn dangos y diagram cyflwr ar gyfer `numbers`.
+Mae'r ffigur canlynol yn dangos y {term}`diagram cyflwr` ar gyfer `numbers`.
 
 ```python
 from diagram import make_dict, Binding, Value
@@ -109,7 +109,7 @@ bbox = binding1.draw(ax, x, y)
 
 Cynrychiolir geiriadur gan flwch gyda'r gair "dict" y tu allan a'r eitemau y
 tu mewn. Cynrychiolir pob eitem gan allwedd a saeth yn pwyntio at werth. Mae'r
-dyfynodau'n nodi mai llinynnau yw'r allweddi yma, nid enwau newidynnau.
+{term}`dyfynodau`'n nodi mai llinynnau yw'r allweddi yma, nid enwau {term}`newidynnau <newidyn>`.
 
 ## Creu Geiriaduron
 
@@ -159,7 +159,7 @@ Nid yw'r gweithredydd `in` yn gwirio a yw rhywbeth yn ymddangos fel gwerth.
 ```
 
 I weld a yw rhywbeth yn ymddangos fel gwerth mewn geiriadur, gallwch
-ddefnyddio'r dull `values`, sy'n dychwelyd dilyniant o werthoedd, ac yna
+ddefnyddio'r {term}`dull` `values`, sy'n dychwelyd {term}`dilyniant` o werthoedd, ac yna
 ddefnyddio'r gweithredydd `in`.
 
 ```python
@@ -192,7 +192,7 @@ def reverse_word(word):
     return ''.join(reversed(word))
 ```
 
-Mae'r swyddogaeth ganlynol yn dolennu drwy'r geiriau yn y rhestr. Ar gyfer
+Mae'r swyddogaeth ganlynol yn {term}`dolennu` drwy'r geiriau yn y rhestr. Ar gyfer
 pob un, mae'n gwrthdroi'r llythrennau ac yna'n gwirio a yw'r gair wedi'i
 wrthdroi yn y rhestr eiriau.
 
@@ -220,7 +220,7 @@ datblygu eraill.
 # %time too_slow()
 ```
 
-Ac mae'r gweithredydd `in` y tu mewn i'r ddolen, felly mae'n rhedeg unwaith
+Ac mae'r gweithredydd `in` y tu mewn i'r {term}`ddolen <dolen>`, felly mae'n rhedeg unwaith
 ar gyfer pob gair. Gan fod mwy na 100,000 o eiriau yn y rhestr, ac ar gyfer
 pob un rydym yn gwirio mwy na 100,000 o eiriau, cyfanswm nifer y cymariaethau
 yw nifer y geiriau wedi'i sgwario — yn fras — sy'n bron 13 biliwn.
@@ -257,7 +257,7 @@ def much_faster():
 Mae'r swyddogaeth hon yn cymryd llai na chanfed ran o eiliad, felly mae tua
 10,000 o weithiau'n gyflymach na'r fersiwn flaenorol.
 
-Yn gyffredinol, mae'r amser y mae'n ei gymryd i ddarganfod elfen mewn rhestr
+Yn gyffredinol, mae'r amser y mae'n ei gymryd i ddarganfod {term}`elfen` mewn rhestr
 yn gymesur â hyd y rhestr. Mae'r amser y mae'n ei gymryd i ddarganfod
 allwedd mewn geiriadur bron yn gyson — waeth beth fo nifer yr eitemau.
 
@@ -284,7 +284,7 @@ counter['a'] = 1
 ```
 
 Mae'r gwerth `1` yn nodi ein bod wedi gweld y llythyren unwaith. Yn
-ddiweddarach, os gwelwn yr un llythyren eto, gallwn gynyddu'r cyfrif fel hyn.
+ddiweddarach, os gwelwn yr un llythyren eto, gallwn {term}`gynyddu <cynyddu>`'r cyfrif fel hyn.
 
 ```python
 counter['a'] += 1
@@ -327,7 +327,7 @@ unwaith, `'r'` yn ymddangos ddwywaith, ac yn y blaen.
 
 ## Dolennu a Geiriaduron
 
-Os defnyddiwch eiriadur mewn gosodiad `for`, mae'n traversio allweddi'r
+Os defnyddiwch eiriadur mewn {term}`gosodiad` `for`, mae'n traversio allweddi'r
 geiriadur. I ddangos hyn, gadewch i ni wneud geiriadur sy'n cyfrif y
 llythrennau yn `'banana'`.
 
@@ -387,8 +387,8 @@ Mae **hash** yn swyddogaeth sy'n cymryd gwerth (o unrhyw fath) ac yn
 dychwelyd cyfanrif. Mae geiriaduron yn defnyddio'r cyfanrifau hyn, a elwir
 yn werthoedd hash, i storio ac i chwilio am allweddi.
 
-Dim ond os yw allwedd yn anghyfnewidiol y mae'r system hon yn gweithio, fel
-bod ei gwerth hash bob amser yr un fath. Ond os yw allwedd yn gyfnewidiol,
+Dim ond os yw allwedd yn {term}`anghyfnewidiol` y mae'r system hon yn gweithio, fel
+bod ei gwerth hash bob amser yr un fath. Ond os yw allwedd yn {term}`gyfnewidiol <cyfnewidiol>`,
 gallai ei gwerth hash newid, ac ni fyddai'r geiriadur yn gweithio. Dyna pam
 mae'n rhaid i allweddi fod yn hashadwy, a pham nad yw mathau cyfnewidiol fel
 rhestri.
@@ -398,7 +398,7 @@ chwaith. Ond *gallant* gael eu defnyddio fel gwerthoedd.
 
 ## Casglu Rhestr
 
-Ar gyfer llawer o dasgau rhaglennu, mae'n ddefnyddiol dolennu drwy un rhestr
+Ar gyfer llawer o dasgau {term}`rhaglennu`, mae'n ddefnyddiol dolennu drwy un rhestr
 neu eiriadur wrth adeiladu un arall. Fel enghraifft, byddwn yn dolennu drwy'r
 geiriau yn `word_dict` ac yn gwneud rhestr o balindromau — hynny yw, geiriau
 sy'n cael eu sillafu'r un fath ymlaen ac yn ôl, fel "noon" a "rotator".
@@ -458,7 +458,7 @@ Dyma sut mae'n gweithio:
 * Pan ddaw'r ddolen i ben, mae `palindromes` yn rhestr o balindromau.
 
 Yn y ddolen hon, defnyddir `palindromes` fel **{term}`cronwr`**, sef newidyn
-sy'n casglu neu'n cronni data yn ystod cyfrifiant.
+sy'n casglu neu'n cronni data yn ystod {term}`cyfrifiant`.
 
 Nawr tybiwch ein bod am ddewis dim ond palindromau sydd â saith llythyren
 neu fwy. Gallwn ddolennu drwy `palindromes` a gwneud rhestr newydd sy'n
@@ -480,7 +480,7 @@ yn **{term}`hidlo`**.
 ## Nodiadau
 
 Os rhedoch y swyddogaeth `fibonacci` o Bennod 6 ({ref}`section_fibonacci`),
-efallai eich bod wedi sylwi, po fwyaf yw'r ddadl a roddwch, hwyaf yr amser y
+efallai eich bod wedi sylwi, po fwyaf yw'r {term}`ddadl <dadl>` a roddwch, hwyaf yr amser y
 mae'r swyddogaeth yn ei gymryd i redeg.
 
 ```python
@@ -562,7 +562,7 @@ bbox = Bbox.union(bboxes)
 # adjust(x, y, bbox)
 ```
 
-Mae graff galwadau'n dangos set o fframiau swyddogaeth, gyda llinellau'n
+Mae graff galwadau'n dangos set o {term}`fframiau <ffram>` swyddogaeth, gyda llinellau'n
 cysylltu pob ffram â fframiau'r swyddogaethau y mae'n eu galw. Ar frig y
 graff, mae `fibonacci` gyda `n=4` yn galw `fibonacci` gyda `n=3` ac `n=2`.
 Yn ei dro, mae `fibonacci` gyda `n=3` yn galw `fibonacci` gyda `n=2` ac
@@ -612,12 +612,12 @@ cewch weld o ble daw'r mesuriadau hyn.
 
 ## Dadnamu
 
-Wrth i chi weithio gyda setiau data mwy, gall ddod yn drwsgl dadnamu drwy
-argraffu a gwirio'r allbwn â llaw. Dyma rai awgrymiadau ar gyfer dadnamu
+Wrth i chi weithio gyda setiau data mwy, gall ddod yn drwsgl {term}`dadnamu` drwy
+argraffu a gwirio'r {term}`allbwn` â llaw. Dyma rai awgrymiadau ar gyfer dadnamu
 setiau data mawr:
 
-1. Lleihewch y mewnbwn: Os yn bosibl, lleihewch faint y set ddata. Er
-   enghraifft, os yw'r rhaglen yn darllen ffeil destun, dechreuwch gyda dim
+1. Lleihewch y {term}`mewnbwn`: Os yn bosibl, lleihewch faint y set ddata. Er
+   enghraifft, os yw'r {term}`rhaglen` yn darllen ffeil destun, dechreuwch gyda dim
    ond y 10 llinell gyntaf, neu gyda'r enghraifft leiaf y gallwch ei
    darganfod. Gallwch naill ai olygu'r ffeiliau eu hunain, neu (yn well)
    addasu'r rhaglen fel ei bod ond yn darllen y `n` llinell gyntaf.
@@ -630,7 +630,7 @@ setiau data mawr:
    gyfan, ystyriwch argraffu crynodebau o'r data — er enghraifft, nifer yr
    eitemau mewn geiriadur neu gyfanswm rhestr o rifau.
 
-   Achos cyffredin o wallau rhedeg yw gwerth nad yw o'r math cywir. I
+   Achos cyffredin o {term}`wallau rhedeg <gwall rhedeg>` yw gwerth nad yw o'r math cywir. I
    ddadnamu'r math hwn o wall, mae'n aml yn ddigon argraffu math gwerth.
 
 3. Ysgrifennwch hunan-wiriadau: Weithiau gallwch ysgrifennu cod i wirio am
@@ -644,54 +644,54 @@ setiau data mawr:
 
 4. Fformatiwch yr allbwn: Gall fformatio allbwn dadnamu ei gwneud yn haws
    sylwi ar wall. Gwelsom enghraifft ym Mhennod 6 ({ref}`section_debugging_factorial`).
-   Arf arall y gallech ei chael yn ddefnyddiol yw'r modiwl `pprint`, sy'n
+   Arf arall y gallech ei chael yn ddefnyddiol yw'r {term}`modiwl` `pprint`, sy'n
    darparu swyddogaeth `pprint` sy'n dangos mathau cynhenid mewn fformat
    mwy darllenadwy i bobl (saif `pprint` am "pretty print").
 
-   Unwaith eto, gall amser a dreuliwch yn adeiladu sgaffaldiau leihau'r
+   Unwaith eto, gall amser a dreuliwch yn adeiladu {term}`sgaffaldiau` leihau'r
    amser a dreuliwch yn dadnamu.
 
 ## Rhestr Termau'r Bennod
 
-**geiriadur:**
+**{term}`geiriadur`:**
 Gwrthrych sy'n cynnwys parau allwedd-gwerth, a elwir hefyd yn eitemau.
 
-**eitem:**
+**{term}`eitem`:**
 Mewn geiriadur, enw arall ar bâr allwedd-gwerth.
 
-**allwedd:**
+**{term}`allwedd`:**
 Gwrthrych sy'n ymddangos mewn geiriadur fel rhan gyntaf pâr allwedd-gwerth.
 
-**gwerth:**
+**{term}`gwerth`:**
 Gwrthrych sy'n ymddangos mewn geiriadur fel ail ran pâr allwedd-gwerth. Mae
 hyn yn fwy penodol na'n defnydd blaenorol o'r gair "gwerth".
 
-**mapio:**
+**{term}`mapio`:**
 Perthynas lle mae pob elfen o un set yn cyfateb i elfen o set arall.
 
-**tabl hash:**
+**{term}`tabl hash`:**
 Casgliad o barau allwedd-gwerth wedi'u trefnu fel y gallwn chwilio am
 allwedd a darganfod ei gwerth yn effeithlon.
 
-**hashadwy:**
+**{term}`hashadwy`:**
 Mae mathau anghyfnewidiol fel cyfanrifau, rhifau pwynt arnawf, a llinynnau'n
 hashadwy. Nid yw mathau cyfnewidiol fel rhestri a geiriaduron.
 
-**swyddogaeth hash:**
+**{term}`swyddogaeth hash`:**
 Swyddogaeth sy'n cymryd gwrthrych ac yn cyfrifo cyfanrif a ddefnyddir i
 leoli allwedd mewn tabl hash.
 
-**cronwr:**
+**{term}`cronwr`:**
 Newidyn a ddefnyddir mewn dolen i adio neu gronni canlyniad.
 
-**hidlo:**
+**{term}`hidlo`:**
 Dolennu drwy ddilyniant a dewis neu hepgor elfennau.
 
-**graff galwadau:**
+**{term}`graff galwadau`:**
 Diagram sy'n dangos pob ffram a grëwyd yn ystod cyflawniad rhaglen, gyda
 saeth o bob galwr i bob swyddogaeth a elwir.
 
-**nodyn:**
+**{term}`nodyn`:**
 Gwerth a gyfrifwyd i'w storio er mwyn osgoi cyfrifiant diangen yn y
 dyfodol.
 
@@ -701,19 +701,18 @@ dyfodol.
 
 Yn y bennod hon, dywedais fod yn rhaid i'r allweddi mewn geiriadur fod yn
 hashadwy a rhoddais esboniad byr. Os hoffech ragor o fanylion, gofynnwch i
-gynorthwyydd rhithwir, "Pam mae'n rhaid i allweddi mewn geiriaduron Python
+{term}`gynorthwyydd rhithwir <cynorthwyydd rhithwir>`, "Pam mae'n rhaid i allweddi mewn geiriaduron Python
 fod yn hashadwy?"
 
 Mewn adran flaenorol, fe wnaethom storio rhestr o eiriau fel allweddi mewn
 geiriadur fel y gallem ddefnyddio fersiwn effeithlon o'r gweithredydd `in`.
-Gallem fod wedi gwneud yr un peth gan ddefnyddio `set`, sy'n fath data
+Gallem fod wedi gwneud yr un peth gan ddefnyddio `set`, sy'n {term}`fath data <math data>`
 cynhenid arall. Gofynnwch i gynorthwyydd rhithwir, "Sut rwy'n gwneud set
 Python o restr o linynnau a gwirio a yw llinyn yn elfen o'r set?"
 
 ### Ymarfer
 
-Mae gan eiriaduron ddull o'r enw `get` sy'n cymryd allwedd a gwerth
-rhagosodedig. Os yw'r allwedd yn ymddangos yn y geiriadur, mae `get` yn
+Mae gan eiriaduron ddull o'r enw `get` sy'n cymryd allwedd a {term}`gwerth rhagosodedig`. Os yw'r allwedd yn ymddangos yn y geiriadur, mae `get` yn
 dychwelyd y gwerth cyfatebol; fel arall mae'n dychwelyd y gwerth
 rhagosodedig. Er enghraifft, dyma eiriadur sy'n mapio o'r llythrennau mewn
 llinyn i nifer y troeon y maent yn ymddangos.
@@ -745,7 +744,7 @@ ymddangos unwaith yn unig? Gadewch i ni weld a allwn ddarganfod un hirach
 na `unpredictably`.
 
 Ysgrifennwch swyddogaeth o'r enw `has_duplicates` sy'n cymryd dilyniant —
-fel rhestr neu linyn — fel paramedr ac yn dychwelyd `True` os oes unrhyw
+fel rhestr neu linyn — fel {term}`paramedr` ac yn dychwelyd `True` os oes unrhyw
 elfen sy'n ymddangos yn y dilyniant fwy nag unwaith.
 
 I'ch helpu ddechrau, dyma amlinelliad o'r swyddogaeth gyda doctestau.
@@ -875,10 +874,10 @@ llythrennau bob yn ail. Er enghraifft, mae "schooled" yn air ymgysylltol am
 y gellir ei rannu'n "shoe" a "cold".
 
 I ddewis llythrennau bob yn ail o linyn, gallwch ddefnyddio gweithredydd
-sleisio gyda thri chydran sy'n nodi ble i ddechrau, ble i stopio, a'r
+{term}`sleisio` gyda thri chydran sy'n nodi ble i ddechrau, ble i stopio, a'r
 "maint cam" rhwng y llythrennau.
 
-Yn y sleisen ganlynol, `0` yw'r cydran cyntaf, felly rydym yn dechrau
+Yn y {term}`sleisen` ganlynol, `0` yw'r cydran cyntaf, felly rydym yn dechrau
 gyda'r llythyren gyntaf. `None` yw'r ail gydran, sy'n golygu y dylem fynd yr
 holl ffordd i ddiwedd y llinyn. A `2` yw'r trydydd cydran, felly mae dau
 gam rhwng y llythrennau rydym yn eu dewis.

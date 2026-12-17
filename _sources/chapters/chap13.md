@@ -1,8 +1,8 @@
 # Ffeiliau a Chronfeydd Data
 
-Mae'r rhan fwyaf o'r rhaglenni rydym wedi'u gweld hyd yn hyn yn
+Mae'r rhan fwyaf o'r {term}`rhaglenni <rhaglen>` rydym wedi'u gweld hyd yn hyn yn
 **{term}`darfodedig`** yn yr ystyr eu bod yn rhedeg am gyfnod byr ac yn
-cynhyrchu allbwn, ond pan ddônt i ben, mae eu data'n diflannu. Bob tro y
+cynhyrchu {term}`allbwn`, ond pan ddônt i ben, mae eu data'n diflannu. Bob tro y
 rhedwch raglen ddarfodedig, mae'n dechrau gyda llechen lân.
 
 Mae rhaglenni eraill yn **{term}`parhaus`**: maent yn rhedeg am amser hir
@@ -30,7 +30,7 @@ sef y cyfeiriadur rhagosodedig ar gyfer y rhan fwyaf o weithrediadau. Er
 enghraifft, pan agorwch ffeil, mae Python yn chwilio amdani yn y cyfeiriadur
 gwaith cyfredol.
 
-Mae'r modiwl `os` yn darparu swyddogaethau ar gyfer gweithio gyda ffeiliau a
+Mae'r {term}`modiwl` `os` yn darparu {term}`swyddogaethau <swyddogaeth>` ar gyfer gweithio gyda ffeiliau a
 chyfeiriaduron ("os" yw talfyriad "operating system"). Mae'n darparu
 swyddogaeth o'r enw `getcwd` sy'n cael enw'r cyfeiriadur gwaith cyfredol.
 
@@ -52,7 +52,7 @@ os.getcwd()
 ```
 
 Cyfeiriadur cartref defnyddiwr o'r enw `dinsdale` yw'r canlyniad yn yr
-enghraifft hon. Gelwir llinyn fel `'/home/dinsdale'` sy'n adnabod ffeil neu
+enghraifft hon. Gelwir {term}`llinyn` fel `'/home/dinsdale'` sy'n adnabod ffeil neu
 gyfeiriadur yn **{term}`llwybr`**.
 
 Ystyrir enw ffeil syml fel `'memo.txt'` hefyd yn llwybr, ond mae'n
@@ -70,7 +70,7 @@ os.path.abspath('memo.txt')
 ```
 
 Mae'r modiwl `os` yn darparu swyddogaethau eraill ar gyfer gweithio gydag
-enwau ffeiliau a llwybrau. Mae `listdir` yn dychwelyd rhestr o gynnwys y
+enwau ffeiliau a llwybrau. Mae `listdir` yn {term}`dychwelyd` {term}`rhestr` o gynnwys y
 cyfeiriadur penodol, gan gynnwys ffeiliau a chyfeiriaduron eraill. Dyma
 enghraifft sy'n rhestru cynnwys cyfeiriadur o'r enw `photos`.
 
@@ -142,10 +142,10 @@ num_years = 1.5
 num_camels = 23
 ```
 
-I ysgrifennu'r data hwn i ffeil, gallwch ddefnyddio'r dull `write`, a
-welsom ym Mhennod 8. Mae'n rhaid i ddadl `write` fod yn llinyn, felly os
-ydym am roi gwerthoedd eraill mewn ffeil, mae'n rhaid i ni eu trosi'n
-llinynnau. Y ffordd hawsaf o wneud hynny yw gyda'r swyddogaeth gynhenid
+I ysgrifennu'r data hwn i ffeil, gallwch ddefnyddio'r {term}`dull` `write`, a
+welsom ym Mhennod 8. Mae'n rhaid i {term}`ddadl <dadl>` `write` fod yn llinyn, felly os
+ydym am roi {term}`gwerthoedd <gwerth>` eraill mewn ffeil, mae'n rhaid i ni eu trosi'n
+llinynnau. Y ffordd hawsaf o wneud hynny yw gyda'r swyddogaeth {term}`gynhenid <cynhenid>`
 `str`.
 
 Dyma sut mae'n edrych:
@@ -157,8 +157,7 @@ writer.write(str(num_camels))
 writer.close()
 ```
 
-Mae hynny'n gweithio, ond nid yw `write` yn ychwanegu bwlch na llinell
-newydd oni bai eich bod yn ei gynnwys yn benodol. Os darllenwn y ffeil yn
+Mae hynny'n gweithio, ond nid yw `write` yn ychwanegu bwlch na {term}`llinell newydd` oni bai eich bod yn ei gynnwys yn benodol. Os darllenwn y ffeil yn
 ôl, gwelwn fod y ddau rif wedi'u rhedeg at ei gilydd.
 
 ```python
@@ -170,21 +169,20 @@ gadewch i ni ychwanegu peth testun esboniadol.
 
 I ysgrifennu cyfuniad o linynnau a gwerthoedd eraill, gallwn ddefnyddio
 **{term}`llinyn-f`**, sef llinyn sydd â'r llythyren `f` cyn y dyfynnod
-agoriadol, ac sy'n cynnwys un mynegiad Python neu fwy mewn cromfachau
-cyrliog. Mae'r llinyn-f canlynol yn cynnwys un mynegiad, sef enw newidyn.
+agoriadol, ac sy'n cynnwys un {term}`mynegiad` Python neu fwy mewn {term}`cromfachau cyrliog`. Mae'r llinyn-f canlynol yn cynnwys un mynegiad, sef enw {term}`newidyn`.
 
 ```python
 f'I have spotted {num_camels} camels'
 ```
 
-Llinyn lle mae'r mynegiad wedi'i werthuso a'i ddisodli â'r canlyniad yw'r
+Llinyn lle mae'r mynegiad wedi'i {term}`werthuso <gwerthuso>` a'i ddisodli â'r canlyniad yw'r
 canlyniad. Gall fod mwy nag un mynegiad.
 
 ```python
 f'In {num_years} years I have spotted {num_camels} camels'
 ```
 
-A gall y mynegiadau gynnwys gweithredyddion a galwadau swyddogaeth.
+A gall y mynegiadau gynnwys {term}`gweithredyddion <gweithredydd>` a {term}`galwadau swyddogaeth <galwad swyddogaeth>`.
 
 ```python
 line = f'In {round(num_years * 12)} months I have spotted {num_camels} camels'
@@ -200,7 +198,7 @@ writer.write(f'Camels spotted: {num_camels}\n')
 writer.close()
 ```
 
-Mae'r ddau linyn-f yn gorffen gyda'r dilyniant `\n`, sy'n ychwanegu nod
+Mae'r ddau linyn-f yn gorffen gyda'r dilyniant `\n`, sy'n ychwanegu {term}`nod`
 llinell newydd.
 
 Gallwn ddarllen y ffeil yn ôl fel hyn:
@@ -211,7 +209,7 @@ print(data)
 ```
 
 Mewn llinyn-f, trosir mynegiad mewn cromfachau cyrliog yn llinyn, felly
-gallwch gynnwys rhestri, geiriaduron, a mathau eraill.
+gallwch gynnwys rhestri, {term}`geiriaduron <geiriadur>`, a {term}`mathau <math>` eraill.
 
 ```python
 t = [1, 2, 3]
@@ -300,9 +298,9 @@ ond nid yr un geiriadur ydyw.
 config is config_readback
 ```
 
-Gelwir trosi gwrthrych fel geiriadur yn llinyn yn **{term}`cyfresu`**.
+Gelwir trosi {term}`gwrthrych` fel geiriadur yn llinyn yn **{term}`cyfresu`**.
 Gelwir trosi'r llinyn yn ôl yn wrthrych yn **{term}`dadgyfresu`**. Os
-cyfresoch ac yna dadgyfresu gwrthrych, dylai'r canlyniad fod yn gyfwerth
+cyfresoch ac yna dadgyfresu gwrthrych, dylai'r canlyniad fod yn {term}`gyfwerth <cyfwerth>`
 â'r gwreiddiol.
 
 ## Shelve
@@ -311,7 +309,7 @@ Hyd yn hyn rydym wedi bod yn darllen ac yn ysgrifennu ffeiliau testun —
 nawr gadewch i ni ystyried cronfeydd data. Mae **{term}`cronfa ddata`** yn
 ffeil sydd wedi'i threfnu ar gyfer storio data. Mae rhai cronfeydd data
 wedi'u trefnu fel tabl gyda rhesi a cholofnau o wybodaeth. Mae eraill
-wedi'u trefnu fel geiriadur sy'n mapio o allweddi i werthoedd; fe'u gelwir
+wedi'u trefnu fel geiriadur sy'n {term}`mapio` o {term}`allweddi <allwedd>` i werthoedd; fe'u gelwir
 weithiau'n **{term}`storfa allwedd-gwerth`**oedd.
 
 Mae'r modiwl `shelve` yn darparu swyddogaethau ar gyfer creu a diweddaru
@@ -357,11 +355,11 @@ rywbeth arall).
 Yn yr achos hwnnw, y datrysiad symlaf yw dileu'r ffeil bresennol a rhedeg y
 cod eto fel y gall `shelve.open` greu cronfa ddata newydd.
 
-Yn swyddogol, gwrthrych `DbfilenameShelf` yw'r gwerth dychwelyd, a elwir yn
+Yn swyddogol, gwrthrych `DbfilenameShelf` yw'r {term}`gwerth dychwelyd`, a elwir yn
 fwy achlysurol yn wrthrych silff.
 
 Mae'r gwrthrych silff yn ymddwyn mewn sawl ffordd fel geiriadur. Er
-enghraifft, gallwn ddefnyddio'r gweithredydd cromfachau i ychwanegu eitem,
+enghraifft, gallwn ddefnyddio'r gweithredydd {term}`cromfachau` i ychwanegu {term}`eitem`,
 sef mapio o allwedd i werth.
 
 ```python
@@ -380,7 +378,7 @@ value = db[key]
 value
 ```
 
-Os gwnewch neilltuad arall i allwedd bresennol, mae `shelve` yn disodli'r
+Os gwnewch {term}`neilltuad` arall i allwedd bresennol, mae `shelve` yn disodli'r
 hen werth.
 
 ```python
@@ -406,7 +404,7 @@ yn y silff.
 key in db
 ```
 
-A gallwn ddefnyddio gosodiad `for` i ddolennu drwy'r allweddi.
+A gallwn ddefnyddio {term}`gosodiad` `for` i {term}`ddolennu <dolennu>` drwy'r allweddi.
 
 ```python
 for key in db:
@@ -444,7 +442,7 @@ gweithio gyda nhw sy'n cynnwys ffeiliau.
 ## Storio Strwythurau Data
 
 Yn yr enghraifft flaenorol, llinynnau yw'r allweddi a'r gwerthoedd yn y
-silff. Ond gallwn hefyd ddefnyddio silff i gynnwys strwythurau data fel
+silff. Ond gallwn hefyd ddefnyddio silff i gynnwys {term}`strwythurau data <strwythur data>` fel
 rhestri a geiriaduron.
 
 Fel enghraifft, gadewch i ni ailymweld â'r enghraifft anagramau o ymarfer
@@ -568,7 +566,7 @@ data1 == data2
 
 Nid yw'r ddwy ffeil hyn yn gyfwerth.
 
-Gadewch i ni amgáu'r hyn sydd gennym hyd yn hyn mewn swyddogaeth.
+Gadewch i ni {term}`amgáu`'r hyn sydd gennym hyd yn hyn mewn swyddogaeth.
 
 ```python
 def same_contents(path1, path2):
@@ -582,8 +580,8 @@ Ond tybiwch fod gennym nifer fawr o ffeiliau a'n bod am wybod a oes unrhyw
 ddwy ohonynt yn cynnwys yr un data. Byddai'n aneffeithlon cymharu pob pâr o
 ffeiliau.
 
-Dewis amgen yw defnyddio swyddogaeth hash, sy'n cymryd cynnwys ffeil ac yn
-cyfrifo **{term}`crynodeb`**, sydd fel arfer yn gyfanrif mawr. Os yw dwy
+Dewis amgen yw defnyddio {term}`swyddogaeth hash`, sy'n cymryd cynnwys ffeil ac yn
+cyfrifo **{term}`crynodeb`**, sydd fel arfer yn {term}`gyfanrif <cyfanrif>` mawr. Os yw dwy
 ffeil yn cynnwys yr un data, bydd ganddynt yr un crynodeb. Os yw dwy ffeil
 yn wahanol, *bron bob amser* bydd ganddynt wahanol grynodebau.
 
@@ -643,7 +641,7 @@ delwedd.
 Mae'r swyddogaeth ganlynol yn cymryd fel dadl y cyfeiriadur rydym am ei
 chwilio. Mae'n defnyddio `listdir` i ddolennu drwy gynnwys y cyfeiriadur.
 Pan ddarganfyddir ffeil, mae'n argraffu ei llwybr cyflawn. Pan ddarganfyddir
-cyfeiriadur, mae'n galw ei hun yn ddychweliadol i chwilio'r is-gyfeiriadur.
+cyfeiriadur, mae'n galw ei hun yn {term}`ddychweliadol <dychweliadol>` i chwilio'r is-gyfeiriadur.
 
 ```python
 def walk(dirname):
@@ -667,7 +665,7 @@ Mae trefn y canlyniadau'n dibynnu ar fanylion y system weithredu.
 ## Dadnamu
 
 Pan fyddwch yn darllen ac yn ysgrifennu ffeiliau, efallai y dowch ar draws
-problemau gyda bylchau gwyn. Gall y gwallau hyn fod yn anodd eu dadnamu am
+problemau gyda bylchau gwyn. Gall y gwallau hyn fod yn anodd eu {term}`dadnamu` am
 fod nodau bwlch gwyn fel arfer yn anweledig. Er enghraifft, dyma linyn
 sy'n cynnwys bylchau, tab a gynrychiolir gan y dilyniant `\t`, a llinell
 newydd a gynrychiolir gan y dilyniant `\n`. Pan argraffwn ef, nid ydym yn
@@ -705,62 +703,62 @@ symbol a ganiateir yn macOS a UNIX yn cael eu caniatáu yn Windows.
 
 ## Rhestr Termau'r Bennod
 
-**darfodedig:**
+**{term}`darfodedig`:**
 Mae rhaglen ddarfodedig fel arfer yn rhedeg am gyfnod byr a, phan ddaw i
 ben, collir ei data.
 
-**parhaus:**
+**{term}`parhaus`:**
 Mae rhaglen barhaus yn rhedeg yn ddiddiwedd ac yn cadw o leiaf rhywfaint
 o'i data mewn storfa barhaol.
 
-**cyfeiriadur:**
+**{term}`cyfeiriadur`:**
 Casgliad o ffeiliau a chyfeiriaduron eraill.
 
-**cyfeiriadur gwaith cyfredol:**
+**{term}`cyfeiriadur gwaith cyfredol`:**
 Y cyfeiriadur rhagosodedig a ddefnyddir gan raglen oni nodir cyfeiriadur
 arall.
 
-**llwybr:**
+**{term}`llwybr`:**
 Llinyn sy'n nodi dilyniant o gyfeiriaduron, yn aml yn arwain at ffeil.
 
-**llwybr cymharol:**
+**{term}`llwybr cymharol`:**
 Llwybr sy'n dechrau o'r cyfeiriadur gwaith cyfredol, neu gyfeiriadur
 penodol arall.
 
-**llwybr absoliwt:**
+**{term}`llwybr absoliwt`:**
 Llwybr nad yw'n dibynnu ar y cyfeiriadur cyfredol.
 
-**llinyn-f:**
+**{term}`llinyn-f`:**
 Llinyn sydd â'r llythyren `f` cyn y dyfynnod agoriadol, ac sy'n cynnwys un
 mynegiad neu fwy mewn cromfachau cyrliog.
 
-**data cyfluniad:**
+**{term}`data cyfluniad`:**
 Data, wedi'u storio mewn ffeil yn aml, sy'n nodi beth y dylai rhaglen ei
 wneud a sut.
 
-**cyfresu:**
+**{term}`cyfresu`:**
 Trosi gwrthrych yn llinyn.
 
-**dadgyfresu:**
+**{term}`dadgyfresu`:**
 Trosi llinyn yn wrthrych.
 
-**cronfa ddata:**
+**{term}`cronfa ddata`:**
 Ffeil y mae ei chynnwys wedi'i drefnu i berfformio gweithrediadau penodol
 yn effeithlon.
 
-**storfa allwedd-gwerth:**
+**{term}`storfa allwedd-gwerth`:**
 Cronfa ddata y mae ei chynnwys wedi'i drefnu fel geiriadur ag allweddi
 sy'n cyfateb i werthoedd.
 
-**modd deuaidd:**
+**{term}`modd deuaidd`:**
 Ffordd o agor ffeil fel y dehonglir y cynnwys fel dilyniant o fytiau yn
 hytrach na dilyniant o nodau.
 
-**swyddogaeth hash:**
+**{term}`swyddogaeth hash`:**
 Swyddogaeth sy'n cymryd gwrthrych ac yn cyfrifo cyfanrif, a elwir weithiau
 yn grynodeb.
 
-**crynodeb:**
+**{term}`crynodeb`:**
 Canlyniad swyddogaeth hash, yn enwedig pan ddefnyddir ef i wirio a yw dau
 wrthrych yr un fath.
 
@@ -769,7 +767,7 @@ wrthrych yr un fath.
 ### Gofyn i gynorthwyydd rhithwir
 
 Mae sawl pwnc a gododd yn y bennod hon na wnes i eu hesbonio'n fanwl. Dyma
-rai cwestiynau y gallwch eu gofyn i gynorthwyydd rhithwir i gael rhagor o
+rai cwestiynau y gallwch eu gofyn i {term}`gynorthwyydd rhithwir <cynorthwyydd rhithwir>` i gael rhagor o
 wybodaeth.
 
 * "Beth yw'r gwahaniaethau rhwng rhaglenni darfodedig a pharhaus?"
@@ -802,7 +800,7 @@ hoffech ludo'r swyddogaethau perthnasol o'r bennod hon.
 ### Ymarfer
 
 Ysgrifennwch swyddogaeth o'r enw `replace_all` sy'n cymryd fel dadleuon
-linyn patrwm, llinyn disodli, a dau enw ffeil. Dylai ddarllen y ffeil
+linyn {term}`patrwm`, llinyn disodli, a dau enw ffeil. Dylai ddarllen y ffeil
 gyntaf ac ysgrifennu'r cynnwys i'r ail ffeil (gan ei chreu os oes angen).
 Os yw'r llinyn patrwm yn ymddangos yn unrhyw le yn y cynnwys, dylid ei
 ddisodli â'r llinyn disodli.
@@ -861,7 +859,7 @@ presennol.
 # Ateb yma
 ```
 
-Gallwch ddefnyddio'r ddolen hon i brofi eich swyddogaeth.
+Gallwch ddefnyddio'r {term}`ddolen <dolen>` hon i brofi eich swyddogaeth.
 
 ```python
 download('https://raw.githubusercontent.com/AllenDowney/ThinkPython/v3/words.txt');
